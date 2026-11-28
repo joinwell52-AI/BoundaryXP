@@ -1,5 +1,13 @@
 # 在哪里查找 BoundaryXP？ / Discover BoundaryXP
 
+## 2026-11-29：公开查找入口集中到首页 / Public discovery links
+
+中英文 README 顶部增加 `find-bxp` 跳转，并集中列出 npm、官方 Registry、GitHub、Glama、MCPServers、Serverdex、TensorBlock 七个公开入口。TensorBlock 采用本轮实际读到 BoundaryXP rc.12 条目的上游主分支目录；网站索引读取失败，不据此断言条目消失。MCPServers 与 Serverdex 可读到 BXP 专属页面，但有旧版本缓存，不将可查到等同于已同步版本。
+
+此前记录过 MCPwell 与 ToolCenter 收录，本轮页面读取未找到 BoundaryXP，故单列为暂未复核到，不把分类总页写成 BXP 专属详情链接。punkpeye、OpenAI 社区插件与 TensorBlock Glama 证据补充 PR 保留 11 月 28 日待审状态；本轮未重新核对 PR 审核，也不把它们计作新增上线入口。Glama 编号纠正仍按既有待处理记录，不提前宣称完成。
+
+Both READMEs now group the seven public discovery routes behind a prominent `find-bxp` link. TensorBlock's upstream main-branch entry was read with rc.12; its web index could not be rechecked. MCPwell and ToolCenter remain previously observed listings that were not found in this page retrieval, not confirmed current entries. PR review states retain their November 28 check date. This documentation-only update does not republish npm packages, expose original Core source, or alter installations, data, configuration or 58618.
+
 ## 2026-11-28 rc.12 / B353
 
 **主要安装入口已完成：** [npm](https://www.npmjs.com/package/boundaryxp-mcp)、[官方 Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)、[GitHub 编译发行](https://github.com/joinwell52-AI/BoundaryXP/releases)。Windows rc.12 / Linux rc.12-linux.1，21 工具 / 17 资源。见[发布回执](RC12-PUBLICATION.json)。

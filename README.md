@@ -22,6 +22,8 @@
 
 <p align="center">Chinese & English · MCP 0.4.0-rc.12 / B-353 · Research & protocol material · Original Core source private</p>
 
+<p align="center"><a href="#find-bxp"><strong>Where to find BXP — all 7 public entries ↓</strong></a></p>
+
 > **Questions, counterexamples and contributions are welcome.** The 7+1 method has assumptions and limits; the research cases do not establish correctness for every task. The MCP implementation, model interpretations and L2/L3 resources can also be wrong. Deterministic calculation does not guarantee correct semantic interpretation. Help test and improve the approach with questions, counterexamples and reproducible evidence.
 >
 
@@ -34,33 +36,40 @@
 | Contribute | [Contribution guide and PR process](CONTRIBUTING.md) |
 
 
+<a id="find-bxp"></a>
+
 ## Install BXP · Find BXP
 
 **Current release: rc.12 / B353 · 21 tools · 17 resources.** Use the current host LLM through standard stdio MCP; a separate model API key is optional. Core implementation source stays private.
 
-| Main entry | Purpose and verified version |
+**Public discovery entries:** search for **BoundaryXP** or **boundaryxp-mcp**. Listing availability and version freshness are separate; the seven entries below include installation sources and third-party directories.
+
+| Public entry | Purpose and status |
 |---|---|
 | **[npm — install BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.12` on latest/next; Linux `0.4.0-rc.12-linux.1` on linux. English/Chinese descriptions and installation on the same page |
 | **[Official MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | Active/latest rc.12 metadata and npm installation reference |
 | **[GitHub releases and guides](https://github.com/joinwell52-AI/BoundaryXP/releases)** | Compiled archives, SHA-256, bilingual installation, upgrade and release evidence |
+| **[Glama — BoundaryXP](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | Dedicated public listing and tool descriptions. Its generated `0.4.0` label maps to the rc.12 Linux build; label correction is pending |
+| **[MCPServers — BoundaryXP](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | Dedicated public listing with an npm link; the summary and README still contain older versions |
+| **[Serverdex — BoundaryXP](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | Dedicated public listing with repository/npm links; cached versions and commands may be stale |
+| **[TensorBlock — merged directory entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | Search this page for `BoundaryXP`; the main-branch entry includes rc.12. [Web index](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093) is an additional route; it could not be rechecked on November 29 |
 
 **Install:** [Windows English](docs/mcp/INSTALL.en.md) · [Windows 中文](docs/mcp/INSTALL.zh-CN.md) · [Linux/Docker English](docs/mcp/linux/INSTALL.en.md) · [Linux/Docker 中文](docs/mcp/linux/INSTALL.zh-CN.md) · [Upgrade and rollback](docs/mcp/npm/INSTALL.md#updates).
 Windows requires x64 / Node ≥22.18; Linux requires x64 / glibc ≥2.36 / Node ≥22.19. These are prerelease packages. Fixed version configurations do not automatically switch versions; preserve old data and follow the copy-migration guide.
 
 B353 conservatively repairs omitted operation kinds, extra path escaping and missing shared budget fields, preserving raw responses. Native Core reports remaining complete fixed budgets. [Release changes and acceptance](docs/mcp/RC12.md) · [Publication readback](docs/mcp/RC12-PUBLICATION.json).
 
-### Other directories and review status
+### Pending reviews and previously observed directories
 
-Checked November 28, 2026. Listed, update submitted and review approved are different states.
+Public listing content rechecked November 29, 2026; PR states below were last checked November 28. Pending submissions are not counted among the seven public entries above.
 
 | Entry | Current state |
 |---|---|
-| [TensorBlock](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093) | rc.12 [#7184](https://github.com/TensorBlock/awesome-mcp-servers/pull/7184) merged; Glama evidence follow-up [#7216](https://github.com/TensorBlock/awesome-mcp-servers/pull/7216) submitted |
+| [TensorBlock follow-up #7216](https://github.com/TensorBlock/awesome-mcp-servers/pull/7216) | Additional Glama evidence awaits review; the rc.12 entry from [#7184](https://github.com/TensorBlock/awesome-mcp-servers/pull/7184) is already merged |
 | [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | Entry and PR updated to rc.12; maintainer review pending |
 | [OpenAI community plugin #57](https://github.com/openai/community-plugins/pull/57) | Candidate wrapper update and separate tests recorded in [directory status](docs/mcp/DISCOVERY.md); not approved for the official plugin catalog |
-| [Glama](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP) | [rc.12 Linux build/startup/discovery passed](docs/mcp/GLAMA-RC12.md): 21 tools / 17 resources; published as Latest. Glama-generated ID `0.4.0` maps to npm `0.4.0-rc.12-linux.1` |
-| [Serverdex](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp) | rc.12 bilingual description saved and publicly verified. Automatically generated version/install commands still cache rc.11; use npm setup above |
-| [MCPServers](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp) | Refresh requested November 28; summary rc.8 / 18 tools and README rc.11 are still stale |
+| [MCPwell category](https://mcpwell.com/categories/productivity/) | Previously observed listing; the November 29 page retrieval did not find BoundaryXP. Not a verified direct BXP link or a currently confirmed listing |
+| [ToolCenter directory](https://www.toolcenter.ai/en/mcp) | Previously observed Registry-synced listing; the November 29 page retrieval did not find BoundaryXP. Not counted as currently confirmed |
 
 **Codex desktop:** Plugins → Add → **Add MCP server**, following the stdio setup guide. **Add plugin marketplace** expects a separate marketplace repository; this product repository, npm URL and Registry URL are not marketplace sources. [Candidate plugin setup](docs/mcp/PLUGIN-MARKETPLACE.en.md) is separate from official catalog approval. Cursor Marketplace submission remains paused at the owner's request.
 
