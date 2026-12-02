@@ -1,9 +1,9 @@
 # 使用指南 / User guide
 
-BoundaryXP MCP 0.4.0-rc.9 / B-335，Windows x64，rc预发行系列。核心随包原生编译，无需客户另外安装58618。
+BoundaryXP MCP 0.4.0-rc.13 / B-353，Windows x64 与 Linux x64，rc 预发行系列。核心随包原生编译。
 
 - [安装、Cursor/Codex接入、API配置、用例、升级回滚及排障 / Installation and operations](../INSTALL.md)
-- [21工具中文与英文说明 / Bilingual tool reference](TOOLS.md)
+- [26 工具中文与英文说明 / Bilingual tool reference](TOOLS.md)
 - [L2/L3自定义字典规范、上传与示例](DICTIONARIES.zh-CN.md)
 - [Custom L2/L3 format, import and examples](DICTIONARIES.md)
 - [自动更新 / Automatic updates](../AUTO-UPDATE.md)

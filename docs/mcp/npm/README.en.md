@@ -1,5 +1,7 @@
 [简体中文](https://www.npmjs.com/package/boundaryxp-mcp#简体中文) | **English**
 
+rc.13 adds reviewed documents: after the original LLM judgment and same-scope boundary checks pass, call `bx_documents_prepare` to bind the exact review, generate with the current host LLM, and submit via `bx_documents_complete`. `bx_documents_get` reads and downloads the paired Chinese 7+1 taskbook example and reusable workflow template draft. Cancellation and save-only retry preserve the original review and failures. Drafts require human confirmation and grant no execution authority; bilingual assessment reports remain available.
+
 > rc.12 / B353: recover omitted operation kinds, an extra Windows-path escaping layer, and missing shared budget-allocation fields only from explicit, unambiguous input and exact source matches. Original responses and adaptation receipts are preserved. The native Core reports remaining complete fixed budget.
 
 B348 saves complete Chinese and English reports from one analysis, sharing native verification. `bx_result_get` supports `language: "zh-CN"` or `"en"` and returns `reports` and `bilingual_report`. Legacy reports remain readable. API mode verifies credentials and fetches models before selection/save; the evidence panel supports collapse.
@@ -10,11 +12,11 @@ B348 saves complete Chinese and English reports from one analysis, sharing nativ
 
 Turn complete task requirements into evidence-backed **7+1 relationships**. Inspect parent–child tasks and their combined constraints, then trace why a result is **out of bounds, within bounds or incomplete**. LLM judgments and native calculator results are recorded separately, alongside original evidence and unspecified conditions.
 
-**boundaryxp-mcp 0.4.0-rc.12 · B-353 · Windows x64 · Node.js ≥22.18 · MIT · Prerelease**
+**boundaryxp-mcp 0.4.0-rc.13 · B-353 · Windows x64 · Node.js ≥22.18 · MIT · Prerelease**
 
 [Installation and upgrades](https://github.com/joinwell52-AI/BoundaryXP/blob/main/docs/mcp/npm/INSTALL.md) · [Public repository](https://github.com/joinwell52-AI/BoundaryXP) · [Releases](https://github.com/joinwell52-AI/BoundaryXP/releases)
 
-Connect through standard **stdio MCP** in Cursor, Codex or compatible hosts. The package includes **21 tools, 17 resources, English and Chinese built-in help, a compiled Core and a local browser workbench**. No separate BoundaryXP installation or hosted BoundaryXP server is required. Linux x64 is distributed separately through the linux channel (glibc >=2.36); no macOS native package is available.
+Connect through standard **stdio MCP** in Cursor, Codex or compatible hosts. The package includes **26 tools, 17 resources, English and Chinese built-in help, a compiled Core and a local browser workbench**. No separate BoundaryXP installation or hosted BoundaryXP server is required. Linux x64 is distributed separately through the linux channel (glibc >=2.36); no macOS native package is available.
 
 ## What does 7+1 mean?
 
@@ -75,7 +77,7 @@ Requires Windows x64, Node.js ≥22.18 and npm; tested with Node 24.19.0. Initia
   "mcpServers": {
     "BoundaryXP": {
       "command": "npx.cmd",
-      "args": ["--yes", "boundaryxp-mcp@0.4.0-rc.12", "--data-root", "C:/BXP/data"]
+      "args": ["--yes", "boundaryxp-mcp@0.4.0-rc.13", "--data-root", "C:/BXP/data"]
     }
   }
 }
@@ -83,7 +85,7 @@ Requires Windows x64, Node.js ≥22.18 and npm; tested with Node 24.19.0. Initia
 
 This entry pins a version and does not auto-update. For Codex, API setup and managed updates, follow the [English installation guide](https://github.com/joinwell52-AI/BoundaryXP/blob/main/docs/mcp/npm/INSTALL.md). Existing users must retain their original data and settings paths.
 
-After connection, expect **21 tools**. Ask:
+After connection, expect **26 tools**. Ask:
 
 > Call BoundaryXP bx_capabilities and bx_workbench_open; return the version and workbench URL without submitting analysis.
 

@@ -1,3 +1,10 @@
+# 0.4.0-rc.13 · B353 prerelease / 预发行版
+
+- 补齐已通过评审任务的中文 7+1 任务书样例和可复用工作模板草案：5 个新 MCP 工具，共 26 工具、17 资源。
+- 当前宿主 LLM 撰写，原生 Core 的既有评审独立保留；精确绑定来源、评审、字典和版本。两份文件校验后成对保存，支持取消、失败保留、仅重试保存及中英文界面下载。
+- Add reviewed taskbook and workflow draft generation through the current host LLM. Bind exact source/review/dictionary identities; preserve original assessments and failures; publish the validated pair atomically. Five new tools, 26 total; 17 resources.
+- Generated documents are Chinese drafts, distinct from the saved bilingual assessment reports. They do not grant authority or establish semantic correctness. Existing installs are not modified by publication.
+
 # 0.4.0-rc.12 · B353 prerelease / 预发行版
 
 rc.12 / B353：修复运算类型漏填、Windows 路径引文重复转义与预算明细共同字段漏填。仅按明确且无冲突的结构和原文补全，原始响应与补全记录保留；原生 Core 输出完整固定预算的剩余金额。

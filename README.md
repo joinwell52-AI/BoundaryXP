@@ -4,9 +4,9 @@
 <h1 align="center">From source to boundaries, every step is visible.</h1>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/boundaryxp-mcp"><img src="https://img.shields.io/badge/npm-Install%20rc.12-CB3837?style=for-the-badge&amp;logo=npm" alt="npm · Install BoundaryXP rc.12"></a>
+  <a href="https://www.npmjs.com/package/boundaryxp-mcp"><img src="https://img.shields.io/badge/npm-Install%20rc.13-CB3837?style=for-the-badge&amp;logo=npm" alt="npm · Install BoundaryXP rc.13"></a>
   <a href="https://registry.modelcontextprotocol.io/?q=boundaryxp"><img src="https://img.shields.io/badge/Official%20MCP%20Registry-Listed-15803d?style=for-the-badge" alt="Official MCP Registry · Listed"></a>
-  <a href="https://github.com/joinwell52-AI/BoundaryXP/releases/tag/mcp-v0.4.0-rc.12"><img src="https://img.shields.io/badge/Download-rc.12%20package-2563eb?style=for-the-badge" alt="Download compiled rc.12 package"></a>
+  <a href="https://github.com/joinwell52-AI/BoundaryXP/releases/tag/mcp-v0.4.0-rc.13"><img src="https://img.shields.io/badge/Download-rc.13%20package-2563eb?style=for-the-badge" alt="Download compiled rc.13 package"></a>
   <a href="https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP"><img src="https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP/badges/score.svg" alt="BoundaryXP on Glama · live score"></a>
 </p>
 
@@ -20,7 +20,7 @@
 
 <p align="center"><a href="https://boundaryxp-demo.vercel.app/?lang=en#case=ENG20-003&axis=A&view=radar&lang=en"><strong>▶ Try the demo</strong></a>　·　<a href="docs/mcp/INSTALL.en.md"><strong>MCP setup</strong></a>　·　<a href="https://doi.org/10.5281/zenodo.24072738"><strong>Paper</strong></a></p>
 
-<p align="center">Chinese & English · MCP 0.4.0-rc.12 / B-353 · Research & protocol material · Original Core source private</p>
+<p align="center">Chinese & English · MCP 0.4.0-rc.13 / B-353 · Research & protocol material · Original Core source private</p>
 
 <p align="center"><a href="#find-bxp"><strong>Where to find BXP — all 7 public entries ↓</strong></a></p>
 
@@ -40,14 +40,14 @@
 
 ## Install BXP · Find BXP
 
-**Current release: rc.12 / B353 · 21 tools · 17 resources.** Use the current host LLM through standard stdio MCP; a separate model API key is optional. Core implementation source stays private.
+**Current release: rc.13 / B353 · 26 tools · 17 resources.** Use the current host LLM through standard stdio MCP; a separate model API key is optional. Core implementation source stays private.
 
 **Public discovery entries:** search for **BoundaryXP** or **boundaryxp-mcp**. Listing availability and version freshness are separate; the seven entries below include installation sources and third-party directories.
 
 | Public entry | Purpose and status |
 |---|---|
-| **[npm — install BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.12` on latest/next; Linux `0.4.0-rc.12-linux.1` on linux. English/Chinese descriptions and installation on the same page |
-| **[Official MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | Active/latest rc.12 metadata and npm installation reference |
+| **[npm — install BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.13` on latest/next; Linux `0.4.0-rc.13-linux.1` on linux. English/Chinese descriptions and installation on the same page |
+| **[Official MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | Active/latest rc.13 metadata and npm installation reference |
 | **[GitHub releases and guides](https://github.com/joinwell52-AI/BoundaryXP/releases)** | Compiled archives, SHA-256, bilingual installation, upgrade and release evidence |
 | **[Glama — BoundaryXP](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | Dedicated public listing and tool descriptions. Its generated `0.4.0` label maps to the rc.12 Linux build; label correction is pending |
 | **[MCPServers — BoundaryXP](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | Dedicated public listing with an npm link; the summary and README still contain older versions |
@@ -56,6 +56,8 @@
 
 **Install:** [Windows English](docs/mcp/INSTALL.en.md) · [Windows 中文](docs/mcp/INSTALL.zh-CN.md) · [Linux/Docker English](docs/mcp/linux/INSTALL.en.md) · [Linux/Docker 中文](docs/mcp/linux/INSTALL.zh-CN.md) · [Upgrade and rollback](docs/mcp/npm/INSTALL.md#updates).
 Windows requires x64 / Node ≥22.18; Linux requires x64 / glibc ≥2.36 / Node ≥22.19. These are prerelease packages. Fixed version configurations do not automatically switch versions; preserve old data and follow the copy-migration guide.
+
+**rc.13 adds reviewed-task document generation: 26 tools / 17 resources.** After an eligible review, generate and download a Chinese 7+1 taskbook example and workflow draft through MCP or the workbench. Frozen review binding, cancellation, atomic pair saving and save-only retry preserve the original review. [Changes and usage](docs/mcp/RC13.md).
 
 B353 conservatively repairs omitted operation kinds, extra path escaping and missing shared budget fields, preserving raw responses. Native Core reports remaining complete fixed budgets. [Release changes and acceptance](docs/mcp/RC12.md) · [Publication readback](docs/mcp/RC12-PUBLICATION.json).
 
@@ -115,9 +117,9 @@ All five come from saved 58618 records, retaining task trees, exact sources, ver
 
 **New in rc.10 / B345:** import complete L2/L3 directories through the five-step workbench UI or MCP. Read the [format specification and complete English examples](docs/mcp/npm/guides/DICTIONARIES.md). Model settings save separately from dictionaries. Existing tasks, failed jobs and rc.9 dictionaries are retained; the calculator algorithm is unchanged.
 
-**BoundaryXP MCP** connects through standard stdio to Cursor, Codex and compatible hosts, with **21 tools, 17 resources and a local browser workbench**. The Windows x64 package includes the compiled native Core; no separate 58618 installation or hosted BoundaryXP server is required.
+**BoundaryXP MCP** connects through standard stdio to Cursor, Codex and compatible hosts, with **26 tools, 17 resources and a local browser workbench**. The Windows x64 package includes the compiled native Core; no separate 58618 installation or hosted BoundaryXP server is required.
 
-1. **Install from npm:** use `boundaryxp-mcp@0.4.0-rc.12`, available through the `next` prerelease channel. GitHub Releases retain the matching archive and SHA-256.
+1. **Install from npm:** use `boundaryxp-mcp@0.4.0-rc.13`, available through the `next` prerelease channel. GitHub Releases retain the matching archive and SHA-256.
 2. **Install and connect:** follow the guide to configure the host's stdio MCP server.
 3. **Use your current host LLM:** the built-in host profile prepares instructions and accepts the host analysis through standard MCP tools. No separate model API key is required; an independent API profile remains optional.
 4. **Open the workbench:** import complete task text, preview and confirm the task tree, then analyze and inspect evidence and reports.
@@ -131,14 +133,14 @@ All five come from saved 58618 records, retaining task trees, exact sources, ver
 | Updates and maintenance | [Upgrade, rollback and troubleshooting guide](docs/mcp/npm/INSTALL.md#updates) |
 
 
-> **Current npm release:** boundaryxp-mcp 0.4.0-rc.12, B-353 / Windows x64, MIT. Start with the installation guide, 7+1 introduction, 21 tools and directory status. This product repository is public. Core implementation source remains in a separate private repository.
+> **Current npm release:** boundaryxp-mcp 0.4.0-rc.13, B-353 / Windows x64, MIT. Start with the installation guide, 7+1 introduction, 26 tools and directory status. This product repository is public. Core implementation source remains in a separate private repository.
 
 
 | Purpose | Document or page |
 |---|---|
 | Custom semantics | [L2/L3 dictionary format and English examples](docs/mcp/npm/guides/DICTIONARIES.md) |
 | Updates and maintenance | [Upgrade, rollback and troubleshooting guide](docs/mcp/npm/INSTALL.md#updates) |
-| npm release | [boundaryxp-mcp 0.4.0-rc.12](https://www.npmjs.com/package/boundaryxp-mcp) |
+| npm release | [boundaryxp-mcp 0.4.0-rc.13](https://www.npmjs.com/package/boundaryxp-mcp) |
 | Windows setup | [Windows installation guide · English](docs/mcp/INSTALL.en.md) |
 | Product overview | [MCP 7+1 product introduction · English](docs/mcp/npm/README.en.md) |
 | Tool reference | [21 MCP tools and input reference](docs/mcp/npm/guides/TOOLS.md) |

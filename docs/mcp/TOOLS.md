@@ -1,8 +1,6 @@
-# 21 个 MCP 工具 / MCP tool reference
+# 26 个 MCP 工具 / MCP tool reference
 
-**适用 / Applies to：`boundaryxp-mcp 0.4.0-rc.12` · B-353。** 2026-11-28 的 rc.12 实包案例确认 **21 个工具、17 项资源**。本工具说明在 2026-11-18 对照 rc.11 的清单、输入 Schema 和双语帮助整理，rc.12 未增删工具。rc.9 已新增自定义字典的格式、校验、导入三项工具；旧版本的工具数按其历史记录解释。
-
-The rc.12 packaged case confirmed **21 tools and 17 resources** on 2026-11-28. This reference was checked against rc.11 schemas and bilingual help on 2026-11-18; rc.12 adds or removes no tools. The three custom-dictionary tools were added in rc.9. Inventory verification does not claim execution acceptance of every tool.
+**rc.13 / B353：26 tools, 17 resources.** 新增五项评审后文档工具，原 21 项保留。文档正文为中文，原评审报告仍为中英双语。
 
 [导航 / Index](README.md) · [L2/L3 中文规范与示例](npm/guides/DICTIONARIES.zh-CN.md) · [Dictionary format and examples](npm/guides/DICTIONARIES.md)
 
@@ -138,3 +136,19 @@ Dictionaries are UTF-8 JSON, at most **256 KiB** and **1–512 entries** per pac
 - `project_id`、`revision`、`job_id` 分别标识项目、精确快照与作业，不混用“当前”结果。对要求 `request_id` 的操作，每个新操作使用新的 UUID；同 ID 同参数取原操作结果，不靠换 ID 静默重试。 / Keep project, revision and job identities distinct. For operations requiring `request_id`, use a new UUID per new operation and retain idempotency instead of silently retrying with new IDs.
 - `bx_result_get` 不重跑、不自动翻译；首次报告翻译是工作台中另行明确触发的模型操作。 / Reading a result does not rerun analysis or translate; first-time translation is a separate explicit workbench model operation.
 - LLM 解释、Core 程序核验、词库校验和业务裁决分别记录。引文匹配或确定性计算不自动证明语义解释正确。`business_decision` 和 `execution_authorization` 均保持 null。 / Interpretation, Core checks, resource validation and business decisions have distinct scopes. Exact quotations or deterministic computation do not prove interpretation correct; both authorization fields remain null.
+
+## rc.13 评审后文档 / Reviewed-task documents
+
+| 工具 / Tool | 用途 / Purpose |
+|---|---|
+| `bx_documents_prepare` | 绑定原评审并返回完整宿主指令 / Freeze the approved review and return instructions |
+| `bx_documents_complete` | 提交宿主撰写的两份 JSON 正文 / Submit both host-written drafts |
+| `bx_documents_get` | 查询状态、制品与下载 / Read status, artifacts and downloads |
+| `bx_documents_cancel` | 取消生成并保留记录 / Cancel while retaining history |
+| `bx_documents_retry_save` | 只重试保存，不重新生成 / Save-only retry without generation |
+
+使用示例：“基于此项目已通过的评审，生成 7+1 任务书样例和模板草案；保留原评审，给出两份下载。”
+
+Example: “Use this project's approved review to generate the taskbook example and workflow draft; preserve the review and return both downloads.”
+
+需指定 `project_id`、`result_revision`、`result_key` 和新 `request_id`，完整读取指令；提交时使用独立 `submission_id` 与准备摘要。失败保留原始响应，不自动重试。草案需人工确认，不授予执行权。详见 [rc.13](RC13.md)。

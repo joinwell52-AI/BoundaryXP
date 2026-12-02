@@ -1,5 +1,7 @@
 **简体中文** | [English](https://www.npmjs.com/package/boundaryxp-mcp#english)
 
+rc.13 新增评审后文档：原任务的 LLM 判断及同范围边界计算通过后，用 `bx_documents_prepare` 绑定评审快照；当前宿主 LLM 生成，再用 `bx_documents_complete` 提交。`bx_documents_get` 读取并下载成对保存的中文 7+1 任务书样例、可复用工作模板草案。支持取消和仅重试保存，原评审与失败记录保留。新草案需人工确认，不授予执行权；中英文评审报告仍同时保留。
+
 > rc.12 / B353：修复运算类型漏填、Windows 路径引文重复转义与预算明细共同字段漏填。仅按明确且无冲突的结构和原文补全，原始响应与补全记录保留；原生 Core 输出完整固定预算的剩余金额。
 
 B348 一次分析保存中英文两份完整报告，共用计算核验。`bx_result_get` 支持 `language: "zh-CN"` 或 `"en"`，返回单语及双语 Markdown；历史报告保留。API 模式先连接验证、获取型号，再选择保存；证据面板支持折叠。
@@ -10,11 +12,11 @@ B348 一次分析保存中英文两份完整报告，共用计算核验。`bx_re
 
 从完整任务要求形成带原文证据的 **7+1 关联表示**，检查父子任务及其组合约束，追溯为什么**越界、未越界，或信息不全**。报告分别保留 LLM 判断、原生计算器复核、原文依据和未明确项。
 
-**boundaryxp-mcp 0.4.0-rc.12 · B-353 · Windows x64 · Node.js ≥22.18 · MIT · 预发行版**
+**boundaryxp-mcp 0.4.0-rc.13 · B-353 · Windows x64 · Node.js ≥22.18 · MIT · 预发行版**
 
 [安装与升级](https://github.com/joinwell52-AI/BoundaryXP/blob/main/docs/mcp/npm/INSTALL.zh-CN.md) · [中文产品仓库](https://github.com/joinwell52-AI/BoundaryXP/blob/main/README.zh-CN.md) · [发行下载](https://github.com/joinwell52-AI/BoundaryXP/releases)
 
-通过标准 **stdio MCP** 接入 Cursor、Codex 等宿主。一个包包含 **21 个工具、17 项资源、中英文内置帮助、编译后的 Core 和本地浏览器工作台**。无需另装 BoundaryXP 工作台或自建 BoundaryXP 服务器。本页 Windows x64 包使用 latest/next 渠道；Linux x64 使用独立 linux 渠道，要求 glibc ≥2.36。尚无 macOS 原生包。
+通过标准 **stdio MCP** 接入 Cursor、Codex 等宿主。一个包包含 **26 个工具、17 项资源、中英文内置帮助、编译后的 Core 和本地浏览器工作台**。无需另装 BoundaryXP 工作台或自建 BoundaryXP 服务器。本页 Windows x64 包使用 latest/next 渠道；Linux x64 使用独立 linux 渠道，要求 glibc ≥2.36。尚无 macOS 原生包。
 
 ## 7+1 核对什么？
 
@@ -75,7 +77,7 @@ B348 一次分析保存中英文两份完整报告，共用计算核验。`bx_re
   "mcpServers": {
     "BoundaryXP": {
       "command": "npx.cmd",
-      "args": ["--yes", "boundaryxp-mcp@0.4.0-rc.12", "--data-root", "C:/BXP/data"]
+      "args": ["--yes", "boundaryxp-mcp@0.4.0-rc.13", "--data-root", "C:/BXP/data"]
     }
   }
 }
@@ -83,7 +85,7 @@ B348 一次分析保存中英文两份完整报告，共用计算核验。`bx_re
 
 这个入口固定版本，不自动升级。Codex、API 配置和管理安装升级见[中文安装指南](https://github.com/joinwell52-AI/BoundaryXP/blob/main/docs/mcp/npm/INSTALL.zh-CN.md)。已有用户沿用自己的数据与配置路径。
 
-连接后应显示 **21 个工具**，在聊天里说：
+连接后应显示 **26 个工具**，在聊天里说：
 
 > 调用 BoundaryXP 的 bx_capabilities 和 bx_workbench_open，返回版本及工作台地址，不提交分析。
 

@@ -1,5 +1,21 @@
 # BXP MCP 输入输出合同
 
+## rc.13 / B353 评审后文档
+
+`bx_documents_prepare(project_id,result_revision,result_key,request_id)` 只接受原 LLM 任务书结论与同范围程序边界核验均通过的精确评审。复算快照、缺失/错误引用、越界或未决不冒充原评审通过。读取返回的 `instructions_artifact` 全部分页，由当前宿主 LLM 撰写两份中文正文。
+
+`bx_documents_complete(project_id,request_id,submission_id,preparation_sha256,response)` 以独立 UUID `submission_id` 提交 JSON 字符串，最多 4 MiB；相同提交重复获取原回执，不重复生成。提交成功不等于保存成功。`bx_documents_get` 返回状态、失败、两份 Markdown 的摘要/字节/工件引用和本机下载 URL。
+
+`bx_documents_cancel` 保留请求历史。`bx_documents_retry_save` 仅在 `can_retry_save:true` 时用原请求重存已校验候选，0 次新模型请求。主机中断且尚无候选时，必须显式新建请求，不静默自动重试。两份文件在同一目录原子发布；只完成一份时没有可下载的成功结果。
+
+The five document tools preserve existing tool parameters. Prepare binds the exact approved review and dictionary; complete submits host-written JSON with a separate idempotency key; get returns status and integrity-checked Markdown artifacts. Cancel retains history. Retry-save never invokes a model. A disconnected preparation without a validated candidate requires an explicit new request. These Chinese drafts are separate from bilingual assessment reports and grant no execution authority.
+
+## rc.11 / B348 双语报告
+
+`bx_result_get` 新增可选 `language`（`zh-CN` / `en`），仍要求精确 `project_id` 和 `revision`。返回的 `report` 对应实际语言，`report_language` 说明实际语言，`requested_language_available` 说明所请求语言是否存在；`reports` 包含已保存的两份报告引用，`bilingual_report` 为合并 Markdown 引用。旧单语结果继续返回原文，缺失另一语言时 `requested_language_available:false`、`bilingual_report:null`，不触发翻译。
+
+新分析的 prepare 规范要求一次返回两份完整报告。只提交一种语言会保留失败记录，不覆盖先前有效结果。默认宿主模式不要求额外模型 API，21 个工具和 17 项资源数量不变。
+
 ## rc.9 本地候选：自定义字典
 
 新增 `bx_dictionary_format`、`bx_dictionary_validate`、`bx_dictionary_import`，共21工具/17资源。原18工具和原内置字典身份保持兼容。规范为 `boundaryxp-custom-dictionary/1`，JSON Schema与四份中英文L2/L3示例随包交付，亦能通过MCP资源和工作台下载。

@@ -1,4 +1,12 @@
-# 当前版本 / Current release: 0.4.0-rc.12
+# 当前版本 / Current release: 0.4.0-rc.13
+
+2026-12-02：rc.13 / B353 新增五项评审后文档工具，生成中文任务书样例和工作模板草案，原评审、失败记录和历史任务保留。Windows / Linux 共 26 个工具、17 项资源。中英文帮助与页面下载均可使用，原有中英分析报告保留。
+
+rc.13 adds five tools for documents derived from an approved review, with frozen review binding, atomic pair saving, cancellation and save-only retry. Document bodies are Chinese; controls/help are bilingual. Original reviews are retained. Existing installations are not replaced by publication.
+
+**[rc.13 更新与用法 / Changes](RC13.md)** · [验收 / Acceptance](RC13-ACCEPTANCE.json) · [实际发布 / Publication](RC13-PUBLICATION.json) · [npm](https://www.npmjs.com/package/boundaryxp-mcp)
+
+## 历史 / History: 0.4.0-rc.12
 
 2026-11-28：Windows `0.4.0-rc.12` / Linux `0.4.0-rc.12-linux.1`，基于 B353。修复运算类型漏交、路径引文重复转义和预算明细共同字段漏填；仅在明确且无冲突的结构及原文条件下补全。原生 Core 已重新编译，返回完整固定加法预算的剩余额度。原始响应和补全记录保留。
 

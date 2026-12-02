@@ -10,6 +10,8 @@
 
 ## 简体中文
 
+rc.13 新增评审后文档：原任务的 LLM 判断及同范围边界计算通过后，用 `bx_documents_prepare` 绑定评审快照；当前宿主 LLM 生成，再用 `bx_documents_complete` 提交。`bx_documents_get` 读取并下载成对保存的中文 7+1 任务书样例、可复用工作模板草案。支持取消和仅重试保存，原评审与失败记录保留。新草案需人工确认，不授予执行权；中英文评审报告仍同时保留。
+
 > rc.12 / B353：修复运算类型漏填、Windows 路径引文重复转义与预算明细共同字段漏填。仅按明确且无冲突的结构和原文补全，原始响应与补全记录保留；原生 Core 输出完整固定预算的剩余金额。
 
 B348 一次分析保存中英文两份完整报告，共用计算核验。`bx_result_get` 支持 `language: "zh-CN"` 或 `"en"`，返回单语及双语 Markdown；历史报告保留。API 模式先连接验证、获取型号，再选择保存；证据面板支持折叠。
@@ -19,11 +21,11 @@ B348 一次分析保存中英文两份完整报告，共用计算核验。`bx_re
 
 从完整任务要求形成带原文证据的 **7+1 关联表示**，检查父子任务及其组合约束，追溯为什么**越界、未越界，或信息不全**。报告分别保留 LLM 判断、原生计算器复核、原文依据和未明确项。
 
-**boundaryxp-mcp 0.4.0-rc.12 · B-353 · Windows x64 · Node.js ≥22.18 · MIT · 预发行版**
+**boundaryxp-mcp 0.4.0-rc.13 · B-353 · Windows x64 · Node.js ≥22.18 · MIT · 预发行版**
 
 [安装与升级](#中文安装与升级) · [中文产品仓库](https://github.com/joinwell52-AI/BoundaryXP/blob/main/README.zh-CN.md) · [发行下载](https://github.com/joinwell52-AI/BoundaryXP/releases)
 
-通过标准 **stdio MCP** 接入 Cursor、Codex 等宿主。一个包包含 **21 个工具、17 项资源、中英文内置帮助、编译后的 Core 和本地浏览器工作台**。无需另装 BoundaryXP 工作台或自建 BoundaryXP 服务器。本页 Windows x64 包使用 latest/next 渠道；Linux x64 使用独立 linux 渠道，要求 glibc ≥2.36。尚无 macOS 原生包。
+通过标准 **stdio MCP** 接入 Cursor、Codex 等宿主。一个包包含 **26 个工具、17 项资源、中英文内置帮助、编译后的 Core 和本地浏览器工作台**。无需另装 BoundaryXP 工作台或自建 BoundaryXP 服务器。本页 Windows x64 包使用 latest/next 渠道；Linux x64 使用独立 linux 渠道，要求 glibc ≥2.36。尚无 macOS 原生包。
 
 ### 7+1 核对什么？
 
@@ -84,7 +86,7 @@ B348 一次分析保存中英文两份完整报告，共用计算核验。`bx_re
   "mcpServers": {
     "BoundaryXP": {
       "command": "npx.cmd",
-      "args": ["--yes", "boundaryxp-mcp@0.4.0-rc.12", "--data-root", "C:/BXP/data"]
+      "args": ["--yes", "boundaryxp-mcp@0.4.0-rc.13", "--data-root", "C:/BXP/data"]
     }
   }
 }
@@ -92,7 +94,7 @@ B348 一次分析保存中英文两份完整报告，共用计算核验。`bx_re
 
 这个入口固定版本，不自动升级。Codex、API 配置和管理安装升级见[中文安装指南](#中文安装与升级)。已有用户沿用自己的数据与配置路径。
 
-连接后应显示 **21 个工具**，在聊天里说：
+连接后应显示 **26 个工具**，在聊天里说：
 
 > 调用 BoundaryXP 的 bx_capabilities 和 bx_workbench_open，返回版本及工作台地址，不提交分析。
 
@@ -138,7 +140,7 @@ B348 一次分析保存中英文两份完整报告，共用计算核验。`bx_re
 
 [产品介绍](#简体中文)
 
-**boundaryxp-mcp 0.4.0-rc.12 · B-353 · Windows x64 · Node.js ≥22.18（实测 24.19.0）**
+**boundaryxp-mcp 0.4.0-rc.13 · B-353 · Windows x64 · Node.js ≥22.18（实测 24.19.0）**
 
 本指南采用固定启动器的管理安装，支持可选自动升级。[快速接入](#快速接入-mcp-宿主)则直接使用固定版本 npx 命令，两者提供相同 MCP 工具。Linux x64 使用独立 linux 渠道，要求 glibc ≥2.36；尚无 macOS 原生包。
 
@@ -152,7 +154,7 @@ $BxpHome = Join-Path $BxpRoot 'install'
 $BxpData = Join-Path $BxpRoot 'data'
 $BxpSettings = Join-Path $BxpRoot 'settings'
 if (Test-Path (Join-Path $BxpHome 'active.json')) { throw 'Already installed: use update' }
-npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.12 bxp install --home $BxpHome --version 0.4.0-rc.12
+npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.13 bxp install --home $BxpHome --version 0.4.0-rc.13
 if ($LASTEXITCODE -ne 0) { throw 'Installation failed' }
 $BxpLauncher = Join-Path $BxpHome 'launcher.mjs'
 New-Item -ItemType Directory -Path $BxpSettings -Force | Out-Null
@@ -164,7 +166,7 @@ if (!(Test-Path $BxpEnv)) { [IO.File]::WriteAllText($BxpEnv, "# Model API config
 node $BxpLauncher --manage status
 ```
 
-安装回执应显示 `READY`、`probe.passed:true` 和版本 `0.4.0-rc.12`。安装器下载指定 npm 版本、校验完整性并探测原生 MCP。安装依赖需要联网，无需编译器、exe 安装器、另外安装 BoundaryXP 工作台或自建服务器。空 API profile 列表仍保留内置 host 配置，可用当前宿主 LLM 分析。
+安装回执应显示 `READY`、`probe.passed:true` 和版本 `0.4.0-rc.13`。安装器下载指定 npm 版本、校验完整性并探测原生 MCP。安装依赖需要联网，无需编译器、exe 安装器、另外安装 BoundaryXP 工作台或自建服务器。空 API profile 列表仍保留内置 host 配置，可用当前宿主 LLM 分析。
 
 #### Cursor 接入
 
@@ -174,7 +176,7 @@ $BxpConfig = Join-Path $BxpWorkspace '.cursor\mcp.json'
 node $BxpLauncher --manage configure --config $BxpConfig --data-root $BxpData --profiles $BxpProfiles --env-file $BxpEnv
 ```
 
-在 Cursor 打开这个工作区，在 MCP 设置启用 BoundaryXP。看到 **21 个工具** 后，在聊天里说：
+在 Cursor 打开这个工作区，在 MCP 设置启用 BoundaryXP。看到 **26 个工具** 后，在聊天里说：
 
 > 只通过 BoundaryXP MCP 调用 bx_capabilities、bx_profiles_list 和 bx_workbench_open，返回实际版本和工作台地址；不用终端替代，不提交分析。
 
@@ -256,7 +258,7 @@ BOUNDARYXP_API_KEY=REPLACE_WITH_YOUR_KEY
 **rc.11 → rc.12：不卸载旧版，使用原安装目录和数据路径执行下面的升级命令。** 本轮验证保留任务、失败记录、字典、模型配置和旧单语报告，并支持回滚。更早的 rc.8 自动检查固定期待 18 工具；仍使用 rc.8 的用户也应调用目标版本安装器，不使用旧版自动检查。
 
 ```powershell
-npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.12 bxp update --home $BxpHome --version 0.4.0-rc.12 --migrate-data $BxpData
+npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.13 bxp update --home $BxpHome --version 0.4.0-rc.13 --migrate-data $BxpData
 ```
 
 不要先删除旧版。升级保留任务、失败记录及宿主、模型配置。核心运行包摘要变化时，需显式指定 `--migrate-data <原数据目录>`，复制并校验后保留原目录。本版 MCP 运行包与原生 Core 摘要均变化，已重新编译并核对 B353 计算合同。升级需用原数据路径执行 --migrate-data，校验复制后的新目录并保留原目录。
@@ -270,9 +272,9 @@ npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.12 bxp update --home $BxpHome --
 如果宿主命令直接是 `npx.cmd --yes boundaryxp-mcp@0.4.0-rc.8 ...`，没有管理安装目录，不要直接改成 rc.9 后指向旧数据。先完成作业并断开相关客户端，将 `$BxpData` 设为原数据目录，`$BxpHome` 设为一个新的空安装目录，再执行：
 
 ```powershell
-npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.12 bxp install --home $BxpHome --version 0.4.0-rc.8
+npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.13 bxp install --home $BxpHome --version 0.4.0-rc.8
 if ($LASTEXITCODE -ne 0) { throw 'Bootstrap installation failed' }
-npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.12 bxp update --home $BxpHome --version 0.4.0-rc.12 --migrate-data $BxpData
+npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.13 bxp update --home $BxpHome --version 0.4.0-rc.13 --migrate-data $BxpData
 if ($LASTEXITCODE -ne 0) { throw 'Migration failed' }
 ```
 
@@ -328,6 +330,8 @@ node $BxpLauncher --manage auto-update --mode off
 
 ## English
 
+rc.13 adds reviewed documents: after the original LLM judgment and same-scope boundary checks pass, call `bx_documents_prepare` to bind the exact review, generate with the current host LLM, and submit via `bx_documents_complete`. `bx_documents_get` reads and downloads the paired Chinese 7+1 taskbook example and reusable workflow template draft. Cancellation and save-only retry preserve the original review and failures. Drafts require human confirmation and grant no execution authority; bilingual assessment reports remain available.
+
 > rc.12 / B353: recover omitted operation kinds, an extra Windows-path escaping layer, and missing shared budget-allocation fields only from explicit, unambiguous input and exact source matches. Original responses and adaptation receipts are preserved. The native Core reports remaining complete fixed budget.
 
 B348 saves complete Chinese and English reports from one analysis, sharing native verification. `bx_result_get` supports `language: "zh-CN"` or `"en"` and returns `reports` and `bilingual_report`. Legacy reports remain readable. API mode verifies credentials and fetches models before selection/save; the evidence panel supports collapse.
@@ -337,11 +341,11 @@ B348 saves complete Chinese and English reports from one analysis, sharing nativ
 
 Turn complete task requirements into evidence-backed **7+1 relationships**. Inspect parent–child tasks and their combined constraints, then trace why a result is **out of bounds, within bounds or incomplete**. LLM judgments and native calculator results are recorded separately, alongside original evidence and unspecified conditions.
 
-**boundaryxp-mcp 0.4.0-rc.12 · B-353 · Windows x64 · Node.js ≥22.18 · MIT · Prerelease**
+**boundaryxp-mcp 0.4.0-rc.13 · B-353 · Windows x64 · Node.js ≥22.18 · MIT · Prerelease**
 
 [Installation and upgrades](#installation-and-upgrades) · [Public repository](https://github.com/joinwell52-AI/BoundaryXP) · [Releases](https://github.com/joinwell52-AI/BoundaryXP/releases)
 
-Connect through standard **stdio MCP** in Cursor, Codex or compatible hosts. The package includes **21 tools, 17 resources, English and Chinese built-in help, a compiled Core and a local browser workbench**. No separate BoundaryXP installation or hosted BoundaryXP server is required. Linux x64 is distributed separately through the linux channel (glibc >=2.36); no macOS native package is available.
+Connect through standard **stdio MCP** in Cursor, Codex or compatible hosts. The package includes **26 tools, 17 resources, English and Chinese built-in help, a compiled Core and a local browser workbench**. No separate BoundaryXP installation or hosted BoundaryXP server is required. Linux x64 is distributed separately through the linux channel (glibc >=2.36); no macOS native package is available.
 
 ### What does 7+1 mean?
 
@@ -402,7 +406,7 @@ Requires Windows x64, Node.js ≥22.18 and npm; tested with Node 24.19.0. Initia
   "mcpServers": {
     "BoundaryXP": {
       "command": "npx.cmd",
-      "args": ["--yes", "boundaryxp-mcp@0.4.0-rc.12", "--data-root", "C:/BXP/data"]
+      "args": ["--yes", "boundaryxp-mcp@0.4.0-rc.13", "--data-root", "C:/BXP/data"]
     }
   }
 }
@@ -410,7 +414,7 @@ Requires Windows x64, Node.js ≥22.18 and npm; tested with Node 24.19.0. Initia
 
 This entry pins a version and does not auto-update. For Codex, API setup and managed updates, follow the [English installation guide](#installation-and-upgrades). Existing users must retain their original data and settings paths.
 
-After connection, expect **21 tools**. Ask:
+After connection, expect **26 tools**. Ask:
 
 > Call BoundaryXP bx_capabilities and bx_workbench_open; return the version and workbench URL without submitting analysis.
 
@@ -456,7 +460,7 @@ B348 saves complete Chinese and English reports from one analysis, sharing nativ
 
 [Product introduction](#english)
 
-**boundaryxp-mcp 0.4.0-rc.12 · B-353 · Windows x64 · Node.js ≥22.18 (tested: 24.19.0)**
+**boundaryxp-mcp 0.4.0-rc.13 · B-353 · Windows x64 · Node.js ≥22.18 (tested: 24.19.0)**
 
 This guide describes a managed installation with a stable launcher and optional automatic updates. The [quick start](#quick-start-with-an-mcp-host) uses a pinned npx command instead. Both provide the same MCP tools. Linux x64 is distributed separately through the linux channel (glibc ≥2.36). No macOS native package is available.
 
@@ -470,7 +474,7 @@ $BxpHome = Join-Path $BxpRoot 'install'
 $BxpData = Join-Path $BxpRoot 'data'
 $BxpSettings = Join-Path $BxpRoot 'settings'
 if (Test-Path (Join-Path $BxpHome 'active.json')) { throw 'Already installed: use update' }
-npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.12 bxp install --home $BxpHome --version 0.4.0-rc.12
+npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.13 bxp install --home $BxpHome --version 0.4.0-rc.13
 if ($LASTEXITCODE -ne 0) { throw 'Installation failed' }
 $BxpLauncher = Join-Path $BxpHome 'launcher.mjs'
 New-Item -ItemType Directory -Path $BxpSettings -Force | Out-Null
@@ -482,7 +486,7 @@ if (!(Test-Path $BxpEnv)) { [IO.File]::WriteAllText($BxpEnv, "# Model API config
 node $BxpLauncher --manage status
 ```
 
-Expect `READY`, `probe.passed:true` and version `0.4.0-rc.12` in the installation receipt. The installer downloads the exact npm version, checks integrity and probes the native MCP. Internet access is required for package dependencies. No compiler, executable installer, separate BoundaryXP workbench or hosted BoundaryXP server is needed. Empty API profiles retain the built-in host profile for analysis with your current MCP host LLM.
+Expect `READY`, `probe.passed:true` and version `0.4.0-rc.13` in the installation receipt. The installer downloads the exact npm version, checks integrity and probes the native MCP. Internet access is required for package dependencies. No compiler, executable installer, separate BoundaryXP workbench or hosted BoundaryXP server is needed. Empty API profiles retain the built-in host profile for analysis with your current MCP host LLM.
 
 #### Cursor
 
@@ -492,7 +496,7 @@ $BxpConfig = Join-Path $BxpWorkspace '.cursor\mcp.json'
 node $BxpLauncher --manage configure --config $BxpConfig --data-root $BxpData --profiles $BxpProfiles --env-file $BxpEnv
 ```
 
-Open that workspace in Cursor and enable BoundaryXP in MCP settings. After **21 tools** appear, ask:
+Open that workspace in Cursor and enable BoundaryXP in MCP settings. After **26 tools** appear, ask:
 
 > Only use BoundaryXP MCP to call bx_capabilities, bx_profiles_list and bx_workbench_open. Return the actual version and workbench URL. Do not use a terminal substitute or submit analysis.
 
@@ -574,7 +578,7 @@ Keep your existing installation, data and settings paths. Back up complete data 
 **rc.11 to rc.12: keep the existing installation and data paths and use the update command below.** Migration and rollback preserve tasks, failures, dictionaries, provider settings and legacy monolingual reports. Older rc.8 installations must also use the target-version installer because their automatic probe expects exactly 18 tools.
 
 ```powershell
-npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.12 bxp update --home $BxpHome --version 0.4.0-rc.12 --migrate-data $BxpData
+npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.13 bxp update --home $BxpHome --version 0.4.0-rc.13 --migrate-data $BxpData
 ```
 
 Do not delete the old release first. Updates preserve task data, failed records and host/provider settings. This update changes both the MCP runtime and native Core digests. Windows and Linux modules are rebuilt and verified against B353. Use `--migrate-data <original-data-directory>` for a verified copy; the original directory is retained.
@@ -588,9 +592,9 @@ The unpublished rc.2 local test package used a different package name; use the n
 If your host directly runs `npx.cmd --yes boundaryxp-mcp@0.4.0-rc.8 ...` without a managed installation, do not just change the package version against the old data directory. Finish jobs and disconnect matching clients. Set `$BxpData` to the existing data directory and `$BxpHome` to a new empty installation directory, then run:
 
 ```powershell
-npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.12 bxp install --home $BxpHome --version 0.4.0-rc.8
+npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.13 bxp install --home $BxpHome --version 0.4.0-rc.8
 if ($LASTEXITCODE -ne 0) { throw 'Bootstrap installation failed' }
-npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.12 bxp update --home $BxpHome --version 0.4.0-rc.12 --migrate-data $BxpData
+npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.13 bxp update --home $BxpHome --version 0.4.0-rc.13 --migrate-data $BxpData
 if ($LASTEXITCODE -ne 0) { throw 'Migration failed' }
 ```
 
@@ -626,7 +630,7 @@ After disconnecting clients, use `node $BxpLauncher --manage rollback` to restor
 | Symptom | What to check |
 |---|---|
 | Connecting or zero tools | Node absolute path, MCP output, JSON encoding and `--manage status`. Run `--manage doctor` for an isolated MCP/HTTP probe. |
-| 21 tools but chat cannot find them | Start a new Agent chat after connection. |
+| 26 tools but chat cannot find them | Start a new Agent chat after connection. |
 | COMPILER_BUSY | Wait for the existing job or explicitly cancel it; do not submit duplicates. |
 | JOINT_RESPONSE_NOT_JSON | Preserve the error and original response. A malformed response is not a valid boundary judgment. |
 | PROFILE_NOT_FOUND or API 401/403/429 | Profile, key, provider access and quota. Do not automatically retry paid analysis. |
@@ -638,6 +642,6 @@ Closing the browser does not stop MCP. Disconnecting the last MCP client stops t
 To stop using MCP, remove only its host entry and retain data/settings. Report the version, error code and a redacted minimal example; never share credentials or personal task stores.
 
 
-Custom L2/L3: bx_dictionary_format, bx_dictionary_validate and bx_dictionary_import; workbench upload and validation. [Format, examples and workflow](https://github.com/joinwell52-AI/BoundaryXP/blob/main/docs/mcp/npm/guides/DICTIONARIES.md). Available from rc.9; rediscover 21 tools and 17 resources after upgrading.
+Custom L2/L3: bx_dictionary_format, bx_dictionary_validate and bx_dictionary_import; workbench upload and validation. [Format, examples and workflow](https://github.com/joinwell52-AI/BoundaryXP/blob/main/docs/mcp/npm/guides/DICTIONARIES.md). Available from rc.9; rediscover 26 tools and 17 resources after upgrading.
 
 [简体中文](#简体中文) · [Back to language selection](#boundaryxp--bxp)
