@@ -51,7 +51,7 @@
 | **[GitHub releases and guides](https://github.com/joinwell52-AI/BoundaryXP/releases)** | Compiled archives, SHA-256, bilingual installation, upgrade and release evidence |
 | **[Glama — BoundaryXP](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | Dedicated public listing and tool descriptions. Its generated `0.4.0` label maps to the rc.12 Linux build; label correction is pending |
 | **[MCPServers — BoundaryXP](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | Dedicated public listing with an npm link; the summary and README still contain older versions |
-| **[Serverdex — BoundaryXP](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | Dedicated public listing with repository/npm links; cached versions and commands may be stale |
+| **[Serverdex — BoundaryXP](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | rc.13 / 26-tool description saved and publicly read back December 2; generated version and commands still cache rc.12 |
 | **[TensorBlock — merged directory entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | Search this page for `BoundaryXP`; the main-branch entry includes rc.12. [Web index](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093) is an additional route; it could not be rechecked on November 29 |
 
 **Install:** [Windows English](docs/mcp/INSTALL.en.md) · [Windows 中文](docs/mcp/INSTALL.zh-CN.md) · [Linux/Docker English](docs/mcp/linux/INSTALL.en.md) · [Linux/Docker 中文](docs/mcp/linux/INSTALL.zh-CN.md) · [Upgrade and rollback](docs/mcp/npm/INSTALL.md#updates).
@@ -63,13 +63,13 @@ B353 conservatively repairs omitted operation kinds, extra path escaping and mis
 
 ### Pending reviews and previously observed directories
 
-Public listing content rechecked November 29, 2026; PR states below were last checked November 28. Pending submissions are not counted among the seven public entries above.
+Release sources, Serverdex and PRs checked December 2, 2026; other directory observations retain their stated dates. [rc.13 publication receipts](docs/mcp/RC13-PUBLICATION.json). npm metadata and anonymous downloads pass; its default webpage remains behind a browser security challenge. Glama rc.13 owner-side validation needs login. Pending submissions are not counted among the seven public entries above.
 
 | Entry | Current state |
 |---|---|
-| [TensorBlock follow-up #7216](https://github.com/TensorBlock/awesome-mcp-servers/pull/7216) | Additional Glama evidence awaits review; the rc.12 entry from [#7184](https://github.com/TensorBlock/awesome-mcp-servers/pull/7184) is already merged |
-| [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | Entry and PR updated to rc.12; maintainer review pending |
-| [OpenAI community plugin #57](https://github.com/openai/community-plugins/pull/57) | Candidate wrapper update and separate tests recorded in [directory status](docs/mcp/DISCOVERY.md); not approved for the official plugin catalog |
+| [TensorBlock rc.13 #7644](https://github.com/TensorBlock/awesome-mcp-servers/pull/7644) | rc.13 update pending; local catalog generation: 10,690 entries, zero errors. Previous #7184 and #7216 are merged |
+| [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | Entry and PR updated to rc.13; submission check passed, maintainer review pending |
+| [OpenAI community plugin #57](https://github.com/openai/community-plugins/pull/57) | Plugin 0.6.0 pins rc.13; four platform/Node suites passed 9/9 each, complete case and copy migration passed. Not approved for the official catalog |
 | [MCPwell category](https://mcpwell.com/categories/productivity/) | Previously observed listing; the November 29 page retrieval did not find BoundaryXP. Not a verified direct BXP link or a currently confirmed listing |
 | [ToolCenter directory](https://www.toolcenter.ai/en/mcp) | Previously observed Registry-synced listing; the November 29 page retrieval did not find BoundaryXP. Not counted as currently confirmed |
 

@@ -1,5 +1,19 @@
 # 在哪里查找 BoundaryXP？ / Discover BoundaryXP
 
+## 2026-12-02：rc.13 发布与同步 / Release and synchronization
+
+Windows `0.4.0-rc.13`（latest/next）和 Linux `0.4.0-rc.13-linux.1`（linux）已发布；匿名下载及 GitHub Releases 附件摘要与验收包一致。官方 Registry 的 latest 已读回 rc.13、active。新增评审后任务书样例和工作模板草案工具，总计 26 工具 / 17 资源，原评审和失败记录保留。[发行说明](RC13.md) · [验收](RC13-ACCEPTANCE.json) · [发布读回](RC13-PUBLICATION.json)。npm 默认网页仍停在浏览器安全验证，本轮不冒称已核对默认页渲染。
+
+| 平台 | 本轮实际状态 |
+|---|---|
+| Serverdex | rc.13 双语简介保存并公开读回；自动版本/命令仍为 rc.12 缓存，不能称整页同步 |
+| TensorBlock | #7184、#7216 已合并；新增 [#7644](https://github.com/TensorBlock/awesome-mcp-servers/pull/7644) 更新 rc.13，待审核。本地生成 10,690 条、零错误 |
+| punkpeye | [#19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) 原条目和正文已更新 rc.13；提交检查通过，待维护者审核；Glama 回链保留 |
+| OpenAI 社区插件 | [#57](https://github.com/openai/community-plugins/pull/57) 更新插件 0.6.0 / rc.13。Windows/Linux × Node 22.19/24.19 四组各 9/9，完整案例回放、双文档下载、复验及 66 文件复制迁移通过。仍待审核，不算官方目录上架 |
+| Glama | 公开 Dockerfile 已锁定 rc.13 Linux 包和摘要，本地 Docker 完整案例与镜像逐层源码排除通过；管理页登录失效，平台 rc.13 构建/发布待登录。旧 rc.12 构建及自动 `0.4.0` 编号保留原证据 |
+
+**English:** npm archives, GitHub release assets and the official Registry latest record are verified at rc.13. Serverdex's description is updated, while generated fields still cache rc.12. TensorBlock #7644, punkpeye #19484 and OpenAI #57 contain rc.13 updates and await review. Plugin 0.6.0 passed four native installation suites plus complete case and migration checks. Glama owner login is required for rc.13 platform verification; local Docker validation does not substitute for it. The default npm webpage remains behind a browser security challenge. Other directories below retain their earlier observation dates. Original Core source and existing installations/configuration, including 58618, were not changed or disclosed.
+
 ## 2026-11-29：公开查找入口集中到首页 / Public discovery links
 
 中英文 README 顶部增加 `find-bxp` 跳转，并集中列出 npm、官方 Registry、GitHub、Glama、MCPServers、Serverdex、TensorBlock 七个公开入口。TensorBlock 采用本轮实际读到 BoundaryXP rc.12 条目的上游主分支目录；网站索引读取失败，不据此断言条目消失。MCPServers 与 Serverdex 可读到 BXP 专属页面，但有旧版本缓存，不将可查到等同于已同步版本。
