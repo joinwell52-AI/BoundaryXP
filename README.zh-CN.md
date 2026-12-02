@@ -54,7 +54,7 @@
 | **[Glama：BoundaryXP 专属页面](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | rc.13 原生构建及 26 工具 / 17 资源发现通过；发行被旧 `0.4.0` 编号阻塞。[实测记录](docs/mcp/GLAMA-RC13.md) |
 | **[MCPServers：BoundaryXP 专属页面](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | 已公开收录并提供 npm 链接；简介与正文仍有旧版本缓存 |
 | **[Serverdex：BoundaryXP 专属页面](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | 12 月 2 日已保存并公开读回 rc.13 / 26 工具说明；自动生成的版本及安装命令仍缓存 rc.12 |
-| **[TensorBlock：已合并目录条目](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | 页内搜索 `BoundaryXP`，主分支已有 rc.12；另有[网站索引入口](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093)，11 月 29 日未能重新核实该网站页面 |
+| **[TensorBlock：已合并目录条目](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | 页内搜索 `BoundaryXP`，12 月 2 日已核实主分支为 rc.13，含 Windows/Linux 安装命令、26 工具和 17 资源；另有[网站索引入口](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093)，网站缓存未重新核实 |
 
 **安装指南：** [Windows 中文](docs/mcp/INSTALL.zh-CN.md) · [Windows English](docs/mcp/INSTALL.en.md) · [Linux/Docker 中文](docs/mcp/linux/INSTALL.zh-CN.md) · [Linux/Docker English](docs/mcp/linux/INSTALL.en.md) · [升级与回滚](docs/mcp/npm/INSTALL.md#updates)。
 Windows 要求 x64 / Node ≥22.18；Linux 要求 x64 / glibc ≥2.36 / Node ≥22.19。当前仍为预发行版本。固定版本配置不会自动跳版；升级请保留原数据并按复制迁移指南操作。
@@ -67,7 +67,7 @@ B353 对漏交运算类型、引文路径多重反斜杠、预算共同字段漏
 
 | 入口 | 当前情况 |
 |---|---|
-| [TensorBlock rc.13 PR #7644](https://github.com/TensorBlock/awesome-mcp-servers/pull/7644) | rc.13 更新待审核；本地目录生成 10,690 条、零错误。此前 #7184 和 #7216 均已合并 |
+| [TensorBlock rc.13 PR #7644](https://github.com/TensorBlock/awesome-mcp-servers/pull/7644) | 12 月 2 日已合并，主分支 rc.13 条目已读回；本地目录生成 10,690 条、零错误。此前 #7184 和 #7216 均已合并 |
 | [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | 实际条目和 PR 已更新 rc.13，提交检查通过，待维护者审核 |
 | [OpenAI 社区插件 #57](https://github.com/openai/community-plugins/pull/57) | 插件 0.6.0 锁定 rc.13，四组平台/Node 测试各 9/9，完整案例及复制迁移通过；尚未获官方插件目录批准 |
 | [MCPwell 分类页](https://mcpwell.com/categories/productivity/) | 此前核实过收录；11 月 29 日读取页面未找到 BoundaryXP，不作为当前已确认入口，也不是 BXP 专属详情页 |

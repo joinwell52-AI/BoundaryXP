@@ -52,7 +52,7 @@
 | **[Glama — BoundaryXP](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | rc.13 native build and 26-tool / 17-resource discovery passed; release creation is blocked by the prior `0.4.0` label. [Evidence](docs/mcp/GLAMA-RC13.md) |
 | **[MCPServers — BoundaryXP](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | Dedicated public listing with an npm link; the summary and README still contain older versions |
 | **[Serverdex — BoundaryXP](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | rc.13 / 26-tool description saved and publicly read back December 2; generated version and commands still cache rc.12 |
-| **[TensorBlock — merged directory entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | Search this page for `BoundaryXP`; the main-branch entry includes rc.12. [Web index](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093) is an additional route; it could not be rechecked on November 29 |
+| **[TensorBlock — merged directory entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | Search for `BoundaryXP`; verified December 2 on main: rc.13, Windows/Linux commands, 26 tools and 17 resources. The additional [web index](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093) cache was not rechecked |
 
 **Install:** [Windows English](docs/mcp/INSTALL.en.md) · [Windows 中文](docs/mcp/INSTALL.zh-CN.md) · [Linux/Docker English](docs/mcp/linux/INSTALL.en.md) · [Linux/Docker 中文](docs/mcp/linux/INSTALL.zh-CN.md) · [Upgrade and rollback](docs/mcp/npm/INSTALL.md#updates).
 Windows requires x64 / Node ≥22.18; Linux requires x64 / glibc ≥2.36 / Node ≥22.19. These are prerelease packages. Fixed version configurations do not automatically switch versions; preserve old data and follow the copy-migration guide.
@@ -67,7 +67,7 @@ Release sources, Serverdex and PRs checked December 2, 2026; other directory obs
 
 | Entry | Current state |
 |---|---|
-| [TensorBlock rc.13 #7644](https://github.com/TensorBlock/awesome-mcp-servers/pull/7644) | rc.13 update pending; local catalog generation: 10,690 entries, zero errors. Previous #7184 and #7216 are merged |
+| [TensorBlock rc.13 #7644](https://github.com/TensorBlock/awesome-mcp-servers/pull/7644) | Merged December 2; rc.13 entry verified on main. Local catalog generation: 10,690 entries, zero errors. Previous #7184 and #7216 are merged |
 | [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | Entry and PR updated to rc.13; submission check passed, maintainer review pending |
 | [OpenAI community plugin #57](https://github.com/openai/community-plugins/pull/57) | Plugin 0.6.0 pins rc.13; four platform/Node suites passed 9/9 each, complete case and copy migration passed. Not approved for the official catalog |
 | [MCPwell category](https://mcpwell.com/categories/productivity/) | Previously observed listing; the November 29 page retrieval did not find BoundaryXP. Not a verified direct BXP link or a currently confirmed listing |
