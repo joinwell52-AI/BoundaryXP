@@ -51,7 +51,7 @@
 | **[npm：下载安装 BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.13`，latest/next 渠道；Linux `0.4.0-rc.13-linux.1`，linux 渠道。同页中英文介绍与安装说明 |
 | **[官方 MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | rc.13 已登记为 active/latest，提供 npm 安装来源 |
 | **[GitHub 发行与指南](https://github.com/joinwell52-AI/BoundaryXP/releases)** | 编译包、SHA-256、中英文安装升级指南及版本验收证据 |
-| **[Glama：BoundaryXP 专属页面](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | 公开条目、功能和工具说明；平台自动编号 `0.4.0` 对应 rc.12 Linux 构建，编号纠正待处理 |
+| **[Glama：BoundaryXP 专属页面](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | rc.13 原生构建及 26 工具 / 17 资源发现通过；发行被旧 `0.4.0` 编号阻塞。[实测记录](docs/mcp/GLAMA-RC13.md) |
 | **[MCPServers：BoundaryXP 专属页面](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | 已公开收录并提供 npm 链接；简介与正文仍有旧版本缓存 |
 | **[Serverdex：BoundaryXP 专属页面](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | 12 月 2 日已保存并公开读回 rc.13 / 26 工具说明；自动生成的版本及安装命令仍缓存 rc.12 |
 | **[TensorBlock：已合并目录条目](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | 页内搜索 `BoundaryXP`，主分支已有 rc.12；另有[网站索引入口](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093)，11 月 29 日未能重新核实该网站页面 |
@@ -63,7 +63,7 @@ B353 对漏交运算类型、引文路径多重反斜杠、预算共同字段漏
 
 ### 待审核与此前收录目录
 
-发行源、Serverdex 和 PR 于 2026-12-02 核对；其他目录保留各自标注日期。[rc.13 发布回执](docs/mcp/RC13-PUBLICATION.json)。npm 元数据及匿名下载通过，默认网页目前被浏览器安全验证拦住，不冒称已核对页面渲染。Glama rc.13 管理端验证待登录。待审核申请不计入上方七个公开入口。
+发行源、Serverdex 和 PR 于 2026-12-02 核对；其他目录保留各自标注日期。[rc.13 发布回执](docs/mcp/RC13-PUBLICATION.json)。npm 元数据及匿名下载通过，默认网页目前被浏览器安全验证拦住，不冒称已核对页面渲染。Glama rc.13 构建及协议发现已通过，发布仍待平台纠正旧编号。待审核申请不计入上方七个公开入口。
 
 | 入口 | 当前情况 |
 |---|---|

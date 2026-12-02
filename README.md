@@ -49,7 +49,7 @@
 | **[npm — install BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.13` on latest/next; Linux `0.4.0-rc.13-linux.1` on linux. English/Chinese descriptions and installation on the same page |
 | **[Official MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | Active/latest rc.13 metadata and npm installation reference |
 | **[GitHub releases and guides](https://github.com/joinwell52-AI/BoundaryXP/releases)** | Compiled archives, SHA-256, bilingual installation, upgrade and release evidence |
-| **[Glama — BoundaryXP](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | Dedicated public listing and tool descriptions. Its generated `0.4.0` label maps to the rc.12 Linux build; label correction is pending |
+| **[Glama — BoundaryXP](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | rc.13 native build and 26-tool / 17-resource discovery passed; release creation is blocked by the prior `0.4.0` label. [Evidence](docs/mcp/GLAMA-RC13.md) |
 | **[MCPServers — BoundaryXP](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | Dedicated public listing with an npm link; the summary and README still contain older versions |
 | **[Serverdex — BoundaryXP](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | rc.13 / 26-tool description saved and publicly read back December 2; generated version and commands still cache rc.12 |
 | **[TensorBlock — merged directory entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | Search this page for `BoundaryXP`; the main-branch entry includes rc.12. [Web index](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093) is an additional route; it could not be rechecked on November 29 |
@@ -63,7 +63,7 @@ B353 conservatively repairs omitted operation kinds, extra path escaping and mis
 
 ### Pending reviews and previously observed directories
 
-Release sources, Serverdex and PRs checked December 2, 2026; other directory observations retain their stated dates. [rc.13 publication receipts](docs/mcp/RC13-PUBLICATION.json). npm metadata and anonymous downloads pass; its default webpage remains behind a browser security challenge. Glama rc.13 owner-side validation needs login. Pending submissions are not counted among the seven public entries above.
+Release sources, Serverdex and PRs checked December 2, 2026; other directory observations retain their stated dates. [rc.13 publication receipts](docs/mcp/RC13-PUBLICATION.json). npm metadata and anonymous downloads pass; its default webpage remains behind a browser security challenge. Glama rc.13 build/discovery passed; release creation awaits correction of the old platform version label. Pending submissions are not counted among the seven public entries above.
 
 | Entry | Current state |
 |---|---|
