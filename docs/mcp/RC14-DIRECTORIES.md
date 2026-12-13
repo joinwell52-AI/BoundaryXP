@@ -4,7 +4,7 @@ Checked December 13, 2026. Public availability, platform build success and PR ap
 
 | Destination | Current observed state |
 |---|---|
-| [npm](https://www.npmjs.com/package/boundaryxp-mcp) | Windows `latest`/`next`: `0.4.0-rc.14`; `linux`: `0.4.0-rc.14-linux.1`. Both anonymous downloads match the accepted SHA-256 values. Browser default-page rendering encountered Cloudflare verification and is not claimed as checked. |
+| [npm](https://www.npmjs.com/package/boundaryxp-mcp) | Windows `latest`/`next`: `0.4.0-rc.14`; `linux`: `0.4.0-rc.14-linux.1`. Both anonymous downloads match the accepted SHA-256 values. The default page subsequently opened in the signed-in browser and showed rc.14 with Chinese/English sections and both installation guides on the same page. An unauthenticated HTTP page request still returned Cloudflare 403; anonymous webpage rendering is not claimed as verified. |
 | [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp) | `io.github.joinwell52-AI/boundaryxp`, rc.14 published with the exact npm version reference. |
 | [GitHub releases](https://github.com/joinwell52-AI/BoundaryXP/releases) | Windows/Linux rc.14 archives and checksum files published; anonymous downloads match npm. English/Chinese setup, upgrade, taskbook/template and tool documentation updated. |
 | [Glama](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP) | rc.14 / B354 build and native discovery passed: 27 tools / 17 resources. Release creation rejected because rc.14 sorts below the old platform `0.4.0` label. [Current evidence](GLAMA-RC14.md). No invented stable version or old-release deletion. |
