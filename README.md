@@ -49,9 +49,9 @@
 | **[npm — install BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.14` on latest/next; Linux `0.4.0-rc.14-linux.1` on linux. English/Chinese descriptions and installation on the same page |
 | **[Official MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | Active/latest rc.14 metadata and npm installation reference |
 | **[GitHub releases and guides](https://github.com/joinwell52-AI/BoundaryXP/releases)** | Compiled archives, SHA-256, bilingual installation, upgrade and release evidence |
-| **[Glama — BoundaryXP](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | rc.13 native build and 26-tool / 17-resource discovery passed; release creation is blocked by the prior `0.4.0` label. [Evidence](docs/mcp/GLAMA-RC13.md) |
+| **[Glama — BoundaryXP](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | rc.14 / B354 build, native startup and 27-tool / 17-resource discovery passed. Exact rc.14 release creation remains blocked by the prior `0.4.0` platform label. [Evidence](docs/mcp/GLAMA-RC14.md) |
 | **[MCPServers — BoundaryXP](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | Dedicated public listing with an npm link; the summary and README still contain older versions |
-| **[Serverdex — BoundaryXP](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | December 13: rc.13 description, version and commands are public; data-root is present. Updating the owner description requires sign-in |
+| **[Serverdex — BoundaryXP](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | December 13: owner description saved and publicly read back as rc.14 / B354. Auto-generated version/commands still cache rc.13; use the current npm guide and an absolute data-root |
 | **[TensorBlock — merged directory entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | Search for `BoundaryXP`; verified December 2 on main: rc.13, Windows/Linux commands, 26 tools and 17 resources. The additional [web index](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093) cache was not rechecked |
 
 **Install:** [Windows English](docs/mcp/INSTALL.en.md) · [Windows 中文](docs/mcp/INSTALL.zh-CN.md) · [Linux/Docker English](docs/mcp/linux/INSTALL.en.md) · [Linux/Docker 中文](docs/mcp/linux/INSTALL.zh-CN.md) · [Upgrade and rollback](docs/mcp/npm/INSTALL.md#updates).
@@ -63,13 +63,13 @@ B353 conservatively repairs omitted operation kinds, extra path escaping and mis
 
 ### Pending reviews and previously observed directories
 
-**December 13, 2026:** npm and official Registry are rc.14; both platform downloads match the accepted archives. [Publication receipts](docs/mcp/RC14-PUBLICATION.json). Serverdex is publicly rc.13, including its generated commands; its signed-out owner session prevents editing. Glama requires sign-in before rc.14 validation. Older dated PR rows below remain historical until updated; pending submissions are not counted among the seven public entries above.
+**December 13, 2026:** npm, official Registry and Windows/Linux GitHub releases are rc.14; anonymous archives match the accepted packages. [Publication receipts](docs/mcp/RC14-PUBLICATION.json) · [Directory and PR status](docs/mcp/RC14-DIRECTORIES.md). Glama build/discovery passed, while its version-ordering block remains. Serverdex description is updated; automatic metadata can lag. Pending PRs are not counted as approved public listings.
 
 | Entry | Current state |
 |---|---|
-| [TensorBlock rc.13 #7644](https://github.com/TensorBlock/awesome-mcp-servers/pull/7644) | Merged December 2; rc.13 entry verified on main. Local catalog generation: 10,690 entries, zero errors. Previous #7184 and #7216 are merged |
-| [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | Entry and PR updated to rc.13; submission check passed, maintainer review pending |
-| [OpenAI community plugin #57](https://github.com/openai/community-plugins/pull/57) | Plugin 0.6.0 pins rc.13; four platform/Node suites passed 9/9 each, complete case and copy migration passed. Not approved for the official catalog |
+| [TensorBlock rc.14 #9525](https://github.com/TensorBlock/awesome-mcp-servers/pull/9525) | New update PR open; prior rc.13 #7644 is merged. Current rc.14 catalog generation has two pre-existing duplicate-URL errors outside this entry, with zero BoundaryXP errors |
+| [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | Entry and PR updated to rc.14; submission check passed. Glama backlink and current build evidence supplied; maintainer review pending |
+| [OpenAI community plugin #57](https://github.com/openai/community-plugins/pull/57) | Plugin 0.7.0 pins Windows/Linux rc.14; four platform/Node suites passed 9/9 each, complete document cases and copy migration passed. Marketplace review remains pending |
 | [MCPwell category](https://mcpwell.com/categories/productivity/) | Previously observed listing; the November 29 page retrieval did not find BoundaryXP. Not a verified direct BXP link or a currently confirmed listing |
 | [ToolCenter directory](https://www.toolcenter.ai/en/mcp) | Previously observed Registry-synced listing; the November 29 page retrieval did not find BoundaryXP. Not counted as currently confirmed |
 
@@ -129,7 +129,7 @@ All five come from saved 58618 records, retaining task trees, exact sources, ver
 |---|---|
 | Windows setup | [Windows installation guide · English](docs/mcp/INSTALL.en.md) |
 | Windows setup | [Windows installation guide · 中文](docs/mcp/INSTALL.zh-CN.md) |
-| Tool reference | [21 MCP tools and resources](docs/mcp/TOOLS.md) |
+| Tool reference | [27 MCP tools and resources](docs/mcp/TOOLS.md) |
 | Updates and maintenance | [Upgrade, rollback and troubleshooting guide](docs/mcp/npm/INSTALL.md#updates) |
 
 
@@ -143,7 +143,7 @@ All five come from saved 58618 records, retaining task trees, exact sources, ver
 | npm release | [boundaryxp-mcp 0.4.0-rc.14](https://www.npmjs.com/package/boundaryxp-mcp) |
 | Windows setup | [Windows installation guide · English](docs/mcp/INSTALL.en.md) |
 | Product overview | [MCP 7+1 product introduction · English](docs/mcp/npm/README.en.md) |
-| Tool reference | [21 MCP tools and input reference](docs/mcp/npm/guides/TOOLS.md) |
+| Tool reference | [27 MCP tools and input reference](docs/mcp/npm/guides/TOOLS.md) |
 | Directory listings | [MCP listings and review status](docs/mcp/DISCOVERY.md) |
 
 ## L2 / L3: industry and enterprise semantics
@@ -175,7 +175,7 @@ Ask your host: **“List the available BXP L2 and L3 semantic libraries with the
 | Purpose | Document or page |
 |---|---|
 | Windows setup | [Windows installation guide · English](docs/mcp/INSTALL.en.md) |
-| Tool reference | [21 MCP tools and resources](docs/mcp/TOOLS.md) |
+| Tool reference | [27 MCP tools and resources](docs/mcp/TOOLS.md) |
 | Licensing and distribution | [MCP licenses, resources and third-party notices](docs/mcp/NOTICES.md) |
 
 

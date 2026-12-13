@@ -51,9 +51,9 @@
 | **[npm：下载安装 BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.14`，latest/next 渠道；Linux `0.4.0-rc.14-linux.1`，linux 渠道。同页中英文介绍与安装说明 |
 | **[官方 MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | rc.14 已登记为 active/latest，提供 npm 安装来源 |
 | **[GitHub 发行与指南](https://github.com/joinwell52-AI/BoundaryXP/releases)** | 编译包、SHA-256、中英文安装升级指南及版本验收证据 |
-| **[Glama：BoundaryXP 专属页面](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | rc.13 原生构建及 26 工具 / 17 资源发现通过；发行被旧 `0.4.0` 编号阻塞。[实测记录](docs/mcp/GLAMA-RC13.md) |
+| **[Glama：BoundaryXP 专属页面](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | rc.14 / B354 构建、原生启动、27 工具／17 资源发现通过；rc.14 发行仍被旧 `0.4.0` 排序阻塞。[实测记录](docs/mcp/GLAMA-RC14.md) |
 | **[MCPServers：BoundaryXP 专属页面](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | 已公开收录并提供 npm 链接；简介与正文仍有旧版本缓存 |
-| **[Serverdex：BoundaryXP 专属页面](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | 12 月 13 日公开页的简介、版本及命令均为 rc.13，含数据目录参数；编辑新版简介需恢复登录 |
+| **[Serverdex：BoundaryXP 专属页面](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | 12 月 13 日已保存并公开读回 rc.14 / B354 双语简介；自动版本及命令仍缓存 rc.13，请按 npm 当前指南配置绝对数据目录 |
 | **[TensorBlock：已合并目录条目](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | 页内搜索 `BoundaryXP`，12 月 2 日已核实主分支为 rc.13，含 Windows/Linux 安装命令、26 工具和 17 资源；另有[网站索引入口](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093)，网站缓存未重新核实 |
 
 **安装指南：** [Windows 中文](docs/mcp/INSTALL.zh-CN.md) · [Windows English](docs/mcp/INSTALL.en.md) · [Linux/Docker 中文](docs/mcp/linux/INSTALL.zh-CN.md) · [Linux/Docker English](docs/mcp/linux/INSTALL.en.md) · [升级与回滚](docs/mcp/npm/INSTALL.md#updates)。
@@ -63,13 +63,13 @@ B353 对漏交运算类型、引文路径多重反斜杠、预算共同字段漏
 
 ### 待审核与此前收录目录
 
-**2026-12-13：** npm 和官方 Registry 已更新 rc.14，两平台匿名下载摘要一致。[发布回执](docs/mcp/RC14-PUBLICATION.json)。Serverdex 的简介、版本及自动命令现为 rc.13，含数据目录参数；本轮未登录，尚未更新简介。Glama 需要登录后才能做 rc.14 平台验证。下方旧日期的 PR 状态保留为历史观察，待审核申请不计入七个公开入口。
+**2026-12-13：** npm、官方 Registry、Windows/Linux GitHub 发行已更新 rc.14，匿名下载摘要一致。[发布回执](docs/mcp/RC14-PUBLICATION.json) · [目录与 PR 状态](docs/mcp/RC14-DIRECTORIES.md)。Glama 构建与发现通过，发行编号仍受平台排序限制；Serverdex 简介已更新，自动元数据仍可能滞后。待审核 PR 不计入已获批准的公共入口。
 
 | 入口 | 当前情况 |
 |---|---|
-| [TensorBlock rc.13 PR #7644](https://github.com/TensorBlock/awesome-mcp-servers/pull/7644) | 12 月 2 日已合并，主分支 rc.13 条目已读回；本地目录生成 10,690 条、零错误。此前 #7184 和 #7216 均已合并 |
-| [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | 实际条目和 PR 已更新 rc.13，提交检查通过，待维护者审核 |
-| [OpenAI 社区插件 #57](https://github.com/openai/community-plugins/pull/57) | 插件 0.6.0 锁定 rc.13，四组平台/Node 测试各 9/9，完整案例及复制迁移通过；尚未获官方插件目录批准 |
+| [TensorBlock rc.14 PR #9525](https://github.com/TensorBlock/awesome-mcp-servers/pull/9525) | 已提交更新，待审核；此前 rc.13 #7644 已合并。目录本轮生成有两项上游既有重复 URL，均不在 BXP 条目，BXP 零错误 |
+| [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | 条目和 PR 已更新 rc.14，提交检查通过；已补 Glama 回链及本版构建证据，待维护者审核 |
+| [OpenAI 社区插件 #57](https://github.com/openai/community-plugins/pull/57) | 插件 0.7.0 锁定 Windows/Linux rc.14；四组平台/Node 测试各 9/9，完整文档案例及复制迁移通过；市场审核仍待完成 |
 | [MCPwell 分类页](https://mcpwell.com/categories/productivity/) | 此前核实过收录；11 月 29 日读取页面未找到 BoundaryXP，不作为当前已确认入口，也不是 BXP 专属详情页 |
 | [ToolCenter 总目录](https://www.toolcenter.ai/en/mcp) | 此前核实过 Registry 同步条目；11 月 29 日读取页面未找到 BoundaryXP，不计入当前已确认入口 |
 
