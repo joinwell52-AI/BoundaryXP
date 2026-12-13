@@ -1,3 +1,10 @@
+# 0.4.0-rc.14 · B354 prerelease / 预发行版
+
+- 完整 FCOP 团队任务书、共享步骤模板；相同岗位保留独立编号、正文、前置条件与本轮 TASK/REPORT 引用。
+- 新增 `bx_documents_instantiate`，按明确参数生成新批次任务书，零模型调用，原评审、原文档、失败记录及配置保留。共 27 工具、17 资源。
+- Complete formal-team taskbooks and shared-step templates; explicit batch instantiation preserves original documents and executes no task. Native Core is unchanged from B353.
+- Pin transitive `cross-spawn` to 7.1.1 to address the Windows injection advisories GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh and GHSA-w3gc-668g-rf8f. The release dependency audit is recorded separately from historical package audits.
+
 # 0.4.0-rc.13 · B353 prerelease / 预发行版
 
 - 补齐已通过评审任务的中文 7+1 任务书样例和可复用工作模板草案：5 个新 MCP 工具，共 26 工具、17 资源。

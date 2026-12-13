@@ -1,3 +1,5 @@
+rc.14 / B354: completed formal-team tasks produce a full taskbook and shared-step template with stable IDs, prerequisites and current-run TASK/REPORT bindings. New bx_documents_instantiate accepts explicit values from bx_documents_get batch_parameters and returns a new-batch taskbook without a model call. 27 tools, 17 resources; originals and failures are preserved. Windows and Linux use separate release channels; upgrades retain original data directories.
+
 [简体中文](https://www.npmjs.com/package/boundaryxp-mcp#简体中文) | **English**
 
 rc.13 adds reviewed documents: after the original LLM judgment and same-scope boundary checks pass, call `bx_documents_prepare` to bind the exact review, generate with the current host LLM, and submit via `bx_documents_complete`. `bx_documents_get` reads and downloads the paired Chinese 7+1 taskbook example and reusable workflow template draft. Cancellation and save-only retry preserve the original review and failures. Drafts require human confirmation and grant no execution authority; bilingual assessment reports remain available.
@@ -12,11 +14,11 @@ B348 saves complete Chinese and English reports from one analysis, sharing nativ
 
 Turn complete task requirements into evidence-backed **7+1 relationships**. Inspect parent–child tasks and their combined constraints, then trace why a result is **out of bounds, within bounds or incomplete**. LLM judgments and native calculator results are recorded separately, alongside original evidence and unspecified conditions.
 
-**boundaryxp-mcp 0.4.0-rc.13 · B-353 · Windows x64 · Node.js ≥22.18 · MIT · Prerelease**
+**boundaryxp-mcp 0.4.0-rc.14 · B-354 · Windows x64 · Node.js ≥22.18 · MIT · Prerelease**
 
 [Installation and upgrades](https://github.com/joinwell52-AI/BoundaryXP/blob/main/docs/mcp/npm/INSTALL.md) · [Public repository](https://github.com/joinwell52-AI/BoundaryXP) · [Releases](https://github.com/joinwell52-AI/BoundaryXP/releases)
 
-Connect through standard **stdio MCP** in Cursor, Codex or compatible hosts. The package includes **26 tools, 17 resources, English and Chinese built-in help, a compiled Core and a local browser workbench**. No separate BoundaryXP installation or hosted BoundaryXP server is required. Linux x64 is distributed separately through the linux channel (glibc >=2.36); no macOS native package is available.
+Connect through standard **stdio MCP** in Cursor, Codex or compatible hosts. The package includes **27 tools, 17 resources, English and Chinese built-in help, a compiled Core and a local browser workbench**. No separate BoundaryXP installation or hosted BoundaryXP server is required. Linux x64 is distributed separately through the linux channel (glibc >=2.36); no macOS native package is available.
 
 ## What does 7+1 mean?
 
@@ -47,7 +49,7 @@ Each child is assessed separately. DEV-02 introduces a deployment clause that co
 
 Import complete UTF-8 Markdown/TXT, explicit task and parent IDs, multiple hierarchy levels and multiple children with the same role. DEV-01 and DEV-02 remain separate nodes. Preview relationships before analysis.
 
-[Try the interactive demo](https://boundaryxp-demo.vercel.app/?lang=en) for saved B-332 cases: RT044 has a strict dependency cycle, RT042 has adjacent half-open intervals, and L23-050 has an unresolved owner reference. These are historical replays, not new MCP analyses or B-353 test results.
+[Try the interactive demo](https://boundaryxp-demo.vercel.app/?lang=en) for saved B-332 cases: RT044 has a strict dependency cycle, RT042 has adjacent half-open intervals, and L23-050 has an unresolved owner reference. These are historical replays, not new MCP analyses or B-354 test results.
 
 ## How verification works
 
@@ -77,7 +79,7 @@ Requires Windows x64, Node.js ≥22.18 and npm; tested with Node 24.19.0. Initia
   "mcpServers": {
     "BoundaryXP": {
       "command": "npx.cmd",
-      "args": ["--yes", "boundaryxp-mcp@0.4.0-rc.13", "--data-root", "C:/BXP/data"]
+      "args": ["--yes", "boundaryxp-mcp@0.4.0-rc.14", "--data-root", "C:/BXP/data"]
     }
   }
 }
@@ -85,7 +87,7 @@ Requires Windows x64, Node.js ≥22.18 and npm; tested with Node 24.19.0. Initia
 
 This entry pins a version and does not auto-update. For Codex, API setup and managed updates, follow the [English installation guide](https://github.com/joinwell52-AI/BoundaryXP/blob/main/docs/mcp/npm/INSTALL.md). Existing users must retain their original data and settings paths.
 
-After connection, expect **26 tools**. Ask:
+After connection, expect **27 tools**. Ask:
 
 > Call BoundaryXP bx_capabilities and bx_workbench_open; return the version and workbench URL without submitting analysis.
 

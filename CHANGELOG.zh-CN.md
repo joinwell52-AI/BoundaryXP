@@ -1,5 +1,9 @@
 <p><a href="CHANGELOG.md">English</a> · <strong>简体中文</strong></p>
 
+## MCP 0.4.0-rc.14 · B354
+
+[Complete taskbooks, batch templates, 27 tools / 完整任务书、批次模板、27 个工具](docs/mcp/RC14.md)。cross-spawn 7.1.1; original tasks and Core source protection retained.
+
 # 工作台升级日志
 
 当前 MCP 基线为 **B348 / rc.11**：一次分析保存完整中英文报告，共用计算回执；API 设置先连接获取型号再保存，证据面板可折叠。计算器算法未改。见 [rc.11 发行验收](docs/mcp/RC11.md) 与 [L2/L3 完整目录规范](docs/mcp/npm/guides/DICTIONARIES.zh-CN.md)。此前 B345 / rc.10 验收保留在 [RC10.md](docs/mcp/RC10.md)。下列 B335 条目保留为历史记录，整理于 2026-11-09；各条目日期是原维护或升级日期。

@@ -1,4 +1,4 @@
-# 26 个 MCP 工具 / MCP tool reference
+# 27 个 MCP 工具 / MCP tool reference
 
 rc.13 adds reviewed documents: after the original LLM judgment and same-scope boundary checks pass, call `bx_documents_prepare` to bind the exact review, generate with the current host LLM, and submit via `bx_documents_complete`. `bx_documents_get` reads and downloads the paired Chinese 7+1 taskbook example and reusable workflow template draft. Cancellation and save-only retry preserve the original review and failures. Drafts require human confirmation and grant no execution authority; bilingual assessment reports remain available.
 
@@ -14,6 +14,7 @@ Use `bx_capabilities` with `language: "en"`, `help_topic: "tools"` and optional 
 | `bx_documents_complete` | 提交宿主生成的两份 JSON 正文 / Submit both host-written drafts | 校验并成对保存 / Validate and save atomically |
 | `bx_documents_get` | 读取状态和两份完整 Markdown / Read status and both complete documents | 只读，校验下载摘要 / Read-only, integrity checked |
 | `bx_documents_cancel` | 取消尚未完成的文档生成 / Cancel pending document generation | 保留历史和原评审 / Retains history and review |
+| `bx_documents_instantiate` | 以模板参数生成新批次完整任务书 / Instantiate a full taskbook with explicit batch values | 不调用模型、不覆盖原件、不执行任务 / No model call, overwrite or execution |
 | `bx_documents_retry_save` | 仅重存已校验候选 / Retry saving a validated pair | 不重新调用 LLM / No new generation |
 | `bx_capabilities` | 版本、能力、帮助、更新状态 / Version, help, capabilities and managed update status | 只读 / Read-only |
 | `bx_profiles_list` | 可用模型配置及本地就绪状态 / Local profile readiness | 只读，不显示密钥 / No keys returned |
@@ -63,3 +64,9 @@ LLM 判断和计算器复验分别保留，比较时必须对齐任务对象、�
 自定义L2/L3：[中文格式、示例与流程](DICTIONARIES.zh-CN.md)。这三个工具从rc.9提供。
 
 Custom L2/L3: [Format, examples and workflow](DICTIONARIES.md). These three tools are available from rc.9.
+
+## rc.14 / B354 新批次 / New batch
+
+读取 `bx_documents_get.record.batch_parameters`，向 `bx_documents_instantiate` 提交 `project_id`、原生成 `request_id` 和完整 `values`。通过 `bx_artifact_get` 读全新文件；原任务书、模板和评审保留。
+
+Read parameter IDs from the completed template, supply all explicit values, and read the complete returned artifact. Missing, unknown or invalid parameters are rejected. No model call or task execution occurs.

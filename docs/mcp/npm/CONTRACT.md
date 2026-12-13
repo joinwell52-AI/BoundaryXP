@@ -1,5 +1,13 @@
 # BXP MCP 输入输出合同
 
+## rc.14 / B354 正式团队与批次实例化
+
+27 工具、17 资源。正式 FCOP 团队的 prepare 返回 `document_contract: REVIEW_DISPATCH_PAIR_V1`，普通任务保持 `REVIEW_DOCUMENTS_V2`。宿主按返回合同提交共享步骤结构，保存完整任务书和模板。
+
+`bx_documents_instantiate(project_id,request_id,values)` 使用已完成模板的原请求编号；参数来自 `bx_documents_get.record.batch_parameters`。返回新任务书的 `filename`、`sha256`、`artifact`，`model_requests:0`。原文档和评审不覆盖；不创建、派发或执行业务任务。未完成模板、错项目、失效评审绑定、缺失/未知/错误参数拒绝。
+
+Formal teams use a shared workflow draft, keeping stable step IDs, full bodies and current TASK/REPORT bindings. Ordinary tasks retain the previous contract. Instantiation requires all explicit values and returns a digest-bound artifact without a model call or execution authority.
+
 ## rc.13 / B353 评审后文档
 
 `bx_documents_prepare(project_id,result_revision,result_key,request_id)` 只接受原 LLM 任务书结论与同范围程序边界核验均通过的精确评审。复算快照、缺失/错误引用、越界或未决不冒充原评审通过。读取返回的 `instructions_artifact` 全部分页，由当前宿主 LLM 撰写两份中文正文。

@@ -1,5 +1,13 @@
 # 在哪里查找 BoundaryXP？ / Discover BoundaryXP
 
+## 2026-12-13：rc.14 / B354
+
+npm Windows `0.4.0-rc.14`（latest/next）、Linux `0.4.0-rc.14-linux.1`（linux）和官方 Registry rc.14 已发布并公开读回。两平台匿名下载摘要与验收包一致。27 工具 / 17 资源，完整正式团队任务书、共享步骤模板及明确参数的批次实例化；见 [变化](RC14.md)、[最终包验收](RC14-RELEASE-GATES.json)、[发布回执](RC14-PUBLICATION.json)。
+
+Glama 管理页本轮要求重新登录，尚未触发 rc.14 平台验证；旧 rc.13 构建及旧平台编号问题仍是历史状态。Serverdex 本轮公开页面为 rc.13，含 `--data-root`，简介和自动配置均未更新为 rc.14；当前浏览器未登录，不能宣称编辑成功。第三方自动同步与人工审核不等同于 npm 发布。
+
+English: rc.14 Windows and Linux npm packages and the official Registry entry are published; anonymous package digests match the accepted archives. Glama owner access requires sign-in, so no rc.14 platform validation is claimed. Serverdex currently exposes rc.13 with the required data-root placeholder; owner editing is not available in the signed-out session. Older dated rows below remain historical.
+
 ## 2026-12-02：rc.13 发布与同步 / Release and synchronization
 
 Windows `0.4.0-rc.13`（latest/next）和 Linux `0.4.0-rc.13-linux.1`（linux）已发布；匿名下载及 GitHub Releases 附件摘要与验收包一致。官方 Registry 的 latest 已读回 rc.13、active。新增评审后任务书样例和工作模板草案工具，总计 26 工具 / 17 资源，原评审和失败记录保留。[发行说明](RC13.md) · [验收](RC13-ACCEPTANCE.json) · [发布读回](RC13-PUBLICATION.json)。npm 默认网页仍停在浏览器安全验证，本轮不冒称已核对默认页渲染。

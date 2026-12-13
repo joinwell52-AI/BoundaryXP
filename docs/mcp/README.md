@@ -2,7 +2,7 @@
 
 # BoundaryXP MCP · BXP
 
-**boundaryxp-mcp 0.4.0-rc.13 · B-353 · Windows x64**
+**boundaryxp-mcp 0.4.0-rc.14 · B354 · Windows/Linux x64 · 27 tools / 17 resources**
 
 | 简体中文 | English |
 |---|---|
@@ -16,10 +16,12 @@ MCP 内置帮助：`bx_capabilities({"language":"zh-CN","help_topic":"tools"})`�
 
 Built-in help: `bx_capabilities({"language":"en","help_topic":"tools"})`.
 
-rc.13 / B353：补齐运算类型漏填、路径引文重复转义和预算明细共同字段的保守修复；原生 Core 重新编译，返回完整固定加法预算的剩余金额。保留完整中英报告、API 连接设置、可折叠证据面板、26 个工具、17 个资源及 L2/L3 完整目录导入。既有字典和任务通过校验复制迁移保留。Linux x64 使用独立的 `0.4.0-rc.13-linux.1` 包。详见 [更新与验收](RC13.md)。
+rc.14 / B354：完整正式团队任务书、共享步骤模板及明确参数的新批次实例化。原生 Core 源码相对 B353 未变，复用经过摘要验证的二进制，重新构建 B354 宿主。保留中英评审报告、API 设置、27 个工具、17 项资源和 L2/L3 完整目录导入。Linux x64 使用独立 `0.4.0-rc.14-linux.1` 包。详见 [更新与验收](RC14.md)。
 
 [中文 L2/L3 字典指南与示例](npm/guides/DICTIONARIES.zh-CN.md) · [English L2/L3 dictionary guide and examples](npm/guides/DICTIONARIES.md)
 
-rc.13 新增评审后文档的准备、提交、读取、取消和仅重试保存五项工具。生成中文任务书样例及模板草案，原评审保留。
+rc.13 的准备、提交、读取、取消和只重试保存五项工具继续保留；rc.14 新增模板实例化工具，原评审与历史文档不覆盖。
 
-rc.13 adds five tools for Chinese taskbook/workflow drafts from an approved review, with frozen bindings, cancellation and save-only retry.
+rc.14 adds template instantiation to the five reviewed-document tools introduced in rc.13. Formal-team taskbooks and templates share stable steps and dependencies; original reviews remain intact.
+
+新增 `bx_documents_instantiate`，详见 [rc.14 完整团队任务书及批次模板](RC14.md)。

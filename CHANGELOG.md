@@ -1,5 +1,9 @@
 <p><strong>English</strong> · <a href="CHANGELOG.zh-CN.md">简体中文</a></p>
 
+## MCP 0.4.0-rc.14 · B354
+
+[Complete taskbooks, batch templates, 27 tools / 完整任务书、批次模板、27 个工具](docs/mcp/RC14.md)。cross-spawn 7.1.1; original tasks and Core source protection retained.
+
 # Workbench changelog
 
 The current MCP baseline is **B348 / rc.11**. One analysis saves complete Chinese and English reports with shared calculation receipts; API settings connect and fetch models before saving, and the evidence panel can collapse. The calculator algorithm remains unchanged. See [rc.11 release evidence](docs/mcp/RC11.md) and [L2/L3 directory specification](docs/mcp/npm/guides/DICTIONARIES.md). Earlier B345 / rc.10 evidence remains in [RC10.md](docs/mcp/RC10.md). The B335 entries below remain historical records compiled on 2026-11-09 from their original receipts.
