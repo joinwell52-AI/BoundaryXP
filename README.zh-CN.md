@@ -53,10 +53,10 @@ rc.15 / B355 支持从已完成且评审通过的团队任务生成完整 7+1 �
 | **[npm：下载安装 BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.15`，latest/next 渠道；Linux `0.4.0-rc.15-linux.1`，linux 渠道。同页中英文介绍与安装说明 |
 | **[官方 MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | rc.15 已登记为 active/latest，提供 npm 安装来源。[发行回执](docs/mcp/RC15-PUBLICATION.json) |
 | **[GitHub 发行与指南](https://github.com/joinwell52-AI/BoundaryXP/releases)** | 编译包、SHA-256、中英文安装升级指南及版本验收证据 |
-| **[Glama：BoundaryXP 专属页面](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | rc.14 / B354 构建、原生启动、27 工具／17 资源发现通过；rc.14 发行仍被旧 `0.4.0` 排序阻塞。[实测记录](docs/mcp/GLAMA-RC14.md) |
-| **[MCPServers：BoundaryXP 专属页面](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | 已公开收录并提供 npm 链接；简介与正文仍有旧版本缓存 |
-| **[Serverdex：BoundaryXP 专属页面](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | 12 月 13 日已保存并公开读回 rc.14 / B354 双语简介；自动版本及命令仍缓存 rc.13，请按 npm 当前指南配置绝对数据目录 |
-| **[TensorBlock：已合并目录条目](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | 页内搜索 `BoundaryXP`，12 月 2 日已核实主分支为 rc.13，含 Windows/Linux 安装命令、26 工具和 17 资源；另有[网站索引入口](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093)，网站缓存未重新核实 |
+| **[Glama：BoundaryXP 专属页面](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | 公开说明已显示 rc.15，Linux 构建、启动和 27 工具、17 资源发现通过。旧标签 `0.4.0` 阻止创建 rc.15 发行。[验证记录](docs/mcp/GLAMA-RC15.md) |
+| **[MCPServers：BoundaryXP 专属页面](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | 已请求刷新。简介仍为 rc.8，文档仍显示 rc.14。请从 npm 获取 rc.15。 |
+| **[Serverdex：BoundaryXP 专属页面](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | 中英文简介已显示 rc.15 / B355。自动生成的命令仍指向 rc.14，请按 npm 指南安装。 |
+| **[TensorBlock：已合并目录条目](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | [主分支已合并 rc.14](https://github.com/TensorBlock/awesome-mcp-servers/pull/9525)，[网站详情](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093)也显示 rc.14。rc.15 待合并。 |
 
 **安装指南：** [Windows 中文](docs/mcp/INSTALL.zh-CN.md) · [Windows English](docs/mcp/INSTALL.en.md) · [Linux/Docker 中文](docs/mcp/linux/INSTALL.zh-CN.md) · [Linux/Docker English](docs/mcp/linux/INSTALL.en.md) · [升级与回滚](docs/mcp/npm/INSTALL.md#updates)。
 Windows 要求 x64 / Node ≥22.18；Linux 要求 x64 / glibc ≥2.36 / Node ≥22.19。当前仍为预发行版本。固定版本配置不会自动跳版；升级请保留原数据并按复制迁移指南操作。
@@ -65,15 +65,15 @@ B353 对漏交运算类型、引文路径多重反斜杠、预算共同字段漏
 
 ### 待审核与此前收录目录
 
-**2026-12-16**　[rc.15 更新说明](docs/mcp/RC15.md) · [发行核验](docs/mcp/RC15-PUBLICATION.json)。第三方目录与下方 PR 保留上次核对记录，安装时请以 npm 为准。
+**2026-12-16**　[rc.15 更新说明](docs/mcp/RC15.md) · [发行核验](docs/mcp/RC15-PUBLICATION.json)。[目录与 PR 核对记录](docs/mcp/RC15-DIRECTORIES.md)。安装请以 npm 为准。
 
 | 入口 | 当前情况 |
 |---|---|
-| [TensorBlock rc.14 PR #9525](https://github.com/TensorBlock/awesome-mcp-servers/pull/9525) | 已提交更新，待审核；此前 rc.13 #7644 已合并。目录本轮生成有两项上游既有重复 URL，均不在 BXP 条目，BXP 零错误 |
-| [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | 条目和 PR 已更新 rc.14，提交检查通过；已补 Glama 回链及本版构建证据，待维护者审核 |
-| [OpenAI 社区插件 #57](https://github.com/openai/community-plugins/pull/57) | 插件 0.7.0 锁定 Windows/Linux rc.14；四组平台/Node 测试各 9/9，完整文档案例及复制迁移通过；市场审核仍待完成 |
-| [MCPwell 分类页](https://mcpwell.com/categories/productivity/) | 此前核实过收录；11 月 29 日读取页面未找到 BoundaryXP，不作为当前已确认入口，也不是 BXP 专属详情页 |
-| [ToolCenter 总目录](https://www.toolcenter.ai/en/mcp) | 此前核实过 Registry 同步条目；11 月 29 日读取页面未找到 BoundaryXP，不计入当前已确认入口 |
+| [TensorBlock rc.15 #10026](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026) | 更新草稿已提交。目录中仅有一条 BoundaryXP，未发现该条目错误。 |
+| [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | 已更新到 rc.15，提交检查通过，等待维护者审核。 |
+| [OpenAI 社区插件 #57](https://github.com/openai/community-plugins/pull/57) | 候选插件 0.8.0 固定 Windows 和 Linux 的 rc.15 编译包。尚未获官方市场批准。 |
+| [MCPwell 分类页](https://mcpwell.com/categories/productivity/) | 本次未在分类页确认 BoundaryXP 专属入口。 |
+| [ToolCenter 总目录](https://www.toolcenter.ai/en/mcp) | 本次未在分类页确认 BoundaryXP 专属入口。 |
 
 **Codex 桌面版：**「插件 → 添加 → 添加 MCP 服务器」，按 stdio 指南配置。「添加插件市场」需要独立市场仓库，本产品仓库、npm 地址及 Registry 地址都不是市场源。[候选插件安装](docs/mcp/PLUGIN-MARKETPLACE.zh-CN.md)与获批进入官方目录是两回事。Cursor Marketplace 按所有者要求暂缓提交。
 

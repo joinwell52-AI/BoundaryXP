@@ -4,6 +4,10 @@
 
 [Windows npm](https://www.npmjs.com/package/boundaryxp-mcp/v/0.4.0-rc.15) · [Linux npm](https://www.npmjs.com/package/boundaryxp-mcp/v/0.4.0-rc.15-linux.1) · [Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp) · [发行记录 / Publication](RC15-PUBLICATION.json)
 
+[本轮目录及 PR 核验 / Directory and PR checks](RC15-DIRECTORIES.md) · [Glama 构建与发行限制 / Glama build and release status](GLAMA-RC15.md)
+
+Serverdex 双语简介与 Glama 公开说明已显示 rc.15。第三方自动生成的命令可能滞后，请使用上方 npm 安装入口。Serverdex and Glama describe rc.15. Use npm for the current binaries.
+
 以下目录与 PR 为历史记录。Third-party listings and PRs below are historical checks.
 
 ## 2026-12-13：rc.14 / B354

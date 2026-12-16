@@ -49,10 +49,10 @@
 | **[npm — install BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.15` on latest/next; Linux `0.4.0-rc.15-linux.1` on linux. English/Chinese descriptions and installation on the same page |
 | **[Official MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | Active and latest at rc.15, with the npm installation reference. [Verified release record](docs/mcp/RC15-PUBLICATION.json) |
 | **[GitHub releases and guides](https://github.com/joinwell52-AI/BoundaryXP/releases)** | Compiled archives, SHA-256, bilingual installation, upgrade and release evidence |
-| **[Glama — BoundaryXP](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | rc.14 / B354 build, native startup and 27-tool / 17-resource discovery passed. Exact rc.14 release creation remains blocked by the prior `0.4.0` platform label. [Evidence](docs/mcp/GLAMA-RC14.md) |
-| **[MCPServers — BoundaryXP](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | Dedicated public listing with an npm link; the summary and README still contain older versions |
-| **[Serverdex — BoundaryXP](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | December 13: owner description saved and publicly read back as rc.14 / B354. Auto-generated version/commands still cache rc.13; use the current npm guide and an absolute data-root |
-| **[TensorBlock — merged directory entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | Search for `BoundaryXP`; verified December 2 on main: rc.13, Windows/Linux commands, 26 tools and 17 resources. The additional [web index](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093) cache was not rechecked |
+| **[Glama — BoundaryXP](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | Public README shows rc.15. Linux build, startup and discovery passed. Existing label `0.4.0` blocks the rc.15 release. [Verification](docs/mcp/GLAMA-RC15.md) |
+| **[MCPServers — BoundaryXP](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | Refresh requested. Summary still shows rc.8 and documentation shows rc.14. Use npm for rc.15. |
+| **[Serverdex — BoundaryXP](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | The bilingual description shows rc.15 / B355. Generated install commands still use rc.14. Follow the npm guide. |
+| **[TensorBlock — merged directory entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | [rc.14 merged](https://github.com/TensorBlock/awesome-mcp-servers/pull/9525). The [web profile](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093) also shows rc.14. The rc.15 change is pending. |
 
 **Install:** [Windows English](docs/mcp/INSTALL.en.md) · [Windows 中文](docs/mcp/INSTALL.zh-CN.md) · [Linux/Docker English](docs/mcp/linux/INSTALL.en.md) · [Linux/Docker 中文](docs/mcp/linux/INSTALL.zh-CN.md) · [Upgrade and rollback](docs/mcp/npm/INSTALL.md#updates).
 Windows requires x64 / Node ≥22.18; Linux requires x64 / glibc ≥2.36 / Node ≥22.19. These are prerelease packages. Fixed version configurations do not automatically switch versions; preserve old data and follow the copy-migration guide.
@@ -65,15 +65,15 @@ B353 conservatively repairs omitted operation kinds, extra path escaping and mis
 
 ### Pending reviews and previously observed directories
 
-**December 16, 2026**　[rc.15 changes](docs/mcp/RC15.md) · [Release checks](docs/mcp/RC15-PUBLICATION.json). External directories and PRs below reflect earlier checks. Use npm for current versions.
+**December 16, 2026**　[rc.15 changes](docs/mcp/RC15.md) · [Release checks](docs/mcp/RC15-PUBLICATION.json). [Directory checks](docs/mcp/RC15-DIRECTORIES.md). Use npm for current versions.
 
 | Entry | Current state |
 |---|---|
-| [TensorBlock rc.14 #9525](https://github.com/TensorBlock/awesome-mcp-servers/pull/9525) | New update PR open; prior rc.13 #7644 is merged. Current rc.14 catalog generation has two pre-existing duplicate-URL errors outside this entry, with zero BoundaryXP errors |
-| [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | Entry and PR updated to rc.14; submission check passed. Glama backlink and current build evidence supplied; maintainer review pending |
-| [OpenAI community plugin #57](https://github.com/openai/community-plugins/pull/57) | Plugin 0.7.0 pins Windows/Linux rc.14; four platform/Node suites passed 9/9 each, complete document cases and copy migration passed. Marketplace review remains pending |
-| [MCPwell category](https://mcpwell.com/categories/productivity/) | Previously observed listing; the November 29 page retrieval did not find BoundaryXP. Not a verified direct BXP link or a currently confirmed listing |
-| [ToolCenter directory](https://www.toolcenter.ai/en/mcp) | Previously observed Registry-synced listing; the November 29 page retrieval did not find BoundaryXP. Not counted as currently confirmed |
+| [TensorBlock rc.15 #10026](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026) | Draft submitted. The catalog contains one BoundaryXP record with no errors for that entry. |
+| [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | Updated to rc.15. Submission check passed. Awaiting maintainer review. |
+| [OpenAI community plugin #57](https://github.com/openai/community-plugins/pull/57) | Candidate plugin 0.8.0 pins rc.15 for Windows and Linux. Marketplace approval is pending. |
+| [MCPwell category](https://mcpwell.com/categories/productivity/) | The category page did not confirm a BoundaryXP listing in this check. |
+| [ToolCenter directory](https://www.toolcenter.ai/en/mcp) | The category page did not confirm a BoundaryXP listing in this check. |
 
 **Codex desktop:** Plugins → Add → **Add MCP server**, following the stdio setup guide. **Add plugin marketplace** expects a separate marketplace repository; this product repository, npm URL and Registry URL are not marketplace sources. [Candidate plugin setup](docs/mcp/PLUGIN-MARKETPLACE.en.md) is separate from official catalog approval. Cursor Marketplace submission remains paused at the owner's request.
 
