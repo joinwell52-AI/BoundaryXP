@@ -4,9 +4,9 @@
 <h1 align="center">From source to boundaries, every step is visible.</h1>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/boundaryxp-mcp"><img src="https://img.shields.io/badge/npm-Install%20rc.15-CB3837?style=for-the-badge&amp;logo=npm" alt="npm · Install BoundaryXP rc.15"></a>
+  <a href="https://www.npmjs.com/package/boundaryxp-mcp"><img src="https://img.shields.io/badge/npm-Install%20rc.16-CB3837?style=for-the-badge&amp;logo=npm" alt="npm · Install BoundaryXP rc.16"></a>
   <a href="https://registry.modelcontextprotocol.io/?q=boundaryxp"><img src="https://img.shields.io/badge/Official%20MCP%20Registry-Listed-15803d?style=for-the-badge" alt="Official MCP Registry · Listed"></a>
-  <a href="https://github.com/joinwell52-AI/BoundaryXP/releases/tag/mcp-v0.4.0-rc.15"><img src="https://img.shields.io/badge/Download-rc.15%20package-2563eb?style=for-the-badge" alt="Download compiled rc.15 package"></a>
+  <a href="https://github.com/joinwell52-AI/BoundaryXP/releases/tag/mcp-v0.4.0-rc.16"><img src="https://img.shields.io/badge/Download-rc.16%20package-2563eb?style=for-the-badge" alt="Download compiled rc.16 package"></a>
   <a href="https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP"><img src="https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP/badges/score.svg" alt="BoundaryXP on Glama · live score"></a>
 </p>
 
@@ -20,7 +20,7 @@
 
 <p align="center"><a href="https://boundaryxp-demo.vercel.app/?lang=en#case=ENG20-003&axis=A&view=radar&lang=en"><strong>▶ Try the demo</strong></a>　·　<a href="docs/mcp/INSTALL.en.md"><strong>MCP setup</strong></a>　·　<a href="https://doi.org/10.5281/zenodo.24072738"><strong>Paper</strong></a></p>
 
-<p align="center">Chinese & English · MCP 0.4.0-rc.15 / B-355 · Research & protocol material · Original Core source private</p>
+<p align="center">Chinese & English · MCP 0.4.0-rc.16 / B-358 · Research & protocol material · Original Core source private</p>
 
 <p align="center"><a href="#find-bxp"><strong>Where to find BXP — all 7 public entries ↓</strong></a></p>
 
@@ -40,36 +40,36 @@
 
 ## Install BXP · Find BXP
 
-**Current release: rc.15 / B355 · 27 tools · 17 resources.** Use the current host LLM through standard stdio MCP; a separate model API key is optional. Core implementation source stays private.
+**Current release: rc.16 / B358 · 27 tools · 17 resources.** Use the current host LLM through standard stdio MCP; a separate model API key is optional. Core implementation source stays private.
 
 **Public discovery entries:** search for **BoundaryXP** or **boundaryxp-mcp**. Listing availability and version freshness are separate; the seven entries below include installation sources and third-party directories.
 
 | Public entry | Purpose and status |
 |---|---|
-| **[npm — install BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.15` on latest/next; Linux `0.4.0-rc.15-linux.1` on linux. English/Chinese descriptions and installation on the same page |
-| **[Official MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | Active and latest at rc.15, with the npm installation reference. [Verified release record](docs/mcp/RC15-PUBLICATION.json) |
+| **[npm — install BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.16` on latest/next; Linux `0.4.0-rc.16-linux.1` on linux. English/Chinese descriptions and installation on the same page |
+| **[Official MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | The rc.16 listing is pending. Install rc.16 from npm. [Verified release record](docs/mcp/RC16-PUBLICATION.json) |
 | **[GitHub releases and guides](https://github.com/joinwell52-AI/BoundaryXP/releases)** | Compiled archives, SHA-256, bilingual installation, upgrade and release evidence |
-| **[Glama — BoundaryXP](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | Public README shows rc.15. Linux build, startup and discovery passed. Existing label `0.4.0` blocks the rc.15 release. [Verification](docs/mcp/GLAMA-RC15.md) |
-| **[MCPServers — BoundaryXP](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | Refresh requested. Summary still shows rc.8 and documentation shows rc.14. Use npm for rc.15. |
+| **[Glama — BoundaryXP](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | [rc.15 build record](docs/mcp/GLAMA-RC15.md). The old `0.4.0` label identifies rc.12. Install rc.16 from npm. |
+| **[MCPServers — BoundaryXP](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | Refresh requested. Summary still shows rc.8 and documentation shows rc.14. Use npm for rc.16. |
 | **[Serverdex — BoundaryXP](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | The bilingual description shows rc.15 / B355. Generated install commands still use rc.14. Follow the npm guide. |
-| **[TensorBlock — directory entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | [rc.14 merged](https://github.com/TensorBlock/awesome-mcp-servers/pull/9525). The [web profile](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093) also shows rc.14. The [rc.15 update](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026) is awaiting maintainer review. |
+| **[TensorBlock — directory entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | [rc.15 merged](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026). Install rc.16 from npm. |
 
 **Install:** [Windows English](docs/mcp/INSTALL.en.md) · [Windows 中文](docs/mcp/INSTALL.zh-CN.md) · [Linux/Docker English](docs/mcp/linux/INSTALL.en.md) · [Linux/Docker 中文](docs/mcp/linux/INSTALL.zh-CN.md) · [Upgrade and rollback](docs/mcp/npm/INSTALL.md#updates).
 Windows requires x64 / Node ≥22.18; Linux requires x64 / glibc ≥2.36 / Node ≥22.19. These are prerelease packages. Fixed version configurations do not automatically switch versions; preserve old data and follow the copy-migration guide.
 
-**[rc.15 · B355](docs/mcp/RC15.md)**
+**[rc.16 · B358](docs/mcp/RC16.md)**
 
-rc.15 / B355 generates a 7+1 taskbook and template from completed, approved team tasks. Repeated roles keep distinct step IDs. `bx_documents_get` returns two Markdown files. V2 also exposes `package_artifact` for step bodies and `workflow_artifact` for parameters and provenance. Read all pages with `bx_artifact_get`. Share only the intended step body with each recipient. Supply every value from `record.batch_parameters` to `bx_documents_instantiate` for a new batch without a model call. Preserve row order, columns and delimiters. Recheck row references and prerequisites after substitution. The original is preserved and nothing is dispatched.
+rc.16 / B358 checks input tables and handoffs across the main task and subtasks before generating the 7+1 taskbook and template. Review conflicts first. Confirming a correction creates a separate draft for review. Repeated roles keep distinct step IDs. Use `bx_documents_get` for both Markdown files, `package_artifact` and `workflow_artifact`. Read each with `bx_artifact_get`. Pass required `record.batch_parameters` values to `bx_documents_instantiate`. Where an optional `ROWS` field exists, append one record per line with the original columns and delimiters. Enter maintenance windows in whole minutes with start before end. Multiple tabs can download separate batches without another model call. Original files and reviews remain intact. Verify each new batch separately. Nothing is dispatched.
 
 B353 conservatively repairs omitted operation kinds, extra path escaping and missing shared budget fields, preserving raw responses. Native Core reports remaining complete fixed budgets. [Release changes and acceptance](docs/mcp/RC12.md) · [Publication readback](docs/mcp/RC12-PUBLICATION.json).
 
 ### Pending reviews and previously observed directories
 
-**December 16, 2026**　[rc.15 changes](docs/mcp/RC15.md) · [Release checks](docs/mcp/RC15-PUBLICATION.json). [Directory checks](docs/mcp/RC15-DIRECTORIES.md). Use npm for current versions.
+**December 17, 2026**　[rc.16 changes](docs/mcp/RC16.md) · [Release checks](docs/mcp/RC16-PUBLICATION.json). [Directory checks](docs/mcp/DISCOVERY.md). Use npm for current versions.
 
 | Entry | Current state |
 |---|---|
-| [TensorBlock rc.15 #10026](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026) | **Ready for review.** The PR is open and unmerged. Local catalog validation found one BoundaryXP record with no errors for that entry. |
+| [TensorBlock rc.15 #10026](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026) | Merged on December 16, 2026. |
 | [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | Updated to rc.15. Submission check passed. Awaiting maintainer review. |
 | [OpenAI community plugin #57](https://github.com/openai/community-plugins/pull/57) | Candidate plugin 0.8.0 pins rc.15 for Windows and Linux. Marketplace approval is pending. |
 | [MCPwell category](https://mcpwell.com/categories/productivity/) | The category page did not confirm a BoundaryXP listing in this check. |
@@ -121,7 +121,7 @@ All five come from saved 58618 records, retaining task trees, exact sources, ver
 
 **BoundaryXP MCP** connects through standard stdio to Cursor, Codex and compatible hosts, with **27 tools, 17 resources and a local browser workbench**. The Windows x64 package includes the compiled native Core; no separate 58618 installation or hosted BoundaryXP server is required.
 
-1. **Install from npm:** use `boundaryxp-mcp@0.4.0-rc.15`, available through the `next` prerelease channel. GitHub Releases retain the matching archive and SHA-256.
+1. **Install from npm:** use `boundaryxp-mcp@0.4.0-rc.16`, available through the `next` prerelease channel. GitHub Releases retain the matching archive and SHA-256.
 2. **Install and connect:** follow the guide to configure the host's stdio MCP server.
 3. **Use your current host LLM:** the built-in host profile prepares instructions and accepts the host analysis through standard MCP tools. No separate model API key is required; an independent API profile remains optional.
 4. **Open the workbench:** import complete task text, preview and confirm the task tree, then analyze and inspect evidence and reports.
@@ -135,14 +135,14 @@ All five come from saved 58618 records, retaining task trees, exact sources, ver
 | Updates and maintenance | [Upgrade, rollback and troubleshooting guide](docs/mcp/npm/INSTALL.md#updates) |
 
 
-> **Current npm release:** boundaryxp-mcp 0.4.0-rc.15, B-355 / Windows x64, MIT. Start with the installation guide, 7+1 introduction, 27 tools and directory status. This product repository is public. Core implementation source remains in a separate private repository.
+> **Current npm release:** boundaryxp-mcp 0.4.0-rc.16, B-358 / Windows x64, MIT. Start with the installation guide, 7+1 introduction, 27 tools and directory status. This product repository is public. Core implementation source remains in a separate private repository.
 
 
 | Purpose | Document or page |
 |---|---|
 | Custom semantics | [L2/L3 dictionary format and English examples](docs/mcp/npm/guides/DICTIONARIES.md) |
 | Updates and maintenance | [Upgrade, rollback and troubleshooting guide](docs/mcp/npm/INSTALL.md#updates) |
-| npm release | [boundaryxp-mcp 0.4.0-rc.15](https://www.npmjs.com/package/boundaryxp-mcp) |
+| npm release | [boundaryxp-mcp 0.4.0-rc.16](https://www.npmjs.com/package/boundaryxp-mcp) |
 | Windows setup | [Windows installation guide · English](docs/mcp/INSTALL.en.md) |
 | Product overview | [MCP 7+1 product introduction · English](docs/mcp/npm/README.en.md) |
 | Tool reference | [27 MCP tools and input reference](docs/mcp/npm/guides/TOOLS.md) |

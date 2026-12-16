@@ -4,9 +4,9 @@
 <h1 align="center">从原文到边界，每一步都看得见。</h1>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/boundaryxp-mcp"><img src="https://img.shields.io/badge/npm-Install%20rc.15-CB3837?style=for-the-badge&amp;logo=npm" alt="npm · 安装 BoundaryXP rc.15"></a>
+  <a href="https://www.npmjs.com/package/boundaryxp-mcp"><img src="https://img.shields.io/badge/npm-Install%20rc.16-CB3837?style=for-the-badge&amp;logo=npm" alt="npm · 安装 BoundaryXP rc.16"></a>
   <a href="https://registry.modelcontextprotocol.io/?q=boundaryxp"><img src="https://img.shields.io/badge/Official%20MCP%20Registry-Listed-15803d?style=for-the-badge" alt="官方 MCP Registry · 已收录"></a>
-  <a href="https://github.com/joinwell52-AI/BoundaryXP/releases/tag/mcp-v0.4.0-rc.15"><img src="https://img.shields.io/badge/Download-rc.15%20package-2563eb?style=for-the-badge" alt="下载 rc.15 编译安装包"></a>
+  <a href="https://github.com/joinwell52-AI/BoundaryXP/releases/tag/mcp-v0.4.0-rc.16"><img src="https://img.shields.io/badge/Download-rc.16%20package-2563eb?style=for-the-badge" alt="下载 rc.16 编译安装包"></a>
   <a href="https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP"><img src="https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP/badges/score.svg" alt="BoundaryXP Glama 公开入口与实时评分"></a>
 </p>
 
@@ -20,7 +20,7 @@
 
 <p align="center"><a href="https://boundaryxp-demo.vercel.app/"><strong>▶ 在线演示</strong></a>　·　<a href="docs/mcp/INSTALL.zh-CN.md"><strong>MCP 接入</strong></a>　·　<a href="https://doi.org/10.5281/zenodo.24072738"><strong>论文</strong></a></p>
 
-<p align="center">中英双语 · MCP 0.4.0-rc.15 / B-355 · npm 预发行 · 论文与协议资料 · Core 原实现源码私有</p>
+<p align="center">中英双语 · MCP 0.4.0-rc.16 / B-358 · npm 预发行 · 论文与协议资料 · Core 原实现源码私有</p>
 
 <p align="center"><a href="#find-bxp"><strong>在哪里找到 BXP？查看全部 7 个公开入口 ↓</strong></a></p>
 
@@ -38,25 +38,25 @@
 
 <a id="find-bxp"></a>
 
-**[rc.15 · B355](docs/mcp/RC15.md)**
+**[rc.16 · B358](docs/mcp/RC16.md)**
 
-rc.15 / B355 支持从已完成且评审通过的团队任务生成完整 7+1 任务书和模板。同一岗位的多步任务各有稳定编号。`bx_documents_get` 返回两份 Markdown，V2 还提供分步正文 `package_artifact` 和含参数、溯源的 `workflow_artifact`。用 `bx_artifact_get` 分页读取，仅向岗位提供对应步骤正文。按 `record.batch_parameters` 填全 `values` 后调用 `bx_documents_instantiate`，无需模型即可生成新批次。保留行序、列数与分隔符，换参后复核行号引用和前置条件。原记录不变，不自动派发。
+rc.16 / B358 在生成 7+1 任务书和工作模板前核对主任务、子任务的输入表与交接依赖。数量冲突时先看诊断，确认修订只生成待评审副本。相同岗位的多步任务保留独立编号。用 `bx_documents_get` 读取两份 Markdown、`package_artifact` 和 `workflow_artifact`，用 `bx_artifact_get` 分页读取正文。按 `record.batch_parameters` 将必填值传给 `bx_documents_instantiate`。有可选 `ROWS` 字段时可按原列序和分隔符追加记录，每行一条。维护区间使用整数分钟，开始须早于结束。多个标签页可交错换参下载，无需再调用模型。原件和原评审保留，新批次须独立核对，不自动派发。
 
 ## 安装 BXP · 在哪里找到 BXP
 
-**当前版本：rc.15 / B355 · 27 个工具 · 17 项资源。** 通过标准 stdio MCP 使用当前宿主 LLM，可选独立模型 API 配置。核心实现源码保持私有。
+**当前版本：rc.16 / B358 · 27 个工具 · 17 项资源。** 通过标准 stdio MCP 使用当前宿主 LLM，可选独立模型 API 配置。核心实现源码保持私有。
 
 **公开查找入口：** 搜索 **BoundaryXP** 或 **boundaryxp-mcp**。条目是否存在与版本是否刷新分别记录；以下七项包括安装来源和第三方收录目录。
 
 | 公开入口 | 用途与状态 |
 |---|---|
-| **[npm：下载安装 BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.15`，latest/next 渠道；Linux `0.4.0-rc.15-linux.1`，linux 渠道。同页中英文介绍与安装说明 |
-| **[官方 MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | rc.15 已登记为 active/latest，提供 npm 安装来源。[发行回执](docs/mcp/RC15-PUBLICATION.json) |
+| **[npm：下载安装 BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.16`，latest/next 渠道；Linux `0.4.0-rc.16-linux.1`，linux 渠道。同页中英文介绍与安装说明 |
+| **[官方 MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | rc.16 待同步，请从 npm 安装新版。[发行回执](docs/mcp/RC16-PUBLICATION.json) |
 | **[GitHub 发行与指南](https://github.com/joinwell52-AI/BoundaryXP/releases)** | 编译包、SHA-256、中英文安装升级指南及版本验收证据 |
-| **[Glama：BoundaryXP 专属页面](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | 公开说明已显示 rc.15，Linux 构建、启动和 27 工具、17 资源发现通过。旧标签 `0.4.0` 阻止创建 rc.15 发行。[验证记录](docs/mcp/GLAMA-RC15.md) |
-| **[MCPServers：BoundaryXP 专属页面](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | 已请求刷新。简介仍为 rc.8，文档仍显示 rc.14。请从 npm 获取 rc.15。 |
+| **[Glama：BoundaryXP 专属页面](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | [rc.15 构建记录](docs/mcp/GLAMA-RC15.md)。旧标签 `0.4.0` 对应 rc.12。获取 rc.16 请用 npm。 |
+| **[MCPServers：BoundaryXP 专属页面](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | 已请求刷新。简介仍为 rc.8，文档仍显示 rc.14。请从 npm 获取 rc.16。 |
 | **[Serverdex：BoundaryXP 专属页面](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | 中英文简介已显示 rc.15 / B355。自动生成的命令仍指向 rc.14，请按 npm 指南安装。 |
-| **[TensorBlock 目录条目](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | [主分支已合并 rc.14](https://github.com/TensorBlock/awesome-mcp-servers/pull/9525)，[网站详情](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093)也显示 rc.14。[rc.15 更新](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026)正等待维护者审核。 |
+| **[TensorBlock 目录条目](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | [rc.15 已合并](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026)。安装 rc.16 请使用 npm。 |
 
 **安装指南：** [Windows 中文](docs/mcp/INSTALL.zh-CN.md) · [Windows English](docs/mcp/INSTALL.en.md) · [Linux/Docker 中文](docs/mcp/linux/INSTALL.zh-CN.md) · [Linux/Docker English](docs/mcp/linux/INSTALL.en.md) · [升级与回滚](docs/mcp/npm/INSTALL.md#updates)。
 Windows 要求 x64 / Node ≥22.18；Linux 要求 x64 / glibc ≥2.36 / Node ≥22.19。当前仍为预发行版本。固定版本配置不会自动跳版；升级请保留原数据并按复制迁移指南操作。
@@ -65,11 +65,11 @@ B353 对漏交运算类型、引文路径多重反斜杠、预算共同字段漏
 
 ### 待审核与此前收录目录
 
-**2026-12-16**　[rc.15 更新说明](docs/mcp/RC15.md) · [发行核验](docs/mcp/RC15-PUBLICATION.json)。[目录与 PR 核对记录](docs/mcp/RC15-DIRECTORIES.md)。安装请以 npm 为准。
+**2026-12-17**　[rc.16 更新说明](docs/mcp/RC16.md) · [发行核验](docs/mcp/RC16-PUBLICATION.json)。[目录与 PR 核对记录](docs/mcp/DISCOVERY.md)。安装请以 npm 为准。
 
 | 入口 | 当前情况 |
 |---|---|
-| [TensorBlock rc.15 #10026](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026) | **已提交审核，尚未合并。** 本地目录校验只找到一条 BoundaryXP 记录，该条目未报错。 |
+| [TensorBlock rc.15 #10026](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026) | 2026-12-16 已合并。 |
 | [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | 已更新到 rc.15，提交检查通过，等待维护者审核。 |
 | [OpenAI 社区插件 #57](https://github.com/openai/community-plugins/pull/57) | 候选插件 0.8.0 固定 Windows 和 Linux 的 rc.15 编译包。尚未获官方市场批准。 |
 | [MCPwell 分类页](https://mcpwell.com/categories/productivity/) | 本次未在分类页确认 BoundaryXP 专属入口。 |
@@ -121,7 +121,7 @@ B353 对漏交运算类型、引文路径多重反斜杠、预算共同字段漏
 
 **BoundaryXP MCP** 通过标准 stdio 接入 Cursor、Codex 等兼容宿主，提供 **27 个工具、17 个资源和本地浏览器工作台**。Windows x64 安装包包含原生编译 Core，无需另装 58618 或自建 BoundaryXP 服务器。
 
-1. **从 npm 安装：** 使用 `boundaryxp-mcp@0.4.0-rc.15`；预发行渠道为 `next`。GitHub Release 同步保存安装包和 SHA-256。
+1. **从 npm 安装：** 使用 `boundaryxp-mcp@0.4.0-rc.16`；预发行渠道为 `next`。GitHub Release 同步保存安装包和 SHA-256。
 2. **安装并连接宿主：** 按对应指南配置 stdio MCP 服务。
 3. **使用当前宿主 LLM：** 默认 host 配置通过标准 MCP 工具提供规范、接收宿主分析并运行原生复核，无需额外模型 API Key；也保留可选的独立 API 模式。
 4. **打开工作台：** 导入完整任务，预览并确认任务树，再提交分析、查看证据与报告。
@@ -135,14 +135,14 @@ B353 对漏交运算类型、引文路径多重反斜杠、预算共同字段漏
 | 升级与维护 | [升级、回滚与排障指南](docs/mcp/npm/INSTALL.zh-CN.md#升级) |
 
 
-> **当前 npm 版本：** boundaryxp-mcp 0.4.0-rc.15，B-355 / Windows x64，MIT许可。入口：中文安装指南、7+1产品介绍、MCP目录状态。本产品仓库已经公开；核心实现源码在独立私有源码仓库维护。客户无需另装58618。
+> **当前 npm 版本：** boundaryxp-mcp 0.4.0-rc.16，B-358 / Windows x64，MIT许可。入口：中文安装指南、7+1产品介绍、MCP目录状态。本产品仓库已经公开；核心实现源码在独立私有源码仓库维护。客户无需另装58618。
 
 
 | 用途 | 文档与入口 |
 |---|---|
 | 自定义语义库 | [L2/L3 字典格式与中文示例](docs/mcp/npm/guides/DICTIONARIES.zh-CN.md) |
 | 升级与维护 | [升级、回滚与排障指南](docs/mcp/npm/INSTALL.zh-CN.md#升级) |
-| npm 发行 | [boundaryxp-mcp 0.4.0-rc.15](https://www.npmjs.com/package/boundaryxp-mcp) |
+| npm 发行 | [boundaryxp-mcp 0.4.0-rc.16](https://www.npmjs.com/package/boundaryxp-mcp) |
 | Windows 接入 | [Windows 中文安装指南](docs/mcp/INSTALL.zh-CN.md) |
 | 产品介绍 | [MCP 7+1 中文产品介绍](docs/mcp/npm/README.zh-CN.md) |
 | 目录收录 | [MCP 目录与审核状态](docs/mcp/DISCOVERY.md) |

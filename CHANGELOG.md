@@ -1,5 +1,9 @@
 <p><strong>English</strong> · <a href="CHANGELOG.zh-CN.md">简体中文</a></p>
 
+## MCP 0.4.0-rc.16 · B358
+
+rc.16 / B358 checks input tables and handoffs across the main task and subtasks before generating the 7+1 taskbook and template. Review conflicts first. Confirming a correction creates a separate draft for review. Repeated roles keep distinct step IDs. Use `bx_documents_get` for both Markdown files, `package_artifact` and `workflow_artifact`. Read each with `bx_artifact_get`. Pass required `record.batch_parameters` values to `bx_documents_instantiate`. Where an optional `ROWS` field exists, append one record per line with the original columns and delimiters. Enter maintenance windows in whole minutes with start before end. Multiple tabs can download separate batches without another model call. Original files and reviews remain intact. Verify each new batch separately. Nothing is dispatched.
+
 ## MCP 0.4.0-rc.15 · B355
 
 [7+1 step bodies, template parameters and provenance / 分岗正文、模板参数与来源](docs/mcp/RC15.md)

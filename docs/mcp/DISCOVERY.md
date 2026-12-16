@@ -1,12 +1,18 @@
 # 在哪里查找 BoundaryXP？ / Discover BoundaryXP
 
+## 2026-12-17 · rc.16 / B358
+
+[Windows npm](https://www.npmjs.com/package/boundaryxp-mcp/v/0.4.0-rc.16) · [Linux npm](https://www.npmjs.com/package/boundaryxp-mcp/v/0.4.0-rc.16-linux.1) · [Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp) · [发行回执 / Publication](RC16-PUBLICATION.json)
+
+第三方审核与发行分开记录。下方为各次核对时的历史状态。Third-party listings and PRs below are dated observations. See the release receipt for rc.16.
+
 ## 2026-12-16 · rc.15 / B355
 
 [Windows npm](https://www.npmjs.com/package/boundaryxp-mcp/v/0.4.0-rc.15) · [Linux npm](https://www.npmjs.com/package/boundaryxp-mcp/v/0.4.0-rc.15-linux.1) · [Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp) · [发行记录 / Publication](RC15-PUBLICATION.json)
 
 [本轮目录及 PR 核验 / Directory and PR checks](RC15-DIRECTORIES.md) · [Glama 构建与发行限制 / Glama build and release status](GLAMA-RC15.md)
 
-TensorBlock 的 rc.15 更新 [#10026](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026) 已提交审核，尚未合并。TensorBlock [PR #10026](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026) for rc.15 is ready for review and remains unmerged.
+TensorBlock [#10026](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026) 已于 12 月 16 日合并 rc.15。另两项 rc.15 PR [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) 与 [OpenAI #57](https://github.com/openai/community-plugins/pull/57) 仍开放。TensorBlock merged rc.15 on December 16. The two other rc.15 submissions remain open.
 
 Serverdex 双语简介与 Glama 公开说明已显示 rc.15。第三方自动生成的命令可能滞后，请使用上方 npm 安装入口。Serverdex and Glama describe rc.15. Use npm for the current binaries.
 

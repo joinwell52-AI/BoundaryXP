@@ -1,5 +1,9 @@
 <p><a href="CHANGELOG.md">English</a> · <strong>简体中文</strong></p>
 
+## MCP 0.4.0-rc.16 · B358
+
+rc.16 / B358 在生成 7+1 任务书和工作模板前核对主任务、子任务的输入表与交接依赖。数量冲突时先看诊断，确认修订只生成待评审副本。相同岗位的多步任务保留独立编号。用 `bx_documents_get` 读取两份 Markdown、`package_artifact` 和 `workflow_artifact`，用 `bx_artifact_get` 分页读取正文。按 `record.batch_parameters` 将必填值传给 `bx_documents_instantiate`。有可选 `ROWS` 字段时可按原列序和分隔符追加记录，每行一条。维护区间使用整数分钟，开始须早于结束。多个标签页可交错换参下载，无需再调用模型。原件和原评审保留，新批次须独立核对，不自动派发。
+
 ## MCP 0.4.0-rc.15 · B355
 
 [7+1 step bodies, template parameters and provenance / 分岗正文、模板参数与来源](docs/mcp/RC15.md)
