@@ -51,7 +51,7 @@ rc.15 / B355 支持从已完成且评审通过的团队任务生成完整 7+1 �
 | 公开入口 | 用途与状态 |
 |---|---|
 | **[npm：下载安装 BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.15`，latest/next 渠道；Linux `0.4.0-rc.15-linux.1`，linux 渠道。同页中英文介绍与安装说明 |
-| **[官方 MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | 登记信息和 npm 安装来源，目录同步状态见[发行回执](docs/mcp/RC15-PUBLICATION.json)。 |
+| **[官方 MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | rc.15 已登记为 active/latest，提供 npm 安装来源。[发行回执](docs/mcp/RC15-PUBLICATION.json) |
 | **[GitHub 发行与指南](https://github.com/joinwell52-AI/BoundaryXP/releases)** | 编译包、SHA-256、中英文安装升级指南及版本验收证据 |
 | **[Glama：BoundaryXP 专属页面](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | rc.14 / B354 构建、原生启动、27 工具／17 资源发现通过；rc.14 发行仍被旧 `0.4.0` 排序阻塞。[实测记录](docs/mcp/GLAMA-RC14.md) |
 | **[MCPServers：BoundaryXP 专属页面](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | 已公开收录并提供 npm 链接；简介与正文仍有旧版本缓存 |

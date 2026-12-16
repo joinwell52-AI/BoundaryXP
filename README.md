@@ -47,7 +47,7 @@
 | Public entry | Purpose and status |
 |---|---|
 | **[npm — install BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.15` on latest/next; Linux `0.4.0-rc.15-linux.1` on linux. English/Chinese descriptions and installation on the same page |
-| **[Official MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | Registry listing and npm reference. See the [verified release record](docs/mcp/RC15-PUBLICATION.json) for sync status. |
+| **[Official MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | Active and latest at rc.15, with the npm installation reference. [Verified release record](docs/mcp/RC15-PUBLICATION.json) |
 | **[GitHub releases and guides](https://github.com/joinwell52-AI/BoundaryXP/releases)** | Compiled archives, SHA-256, bilingual installation, upgrade and release evidence |
 | **[Glama — BoundaryXP](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | rc.14 / B354 build, native startup and 27-tool / 17-resource discovery passed. Exact rc.14 release creation remains blocked by the prior `0.4.0` platform label. [Evidence](docs/mcp/GLAMA-RC14.md) |
 | **[MCPServers — BoundaryXP](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | Dedicated public listing with an npm link; the summary and README still contain older versions |
