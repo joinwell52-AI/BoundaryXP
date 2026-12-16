@@ -65,7 +65,7 @@ LLM 判断和计算器复验分别保留，比较时必须对齐任务对象、�
 
 Custom L2/L3: [Format, examples and workflow](npm/guides/DICTIONARIES.md). These three tools are available from rc.9.
 
-## rc.14 / B354 新批次 / New batch
+## rc.15 / B355 新批次 / New batch
 
 读取 `bx_documents_get.record.batch_parameters`，向 `bx_documents_instantiate` 提交 `project_id`、原生成 `request_id` 和完整 `values`。通过 `bx_artifact_get` 读全新文件；原任务书、模板和评审保留。
 

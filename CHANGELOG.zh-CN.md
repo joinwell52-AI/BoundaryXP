@@ -1,5 +1,9 @@
 <p><a href="CHANGELOG.md">English</a> · <strong>简体中文</strong></p>
 
+## MCP 0.4.0-rc.15 · B355
+
+[7+1 step bodies, template parameters and provenance / 分岗正文、模板参数与来源](docs/mcp/RC15.md)
+
 ## MCP 0.4.0-rc.14 · B354
 
 [Complete taskbooks, batch templates, 27 tools / 完整任务书、批次模板、27 个工具](docs/mcp/RC14.md)。cross-spawn 7.1.1; original tasks and Core source protection retained.

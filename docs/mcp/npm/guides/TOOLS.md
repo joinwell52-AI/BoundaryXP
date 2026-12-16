@@ -65,7 +65,11 @@ LLM 判断和计算器复验分别保留，比较时必须对齐任务对象、�
 
 Custom L2/L3: [Format, examples and workflow](DICTIONARIES.md). These three tools are available from rc.9.
 
-## rc.14 / B354 新批次 / New batch
+## rc.15 / B355 新批次 / New batch
+
+rc.15 / B355 支持从已完成且评审通过的团队任务生成完整 7+1 任务书和模板。同一岗位的多步任务各有稳定编号。`bx_documents_get` 返回两份 Markdown，V2 还提供分步正文 `package_artifact` 和含参数、溯源的 `workflow_artifact`。用 `bx_artifact_get` 分页读取，仅向岗位提供对应步骤正文。按 `record.batch_parameters` 填全 `values` 后调用 `bx_documents_instantiate`，无需模型即可生成新批次。保留行序、列数与分隔符，换参后复核行号引用和前置条件。原记录不变，不自动派发。
+
+rc.15 / B355 generates a 7+1 taskbook and template from completed, approved team tasks. Repeated roles keep distinct step IDs. `bx_documents_get` returns two Markdown files. V2 also exposes `package_artifact` for step bodies and `workflow_artifact` for parameters and provenance. Read all pages with `bx_artifact_get`. Share only the intended step body with each recipient. Supply every value from `record.batch_parameters` to `bx_documents_instantiate` for a new batch without a model call. Preserve row order, columns and delimiters. Recheck row references and prerequisites after substitution. The original is preserved and nothing is dispatched.
 
 读取 `bx_documents_get.record.batch_parameters`，向 `bx_documents_instantiate` 提交 `project_id`、原生成 `request_id` 和完整 `values`。通过 `bx_artifact_get` 读全新文件；原任务书、模板和评审保留。
 

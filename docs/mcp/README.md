@@ -2,7 +2,7 @@
 
 # BoundaryXP MCP · BXP
 
-**boundaryxp-mcp 0.4.0-rc.14 · B354 · Windows/Linux x64 · 27 tools / 17 resources**
+**boundaryxp-mcp 0.4.0-rc.15 · B355 · Windows/Linux x64 · 27 tools / 17 resources**
 
 | 简体中文 | English |
 |---|---|
@@ -16,7 +16,11 @@ MCP 内置帮助：`bx_capabilities({"language":"zh-CN","help_topic":"tools"})`�
 
 Built-in help: `bx_capabilities({"language":"en","help_topic":"tools"})`.
 
-rc.14 / B354：完整正式团队任务书、共享步骤模板及明确参数的新批次实例化。原生 Core 源码相对 B353 未变，复用经过摘要验证的二进制，重新构建 B354 宿主。保留中英评审报告、API 设置、27 个工具、17 项资源和 L2/L3 完整目录导入。Linux x64 使用独立 `0.4.0-rc.14-linux.1` 包。详见 [更新与验收](RC14.md)。
+rc.15 / B355 支持从已完成且评审通过的团队任务生成完整 7+1 任务书和模板。同一岗位的多步任务各有稳定编号。`bx_documents_get` 返回两份 Markdown，V2 还提供分步正文 `package_artifact` 和含参数、溯源的 `workflow_artifact`。用 `bx_artifact_get` 分页读取，仅向岗位提供对应步骤正文。按 `record.batch_parameters` 填全 `values` 后调用 `bx_documents_instantiate`，无需模型即可生成新批次。保留行序、列数与分隔符，换参后复核行号引用和前置条件。原记录不变，不自动派发。
+
+rc.15 / B355 generates a 7+1 taskbook and template from completed, approved team tasks. Repeated roles keep distinct step IDs. `bx_documents_get` returns two Markdown files. V2 also exposes `package_artifact` for step bodies and `workflow_artifact` for parameters and provenance. Read all pages with `bx_artifact_get`. Share only the intended step body with each recipient. Supply every value from `record.batch_parameters` to `bx_documents_instantiate` for a new batch without a model call. Preserve row order, columns and delimiters. Recheck row references and prerequisites after substitution. The original is preserved and nothing is dispatched.
+
+[rc.15 · B355](RC15.md)
 
 [中文 L2/L3 字典指南与示例](npm/guides/DICTIONARIES.zh-CN.md) · [English L2/L3 dictionary guide and examples](npm/guides/DICTIONARIES.md)
 

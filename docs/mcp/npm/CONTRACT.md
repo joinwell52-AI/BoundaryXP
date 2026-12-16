@@ -1,8 +1,12 @@
 # BXP MCP 输入输出合同
 
-## rc.14 / B354 正式团队与批次实例化
+## rc.15 / B355 正式团队与批次实例化
 
-27 工具、17 资源。正式 FCOP 团队的 prepare 返回 `document_contract: REVIEW_DISPATCH_PAIR_V1`，普通任务保持 `REVIEW_DOCUMENTS_V2`。宿主按返回合同提交共享步骤结构，保存完整任务书和模板。
+rc.15 / B355 支持从已完成且评审通过的团队任务生成完整 7+1 任务书和模板。同一岗位的多步任务各有稳定编号。`bx_documents_get` 返回两份 Markdown，V2 还提供分步正文 `package_artifact` 和含参数、溯源的 `workflow_artifact`。用 `bx_artifact_get` 分页读取，仅向岗位提供对应步骤正文。按 `record.batch_parameters` 填全 `values` 后调用 `bx_documents_instantiate`，无需模型即可生成新批次。保留行序、列数与分隔符，换参后复核行号引用和前置条件。原记录不变，不自动派发。
+
+rc.15 / B355 generates a 7+1 taskbook and template from completed, approved team tasks. Repeated roles keep distinct step IDs. `bx_documents_get` returns two Markdown files. V2 also exposes `package_artifact` for step bodies and `workflow_artifact` for parameters and provenance. Read all pages with `bx_artifact_get`. Share only the intended step body with each recipient. Supply every value from `record.batch_parameters` to `bx_documents_instantiate` for a new batch without a model call. Preserve row order, columns and delimiters. Recheck row references and prerequisites after substitution. The original is preserved and nothing is dispatched.
+
+27 工具、17 资源。正式 FCOP 团队的 prepare 返回 `document_contract: REVIEW_DISPATCH_PAIR_V2`，普通任务保持 `REVIEW_DOCUMENTS_V2`。宿主按返回合同提交共享步骤结构，保存完整任务书和模板。
 
 `bx_documents_instantiate(project_id,request_id,values)` 使用已完成模板的原请求编号；参数来自 `bx_documents_get.record.batch_parameters`。返回新任务书的 `filename`、`sha256`、`artifact`，`model_requests:0`。原文档和评审不覆盖；不创建、派发或执行业务任务。未完成模板、错项目、失效评审绑定、缺失/未知/错误参数拒绝。
 

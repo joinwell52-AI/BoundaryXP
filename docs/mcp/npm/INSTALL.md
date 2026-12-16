@@ -1,10 +1,10 @@
-rc.14 / B354: completed formal-team tasks produce a full taskbook and shared-step template with stable IDs, prerequisites and current-run TASK/REPORT bindings. New bx_documents_instantiate accepts explicit values from bx_documents_get batch_parameters and returns a new-batch taskbook without a model call. 27 tools, 17 resources; originals and failures are preserved. Windows and Linux use separate release channels; upgrades retain original data directories.
+rc.15 / B355 generates a 7+1 taskbook and template from completed, approved team tasks. Repeated roles keep distinct step IDs. `bx_documents_get` returns two Markdown files. V2 also exposes `package_artifact` for step bodies and `workflow_artifact` for parameters and provenance. Read all pages with `bx_artifact_get`. Share only the intended step body with each recipient. Supply every value from `record.batch_parameters` to `bx_documents_instantiate` for a new batch without a model call. Preserve row order, columns and delimiters. Recheck row references and prerequisites after substitution. The original is preserved and nothing is dispatched.
 
 [简体中文](https://github.com/joinwell52-AI/BoundaryXP/blob/main/docs/mcp/npm/INSTALL.zh-CN.md) | **English**
 
 rc.13 adds reviewed documents: after the original LLM judgment and same-scope boundary checks pass, call `bx_documents_prepare` to bind the exact review, generate with the current host LLM, and submit via `bx_documents_complete`. `bx_documents_get` reads and downloads the paired Chinese 7+1 taskbook example and reusable workflow template draft. Cancellation and save-only retry preserve the original review and failures. Drafts require human confirmation and grant no execution authority; bilingual assessment reports remain available.
 
-> rc.14 / B354 prerelease.
+> rc.15 / B355 prerelease.
 
 B348 saves complete Chinese and English reports from one analysis, sharing native verification. `bx_result_get` supports `language: "zh-CN"` or `"en"` and returns `reports` and `bilingual_report`. Legacy reports remain readable. API mode verifies credentials and fetches models before selection/save; the evidence panel supports collapse.
 
@@ -12,7 +12,7 @@ B348 saves complete Chinese and English reports from one analysis, sharing nativ
 
 [Product introduction](https://github.com/joinwell52-AI/BoundaryXP/blob/main/docs/mcp/npm/README.md)
 
-**boundaryxp-mcp 0.4.0-rc.14 · B-354 · Windows x64 · Node.js ≥22.18 (tested: 24.19.0)**
+**boundaryxp-mcp 0.4.0-rc.15 · B-355 · Windows x64 · Node.js ≥22.18 (tested: 24.19.0)**
 
 This guide describes a managed installation with a stable launcher and optional automatic updates. The [quick start](https://github.com/joinwell52-AI/BoundaryXP/blob/main/docs/mcp/npm/README.md#quick-start-with-an-mcp-host) uses a pinned npx command instead. Both provide the same MCP tools. Linux x64 is distributed separately through the linux channel (glibc ≥2.36). No macOS native package is available.
 
@@ -26,7 +26,7 @@ $BxpHome = Join-Path $BxpRoot 'install'
 $BxpData = Join-Path $BxpRoot 'data'
 $BxpSettings = Join-Path $BxpRoot 'settings'
 if (Test-Path (Join-Path $BxpHome 'active.json')) { throw 'Already installed: use update' }
-npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.14 bxp install --home $BxpHome --version 0.4.0-rc.14
+npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.15 bxp install --home $BxpHome --version 0.4.0-rc.15
 if ($LASTEXITCODE -ne 0) { throw 'Installation failed' }
 $BxpLauncher = Join-Path $BxpHome 'launcher.mjs'
 New-Item -ItemType Directory -Path $BxpSettings -Force | Out-Null
@@ -38,7 +38,7 @@ if (!(Test-Path $BxpEnv)) { [IO.File]::WriteAllText($BxpEnv, "# Model API config
 node $BxpLauncher --manage status
 ```
 
-Expect `READY`, `probe.passed:true` and version `0.4.0-rc.14` in the installation receipt. The installer downloads the exact npm version, checks integrity and probes the native MCP. Internet access is required for package dependencies. No compiler, executable installer, separate BoundaryXP workbench or hosted BoundaryXP server is needed. Empty API profiles retain the built-in host profile for analysis with your current MCP host LLM.
+Expect `READY`, `probe.passed:true` and version `0.4.0-rc.15` in the installation receipt. The installer downloads the exact npm version, checks integrity and probes the native MCP. Internet access is required for package dependencies. No compiler, executable installer, separate BoundaryXP workbench or hosted BoundaryXP server is needed. Empty API profiles retain the built-in host profile for analysis with your current MCP host LLM.
 
 ## Cursor
 
@@ -127,13 +127,13 @@ For help in the host, ask **“Read BoundaryXP tool help, multi-DEV examples and
 
 Keep your existing installation, data and settings paths. Back up complete data and settings, finish jobs and disconnect related MCP clients before a manual update. In a new shell, set `$BxpHome` and `$BxpData` to your existing installation and data directories; do not substitute the new-install example paths for your own.
 
-**rc.13 to rc.14: keep the existing installation and data paths and use the update command below.** Migration and rollback preserve tasks, failures, dictionaries, provider settings and legacy monolingual reports. Older rc.8 installations must also use the target-version installer because their automatic probe expects exactly 18 tools.
+**rc.14 to rc.15: keep the existing installation and data paths and use the update command below.** Migration and rollback preserve tasks, failures, dictionaries, provider settings and legacy monolingual reports. Older rc.8 installations must also use the target-version installer because their automatic probe expects exactly 18 tools.
 
 ```powershell
-npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.14 bxp update --home $BxpHome --version 0.4.0-rc.14 --migrate-data $BxpData
+npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.15 bxp update --home $BxpHome --version 0.4.0-rc.15 --migrate-data $BxpData
 ```
 
-Do not delete the old release first. The B354 host runtime is rebuilt; unchanged Core sources permit reuse of the digest-verified B353 native modules. The runtime digest changes, so use `--migrate-data <original-data-directory>` for a verified copy. Original tasks, failures, dictionaries and configuration remain intact.
+Do not delete the old release first. The B355 host runtime is rebuilt; unchanged Core sources permit reuse of the digest-verified B353 native modules. The runtime digest changes, so use `--migrate-data <original-data-directory>` for a verified copy. Original tasks, failures, dictionaries and configuration remain intact.
 
 Later managed updates can also use `node <home>/launcher.mjs --manage update --version <exact-version>`. Reconnect clients afterward and compare `bx_capabilities` with the on-disk `--manage status`.
 
@@ -144,9 +144,9 @@ The unpublished rc.2 local test package used a different package name; use the n
 If your host directly runs `npx.cmd --yes boundaryxp-mcp@0.4.0-rc.8 ...` without a managed installation, do not just change the package version against the old data directory. Finish jobs and disconnect matching clients. Set `$BxpData` to the existing data directory and `$BxpHome` to a new empty installation directory, then run:
 
 ```powershell
-npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.14 bxp install --home $BxpHome --version 0.4.0-rc.8
+npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.15 bxp install --home $BxpHome --version 0.4.0-rc.8
 if ($LASTEXITCODE -ne 0) { throw 'Bootstrap installation failed' }
-npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.14 bxp update --home $BxpHome --version 0.4.0-rc.14 --migrate-data $BxpData
+npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.15 bxp update --home $BxpHome --version 0.4.0-rc.15 --migrate-data $BxpData
 if ($LASTEXITCODE -ne 0) { throw 'Migration failed' }
 ```
 

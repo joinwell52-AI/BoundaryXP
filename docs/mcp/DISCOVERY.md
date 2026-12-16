@@ -1,5 +1,11 @@
 # 在哪里查找 BoundaryXP？ / Discover BoundaryXP
 
+## 2026-12-16 · rc.15 / B355
+
+[Windows npm](https://www.npmjs.com/package/boundaryxp-mcp/v/0.4.0-rc.15) · [Linux npm](https://www.npmjs.com/package/boundaryxp-mcp/v/0.4.0-rc.15-linux.1) · [Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp) · [发行记录 / Publication](RC15-PUBLICATION.json)
+
+以下目录与 PR 为历史记录。Third-party listings and PRs below are historical checks.
+
 ## 2026-12-13：rc.14 / B354
 
 npm Windows `0.4.0-rc.14`（latest/next）、Linux `0.4.0-rc.14-linux.1`（linux）和官方 Registry rc.14 已发布并公开读回。两平台匿名下载摘要与验收包一致。27 工具 / 17 资源，完整正式团队任务书、共享步骤模板及明确参数的批次实例化；见 [变化](RC14.md)、[最终包验收](RC14-RELEASE-GATES.json)、[发布回执](RC14-PUBLICATION.json)。
