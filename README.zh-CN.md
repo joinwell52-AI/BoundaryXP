@@ -56,7 +56,7 @@ rc.15 / B355 支持从已完成且评审通过的团队任务生成完整 7+1 �
 | **[Glama：BoundaryXP 专属页面](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | 公开说明已显示 rc.15，Linux 构建、启动和 27 工具、17 资源发现通过。旧标签 `0.4.0` 阻止创建 rc.15 发行。[验证记录](docs/mcp/GLAMA-RC15.md) |
 | **[MCPServers：BoundaryXP 专属页面](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | 已请求刷新。简介仍为 rc.8，文档仍显示 rc.14。请从 npm 获取 rc.15。 |
 | **[Serverdex：BoundaryXP 专属页面](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | 中英文简介已显示 rc.15 / B355。自动生成的命令仍指向 rc.14，请按 npm 指南安装。 |
-| **[TensorBlock：已合并目录条目](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | [主分支已合并 rc.14](https://github.com/TensorBlock/awesome-mcp-servers/pull/9525)，[网站详情](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093)也显示 rc.14。rc.15 待合并。 |
+| **[TensorBlock 目录条目](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | [主分支已合并 rc.14](https://github.com/TensorBlock/awesome-mcp-servers/pull/9525)，[网站详情](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093)也显示 rc.14。[rc.15 更新](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026)正等待维护者审核。 |
 
 **安装指南：** [Windows 中文](docs/mcp/INSTALL.zh-CN.md) · [Windows English](docs/mcp/INSTALL.en.md) · [Linux/Docker 中文](docs/mcp/linux/INSTALL.zh-CN.md) · [Linux/Docker English](docs/mcp/linux/INSTALL.en.md) · [升级与回滚](docs/mcp/npm/INSTALL.md#updates)。
 Windows 要求 x64 / Node ≥22.18；Linux 要求 x64 / glibc ≥2.36 / Node ≥22.19。当前仍为预发行版本。固定版本配置不会自动跳版；升级请保留原数据并按复制迁移指南操作。
@@ -69,7 +69,7 @@ B353 对漏交运算类型、引文路径多重反斜杠、预算共同字段漏
 
 | 入口 | 当前情况 |
 |---|---|
-| [TensorBlock rc.15 #10026](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026) | 更新草稿已提交。目录中仅有一条 BoundaryXP，未发现该条目错误。 |
+| [TensorBlock rc.15 #10026](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026) | **已提交审核，尚未合并。** 本地目录校验只找到一条 BoundaryXP 记录，该条目未报错。 |
 | [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | 已更新到 rc.15，提交检查通过，等待维护者审核。 |
 | [OpenAI 社区插件 #57](https://github.com/openai/community-plugins/pull/57) | 候选插件 0.8.0 固定 Windows 和 Linux 的 rc.15 编译包。尚未获官方市场批准。 |
 | [MCPwell 分类页](https://mcpwell.com/categories/productivity/) | 本次未在分类页确认 BoundaryXP 专属入口。 |

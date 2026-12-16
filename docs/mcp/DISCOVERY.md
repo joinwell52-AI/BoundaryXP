@@ -6,6 +6,8 @@
 
 [本轮目录及 PR 核验 / Directory and PR checks](RC15-DIRECTORIES.md) · [Glama 构建与发行限制 / Glama build and release status](GLAMA-RC15.md)
 
+TensorBlock 的 rc.15 更新 [#10026](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026) 已提交审核，尚未合并。TensorBlock [PR #10026](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026) for rc.15 is ready for review and remains unmerged.
+
 Serverdex 双语简介与 Glama 公开说明已显示 rc.15。第三方自动生成的命令可能滞后，请使用上方 npm 安装入口。Serverdex and Glama describe rc.15. Use npm for the current binaries.
 
 以下目录与 PR 为历史记录。Third-party listings and PRs below are historical checks.

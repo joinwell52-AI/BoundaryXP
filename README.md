@@ -52,7 +52,7 @@
 | **[Glama — BoundaryXP](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | Public README shows rc.15. Linux build, startup and discovery passed. Existing label `0.4.0` blocks the rc.15 release. [Verification](docs/mcp/GLAMA-RC15.md) |
 | **[MCPServers — BoundaryXP](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | Refresh requested. Summary still shows rc.8 and documentation shows rc.14. Use npm for rc.15. |
 | **[Serverdex — BoundaryXP](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | The bilingual description shows rc.15 / B355. Generated install commands still use rc.14. Follow the npm guide. |
-| **[TensorBlock — merged directory entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | [rc.14 merged](https://github.com/TensorBlock/awesome-mcp-servers/pull/9525). The [web profile](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093) also shows rc.14. The rc.15 change is pending. |
+| **[TensorBlock — directory entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | [rc.14 merged](https://github.com/TensorBlock/awesome-mcp-servers/pull/9525). The [web profile](https://tensorblock.co/mcp/servers/github-joinwell52-ai-boundaryxp-16b09093) also shows rc.14. The [rc.15 update](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026) is awaiting maintainer review. |
 
 **Install:** [Windows English](docs/mcp/INSTALL.en.md) · [Windows 中文](docs/mcp/INSTALL.zh-CN.md) · [Linux/Docker English](docs/mcp/linux/INSTALL.en.md) · [Linux/Docker 中文](docs/mcp/linux/INSTALL.zh-CN.md) · [Upgrade and rollback](docs/mcp/npm/INSTALL.md#updates).
 Windows requires x64 / Node ≥22.18; Linux requires x64 / glibc ≥2.36 / Node ≥22.19. These are prerelease packages. Fixed version configurations do not automatically switch versions; preserve old data and follow the copy-migration guide.
@@ -69,7 +69,7 @@ B353 conservatively repairs omitted operation kinds, extra path escaping and mis
 
 | Entry | Current state |
 |---|---|
-| [TensorBlock rc.15 #10026](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026) | Draft submitted. The catalog contains one BoundaryXP record with no errors for that entry. |
+| [TensorBlock rc.15 #10026](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026) | **Ready for review.** The PR is open and unmerged. Local catalog validation found one BoundaryXP record with no errors for that entry. |
 | [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | Updated to rc.15. Submission check passed. Awaiting maintainer review. |
 | [OpenAI community plugin #57](https://github.com/openai/community-plugins/pull/57) | Candidate plugin 0.8.0 pins rc.15 for Windows and Linux. Marketplace approval is pending. |
 | [MCPwell category](https://mcpwell.com/categories/productivity/) | The category page did not confirm a BoundaryXP listing in this check. |
