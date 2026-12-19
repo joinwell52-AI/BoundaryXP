@@ -1,3 +1,9 @@
+# 0.4.0-rc.17 · B360
+
+rc.17 / B360 生成 7+1 任务书和工作模板时，从评审快照提取原文，按原顺序核对每一行。重复业务键会保留，表后的报告引用单独处理。漏行、错序、重复抄行或引文定位不唯一时，先按诊断修订草案。跨岗依赖使用原任务节点编号。需要独立复算时，先保存并核对独立证据，再读取上游报告、比对并保存正式报告。换参后重新核对各岗位的输入表和可识别的派生字段。
+
+rc.17 / B360 builds the 7+1 taskbook and template from the reviewed source. It preserves repeated keys in their original order and keeps report references outside the table. Correct missing, repeated or reordered rows and ambiguous quotations before saving the pair. Use original task node IDs for handoffs. Where independent checks are required, save and verify independent evidence before reading the upstream report, comparing results and saving the final report. Each new batch is checked across roles for table values and recognized derived fields.
+
 # 0.4.0-rc.16 · B358
 
 rc.16 / B358 在生成 7+1 任务书和工作模板前核对主任务、子任务的输入表与交接依赖。数量冲突时先看诊断，确认修订只生成待评审副本。相同岗位的多步任务保留独立编号。用 `bx_documents_get` 读取两份 Markdown、`package_artifact` 和 `workflow_artifact`，用 `bx_artifact_get` 分页读取正文。按 `record.batch_parameters` 将必填值传给 `bx_documents_instantiate`。有可选 `ROWS` 字段时可按原列序和分隔符追加记录，每行一条。维护区间使用整数分钟，开始须早于结束。多个标签页可交错换参下载，无需再调用模型。原件和原评审保留，新批次须独立核对，不自动派发。

@@ -65,8 +65,8 @@ LLM 判断和计算器复验分别保留，比较时必须对齐任务对象、�
 
 Custom L2/L3: [Format, examples and workflow](npm/guides/DICTIONARIES.md). These three tools are available from rc.9.
 
-## rc.16 / B358 新批次 / New batch
+## rc.17 / B360 新批次 / New batch
 
-读取 `bx_documents_get` 返回的 `record.batch_parameters`。向 `bx_documents_instantiate` 提交 `project_id`、原生成 `request_id` 和 `values`。传入所有必填值。模板声明的可选 `ROWS` 可留空或按原列序逐行追加。用 `bx_artifact_get` 分页读全新文件。参见[任务书与换参示例](RC16.md)。
+读取 `bx_documents_get` 返回的 `record.batch_parameters`。向 `bx_documents_instantiate` 提交 `project_id`、原生成 `request_id` 和 `values`。传入所有必填值。模板声明的可选 `ROWS` 可留空或按原列序逐行追加。用 `bx_artifact_get` 分页读全新文件。参见[任务书与换参示例](RC17.md)。
 
-Use parameter IDs from the completed template. Supply every required value. Optional `ROWS` can be omitted or populated with one record per line in the original column order. Unknown or invalid values are rejected. No model call or task execution occurs. See the [batch example](RC16.md).
+Use parameter IDs from the completed template. Supply every required value. Optional `ROWS` can be omitted or populated with one record per line in the original column order. Unknown or invalid values are rejected. No model call or task execution occurs. See the [batch example](RC17.md).

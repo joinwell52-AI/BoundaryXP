@@ -1,5 +1,11 @@
 <p><strong>English</strong> · <a href="CHANGELOG.zh-CN.md">简体中文</a></p>
 
+## MCP 0.4.0-rc.17 · B360
+
+rc.17 / B360 builds the 7+1 taskbook and template from the reviewed source. It preserves repeated keys in their original order and keeps report references outside the table. Correct missing, repeated or reordered rows and ambiguous quotations before saving the pair. Use original task node IDs for handoffs. Where independent checks are required, save and verify independent evidence before reading the upstream report, comparing results and saving the final report. Each new batch is checked across roles for table values and recognized derived fields.
+
+[rc.17](docs/mcp/RC17.md)
+
 ## MCP 0.4.0-rc.16 · B358
 
 rc.16 / B358 checks input tables and handoffs across the main task and subtasks before generating the 7+1 taskbook and template. Review conflicts first. Confirming a correction creates a separate draft for review. Repeated roles keep distinct step IDs. Use `bx_documents_get` for both Markdown files, `package_artifact` and `workflow_artifact`. Read each with `bx_artifact_get`. Pass required `record.batch_parameters` values to `bx_documents_instantiate`. Where an optional `ROWS` field exists, append one record per line with the original columns and delimiters. Enter maintenance windows in whole minutes with start before end. Multiple tabs can download separate batches without another model call. Original files and reviews remain intact. Verify each new batch separately. Nothing is dispatched.

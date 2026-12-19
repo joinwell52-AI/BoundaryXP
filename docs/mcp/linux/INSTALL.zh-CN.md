@@ -1,4 +1,4 @@
-rc.16 / B358 在生成 7+1 任务书和工作模板前核对主任务、子任务的输入表与交接依赖。数量冲突时先看诊断，确认修订只生成待评审副本。相同岗位的多步任务保留独立编号。用 `bx_documents_get` 读取两份 Markdown、`package_artifact` 和 `workflow_artifact`，用 `bx_artifact_get` 分页读取正文。按 `record.batch_parameters` 将必填值传给 `bx_documents_instantiate`。有可选 `ROWS` 字段时可按原列序和分隔符追加记录，每行一条。维护区间使用整数分钟，开始须早于结束。多个标签页可交错换参下载，无需再调用模型。原件和原评审保留，新批次须独立核对，不自动派发。
+rc.17 / B360 生成 7+1 任务书和工作模板时，从评审快照提取原文，按原顺序核对每一行。重复业务键会保留，表后的报告引用单独处理。漏行、错序、重复抄行或引文定位不唯一时，先按诊断修订草案。跨岗依赖使用原任务节点编号。需要独立复算时，先保存并核对独立证据，再读取上游报告、比对并保存正式报告。换参后重新核对各岗位的输入表和可识别的派生字段。相同岗位的多步任务保留独立编号。用 `bx_documents_get` 读取两份 Markdown、`package_artifact` 和 `workflow_artifact`，用 `bx_artifact_get` 分页读取正文。按 `record.batch_parameters` 将必填值传给 `bx_documents_instantiate`。有可选 `ROWS` 字段时可按原列序和分隔符追加记录，每行一条。维护区间使用整数分钟，开始须早于结束。多个标签页可交错换参下载，无需再调用模型。原件和原评审保留，新批次须独立核对，不自动派发。
 
 # BoundaryXP Linux · 中文安装
 
@@ -8,13 +8,13 @@ rc.13 新增评审后文档：原任务的 LLM 判断及同范围边界计算通
 
 BoundaryXP（BXP，界痕）把任务原文和父子关系整理为带原文证据的 7+1 边界表示。当前宿主 LLM 独立分析，原生 Core 计算复核提交的形式输入；报告分别保留判断、计算回执、引用和未知项。程序核验不自动证明语义抽取正确，也不授予执行权限。
 
-Linux 版本为 `0.4.0-rc.16-linux.1`，运行基线 B358，复用未改变的 B353 原生 Core；27 个工具、17 项资源。MIT 许可；原始 Core 源码不随产品交付，适配器、页面和资源仍含可读文件。
+Linux 版本为 `0.4.0-rc.17-linux.1`，运行基线 B360，复用未改变的 B353 原生 Core；27 个工具、17 项资源。MIT 许可；原始 Core 源码不随产品交付，适配器、页面和资源仍含可读文件。
 
 rc.10 页面提供“已安装字典”和“导入语义库”。选择 L2/L3 → 选择完整文件夹 → 校验 → 名称 → 保存。L2 是 8 个 JSON＋README，L3 是 3 个 JSON＋README。格式工具提供完整中英文目录示例；旧 rc.9 字典继续可读，旧 JSON 工具导入仍兼容。模型设置与字典分别保存，保存不发起分析。
 
 ## 环境与接入
 
-需要 Linux x64、glibc ≥2.36（例如 Debian 12）、Node.js ≥22.19.0 和 npm。尚不支持 ARM64、Alpine/musl 或 macOS。Windows 客户继续使用 `0.4.0-rc.16`；npm `latest/next` 保持 Windows 版本，Linux 使用 `linux` 渠道或下列固定版本。
+需要 Linux x64、glibc ≥2.36（例如 Debian 12）、Node.js ≥22.19.0 和 npm。尚不支持 ARM64、Alpine/musl 或 macOS。Windows 客户继续使用 `0.4.0-rc.17`；npm `latest/next` 保持 Windows 版本，Linux 使用 `linux` 渠道或下列固定版本。
 
 在支持本地 stdio 的 MCP 宿主中添加以下配置，把数据路径改成你自己的绝对路径：
 
@@ -23,7 +23,7 @@ rc.10 页面提供“已安装字典”和“导入语义库”。选择 L2/L3 �
   "mcpServers": {
     "BoundaryXP": {
       "command": "npx",
-      "args": ["--yes", "--package=boundaryxp-mcp@0.4.0-rc.16-linux.1", "bxp", "serve", "--data-root", "/home/you/.local/share/boundaryxp"]
+      "args": ["--yes", "--package=boundaryxp-mcp@0.4.0-rc.17-linux.1", "bxp", "serve", "--data-root", "/home/you/.local/share/boundaryxp"]
     }
   }
 }
@@ -32,7 +32,7 @@ rc.10 页面提供“已安装字典”和“导入语义库”。选择 L2/L3 �
 各宿主配置文件结构可能不同；共同的启动命令为：
 
 ```sh
-npx --yes --package=boundaryxp-mcp@0.4.0-rc.16-linux.1 bxp serve --data-root /absolute/path/to/bxp-data
+npx --yes --package=boundaryxp-mcp@0.4.0-rc.17-linux.1 bxp serve --data-root /absolute/path/to/bxp-data
 ```
 
 该命令由宿主保持 stdin 打开，以 stdio 交换 MCP 消息。首次安装需联网下载 npm 包。无需额外安装工作台或提供业务服务器。默认使用当前宿主 LLM，无需另外配置模型 API Key；MCP 本身不是模型。

@@ -1,10 +1,10 @@
-rc.16 / B358 在生成 7+1 任务书和工作模板前核对主任务、子任务的输入表与交接依赖。数量冲突时先看诊断，确认修订只生成待评审副本。相同岗位的多步任务保留独立编号。用 `bx_documents_get` 读取两份 Markdown、`package_artifact` 和 `workflow_artifact`，用 `bx_artifact_get` 分页读取正文。按 `record.batch_parameters` 将必填值传给 `bx_documents_instantiate`。有可选 `ROWS` 字段时可按原列序和分隔符追加记录，每行一条。维护区间使用整数分钟，开始须早于结束。多个标签页可交错换参下载，无需再调用模型。原件和原评审保留，新批次须独立核对，不自动派发。
+rc.17 / B360 生成 7+1 任务书和工作模板时，从评审快照提取原文，按原顺序核对每一行。重复业务键会保留，表后的报告引用单独处理。漏行、错序、重复抄行或引文定位不唯一时，先按诊断修订草案。跨岗依赖使用原任务节点编号。需要独立复算时，先保存并核对独立证据，再读取上游报告、比对并保存正式报告。换参后重新核对各岗位的输入表和可识别的派生字段。相同岗位的多步任务保留独立编号。用 `bx_documents_get` 读取两份 Markdown、`package_artifact` 和 `workflow_artifact`，用 `bx_artifact_get` 分页读取正文。按 `record.batch_parameters` 将必填值传给 `bx_documents_instantiate`。有可选 `ROWS` 字段时可按原列序和分隔符追加记录，每行一条。维护区间使用整数分钟，开始须早于结束。多个标签页可交错换参下载，无需再调用模型。原件和原评审保留，新批次须独立核对，不自动派发。
 
 **简体中文** | [English](https://github.com/joinwell52-AI/BoundaryXP/blob/main/docs/mcp/npm/INSTALL.md)
 
 rc.13 新增评审后文档：原任务的 LLM 判断及同范围边界计算通过后，用 `bx_documents_prepare` 绑定评审快照；当前宿主 LLM 生成，再用 `bx_documents_complete` 提交。`bx_documents_get` 读取并下载成对保存的中文 7+1 任务书样例、可复用工作模板草案。支持取消和仅重试保存，原评审与失败记录保留。新草案需人工确认，不授予执行权；中英文评审报告仍同时保留。
 
-> rc.16 / B358 预发行版。
+> rc.17 / B360 预发行版。
 
 B348 一次分析保存中英文两份完整报告，共用计算核验。`bx_result_get` 支持 `language: "zh-CN"` 或 `"en"`，返回单语及双语 Markdown；历史报告保留。API 模式先连接验证、获取型号，再选择保存；证据面板支持折叠。
 
@@ -12,7 +12,7 @@ B348 一次分析保存中英文两份完整报告，共用计算核验。`bx_re
 
 [产品介绍](https://github.com/joinwell52-AI/BoundaryXP/blob/main/docs/mcp/npm/README.zh-CN.md)
 
-**boundaryxp-mcp 0.4.0-rc.16 · B-358 · Windows x64 · Node.js ≥22.18（实测 24.19.0）**
+**boundaryxp-mcp 0.4.0-rc.17 · B-360 · Windows x64 · Node.js ≥22.18（实测 24.19.0）**
 
 本指南采用固定启动器的管理安装，支持可选自动升级。[快速接入](https://github.com/joinwell52-AI/BoundaryXP/blob/main/docs/mcp/npm/README.zh-CN.md#快速接入-mcp-宿主)则直接使用固定版本 npx 命令，两者提供相同 MCP 工具。Linux x64 使用独立 linux 渠道，要求 glibc ≥2.36；尚无 macOS 原生包。
 
@@ -26,7 +26,7 @@ $BxpHome = Join-Path $BxpRoot 'install'
 $BxpData = Join-Path $BxpRoot 'data'
 $BxpSettings = Join-Path $BxpRoot 'settings'
 if (Test-Path (Join-Path $BxpHome 'active.json')) { throw 'Already installed: use update' }
-npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.16 bxp install --home $BxpHome --version 0.4.0-rc.16
+npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.17 bxp install --home $BxpHome --version 0.4.0-rc.17
 if ($LASTEXITCODE -ne 0) { throw 'Installation failed' }
 $BxpLauncher = Join-Path $BxpHome 'launcher.mjs'
 New-Item -ItemType Directory -Path $BxpSettings -Force | Out-Null
@@ -38,7 +38,7 @@ if (!(Test-Path $BxpEnv)) { [IO.File]::WriteAllText($BxpEnv, "# Model API config
 node $BxpLauncher --manage status
 ```
 
-安装回执应显示 `READY`、`probe.passed:true` 和版本 `0.4.0-rc.16`。安装器下载指定 npm 版本、校验完整性并探测原生 MCP。安装依赖需要联网，无需编译器、exe 安装器、另外安装 BoundaryXP 工作台或自建服务器。空 API profile 列表仍保留内置 host 配置，可用当前宿主 LLM 分析。
+安装回执应显示 `READY`、`probe.passed:true` 和版本 `0.4.0-rc.17`。安装器下载指定 npm 版本、校验完整性并探测原生 MCP。安装依赖需要联网，无需编译器、exe 安装器、另外安装 BoundaryXP 工作台或自建服务器。空 API profile 列表仍保留内置 host 配置，可用当前宿主 LLM 分析。
 
 ## Cursor 接入
 
@@ -127,13 +127,13 @@ BOUNDARYXP_API_KEY=REPLACE_WITH_YOUR_KEY
 
 沿用原安装、数据和配置路径。先完整备份数据与配置，完成作业并断开相关 MCP 客户端，再手动升级。若新开 PowerShell 窗口，请先将 `$BxpHome`、`$BxpData` 分别设为原安装目录和原数据目录；不要照抄新安装示例覆盖自己的路径。
 
-**rc.15 → rc.16：不卸载旧版，使用原安装目录和数据路径执行下面的升级命令。** 本轮验证保留任务、失败记录、字典、模型配置和历史报告，并支持回滚。更早的 rc.8 自动检查固定期待 18 工具；仍使用 rc.8 的用户也应调用目标版本安装器，不使用旧版自动检查。
+**rc.16 → rc.17：不卸载旧版，使用原安装目录和数据路径执行下面的升级命令。** 本轮验证保留任务、失败记录、字典、模型配置和历史报告，并支持回滚。更早的 rc.8 自动检查固定期待 18 工具；仍使用 rc.8 的用户也应调用目标版本安装器，不使用旧版自动检查。
 
 ```powershell
-npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.16 bxp update --home $BxpHome --version 0.4.0-rc.16 --migrate-data $BxpData
+npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.17 bxp update --home $BxpHome --version 0.4.0-rc.17 --migrate-data $BxpData
 ```
 
-不要先删除旧版。本版重新构建 B358 宿主运行包；Core 源码未变，复用已核对摘要的 B353 原生模块。运行包摘要变化，需指定 `--migrate-data <原数据目录>`，复制、校验后保留原目录。升级与回滚不覆盖原任务、失败记录、字典及配置。
+不要先删除旧版。本版重新构建 B360 宿主运行包；Core 源码未变，复用已核对摘要的 B353 原生模块。运行包摘要变化，需指定 `--migrate-data <原数据目录>`，复制、校验后保留原目录。升级与回滚不覆盖原任务、失败记录、字典及配置。
 
 后续也可运行 `node <home>/launcher.mjs --manage update --version <准确版本>`。升级后重连，通过 `bx_capabilities` 与磁盘 `--manage status` 对照版本。
 
@@ -144,9 +144,9 @@ npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.16 bxp update --home $BxpHome --
 如果宿主命令直接是 `npx.cmd --yes boundaryxp-mcp@0.4.0-rc.8 ...`，没有管理安装目录，不要直接改成 rc.9 后指向旧数据。先完成作业并断开相关客户端，将 `$BxpData` 设为原数据目录，`$BxpHome` 设为一个新的空安装目录，再执行：
 
 ```powershell
-npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.16 bxp install --home $BxpHome --version 0.4.0-rc.8
+npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.17 bxp install --home $BxpHome --version 0.4.0-rc.8
 if ($LASTEXITCODE -ne 0) { throw 'Bootstrap installation failed' }
-npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.16 bxp update --home $BxpHome --version 0.4.0-rc.16 --migrate-data $BxpData
+npx.cmd --yes --package boundaryxp-mcp@0.4.0-rc.17 bxp update --home $BxpHome --version 0.4.0-rc.17 --migrate-data $BxpData
 if ($LASTEXITCODE -ne 0) { throw 'Migration failed' }
 ```
 
