@@ -72,8 +72,8 @@ B353 对漏交运算类型、引文路径多重反斜杠、预算共同字段漏
 
 | 入口 | 当前情况 |
 |---|---|
-| [TensorBlock rc.16 #10773](https://github.com/TensorBlock/awesome-mcp-servers/pull/10773) | 2026-12-19 已合并。 |
-| [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | 已更新到 rc.15，提交检查通过，等待维护者审核。 |
+| [TensorBlock #11376](https://github.com/TensorBlock/awesome-mcp-servers/pull/11376) | 已提交 Windows 和 Linux 的 rc.18 安装链接，等待审核。 |
+| [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | 已更新到 rc.18，等待维护者审核。 |
 | [OpenAI 社区插件 #57](https://github.com/openai/community-plugins/pull/57) | 候选插件 0.8.0 固定 Windows 和 Linux 的 rc.15 编译包。尚未获官方市场批准。 |
 | [MCPwell 分类页](https://mcpwell.com/categories/productivity/) | 本次未在分类页确认 BoundaryXP 专属入口。 |
 | [ToolCenter 总目录](https://www.toolcenter.ai/en/mcp) | 本次未在分类页确认 BoundaryXP 专属入口。 |

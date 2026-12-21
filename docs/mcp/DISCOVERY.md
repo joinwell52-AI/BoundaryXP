@@ -2,6 +2,14 @@
 
 ## 2026-12-21 · rc.18 / B361
 
+| 目录 / Directory | 当前进展 / Status |
+| --- | --- |
+| [GitHub Windows](https://github.com/joinwell52-AI/BoundaryXP/releases/tag/mcp-v0.4.0-rc.18) · [GitHub Linux](https://github.com/joinwell52-AI/BoundaryXP/releases/tag/mcp-v0.4.0-rc.18-linux.1) | 两个平台已公开，匿名下载与 npm 原包一致。 Both anonymous downloads match npm. |
+| [TensorBlock #11376](https://github.com/TensorBlock/awesome-mcp-servers/pull/11376) | rc.18 等待审核。The [rc.16 entry](https://github.com/TensorBlock/awesome-mcp-servers/pull/10773) is still live while rc.18 awaits review. |
+| [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | 已更新原 PR，等待审核。The existing PR now links to rc.18. |
+| [OpenAI community plugin #57](https://github.com/openai/community-plugins/pull/57) | 已补充独立版 rc.18，插件仍固定 rc.15，尚未上架。The submission references rc.18 separately. The plugin still pins rc.15 and awaits approval. |
+| [Glama](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP) | 公开 Dockerfile 固定 rc.18 Linux 摘要，平台发行标签待核对。The public Dockerfile pins the Linux package by SHA-256. Glama release verification is pending. |
+
 [Windows npm](https://www.npmjs.com/package/boundaryxp-mcp/v/0.4.0-rc.18) · [Linux npm](https://www.npmjs.com/package/boundaryxp-mcp/v/0.4.0-rc.18-linux.1) · [Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp) · [发行回执 / Publication](RC18-PUBLICATION.json)
 
 安装与升级请使用 [Windows 指南](INSTALL.zh-CN.md) 或 [Linux 指南](linux/INSTALL.zh-CN.md)。下方第三方记录保留当时的版本与审核状态。See [Windows](INSTALL.en.md) and [Linux](linux/INSTALL.en.md) for current instructions. Third-party observations below retain their original dates.

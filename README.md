@@ -72,8 +72,8 @@ B353 conservatively repairs omitted operation kinds, extra path escaping and mis
 
 | Entry | Current state |
 |---|---|
-| [TensorBlock rc.16 #10773](https://github.com/TensorBlock/awesome-mcp-servers/pull/10773) | Merged on December 19, 2026. |
-| [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | Updated to rc.15. Submission check passed. Awaiting maintainer review. |
+| [TensorBlock #11376](https://github.com/TensorBlock/awesome-mcp-servers/pull/11376) | Windows and Linux installation links updated to rc.18 in the proposed change. Awaiting review. |
+| [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | Updated to rc.18. Awaiting maintainer review. |
 | [OpenAI community plugin #57](https://github.com/openai/community-plugins/pull/57) | Candidate plugin 0.8.0 pins rc.15 for Windows and Linux. Marketplace approval is pending. |
 | [MCPwell category](https://mcpwell.com/categories/productivity/) | The category page did not confirm a BoundaryXP listing in this check. |
 | [ToolCenter directory](https://www.toolcenter.ai/en/mcp) | The category page did not confirm a BoundaryXP listing in this check. |
