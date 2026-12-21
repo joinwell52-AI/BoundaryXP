@@ -1,5 +1,11 @@
 # 在哪里查找 BoundaryXP？ / Discover BoundaryXP
 
+## 2026-12-21 · rc.18 / B361
+
+[Windows npm](https://www.npmjs.com/package/boundaryxp-mcp/v/0.4.0-rc.18) · [Linux npm](https://www.npmjs.com/package/boundaryxp-mcp/v/0.4.0-rc.18-linux.1) · [Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp) · [发行回执 / Publication](RC18-PUBLICATION.json)
+
+安装与升级请使用 [Windows 指南](INSTALL.zh-CN.md) 或 [Linux 指南](linux/INSTALL.zh-CN.md)。下方第三方记录保留当时的版本与审核状态。See [Windows](INSTALL.en.md) and [Linux](linux/INSTALL.en.md) for current instructions. Third-party observations below retain their original dates.
+
 ## 2026-12-19 · rc.17 / B360
 
 [Windows npm](https://www.npmjs.com/package/boundaryxp-mcp/v/0.4.0-rc.17) · [Linux npm](https://www.npmjs.com/package/boundaryxp-mcp/v/0.4.0-rc.17-linux.1) · [Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp) · [发行回执 / Publication](RC17-PUBLICATION.json)

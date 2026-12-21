@@ -1,6 +1,6 @@
 # 使用指南 / User guide
 
-BoundaryXP MCP 0.4.0-rc.17 / B-360，Windows x64 与 Linux x64，rc 预发行系列。核心随包原生编译。
+BoundaryXP MCP 0.4.0-rc.18 / B-361，Windows x64 与 Linux x64，rc 预发行系列。核心随包原生编译。
 
 - [安装、Cursor/Codex接入、API配置、用例、升级回滚及排障 / Installation and operations](../INSTALL.md)
 - [27 工具中文与英文说明 / Bilingual tool reference](TOOLS.md)

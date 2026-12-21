@@ -4,9 +4,9 @@
 <h1 align="center">从原文到边界，每一步都看得见。</h1>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/boundaryxp-mcp"><img src="https://img.shields.io/badge/npm-Install%20rc.17-CB3837?style=for-the-badge&amp;logo=npm" alt="npm · 安装 BoundaryXP rc.17"></a>
+  <a href="https://www.npmjs.com/package/boundaryxp-mcp"><img src="https://img.shields.io/badge/npm-Install%20rc.18-CB3837?style=for-the-badge&amp;logo=npm" alt="npm · 安装 BoundaryXP rc.18"></a>
   <a href="https://registry.modelcontextprotocol.io/?q=boundaryxp"><img src="https://img.shields.io/badge/Official%20MCP%20Registry-Listed-15803d?style=for-the-badge" alt="官方 MCP Registry · 已收录"></a>
-  <a href="https://github.com/joinwell52-AI/BoundaryXP/releases/tag/mcp-v0.4.0-rc.17"><img src="https://img.shields.io/badge/Download-rc.17%20package-2563eb?style=for-the-badge" alt="下载 rc.17 编译安装包"></a>
+  <a href="https://github.com/joinwell52-AI/BoundaryXP/releases/tag/mcp-v0.4.0-rc.18"><img src="https://img.shields.io/badge/Download-rc.18%20package-2563eb?style=for-the-badge" alt="下载 rc.18 编译安装包"></a>
   <a href="https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP"><img src="https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP/badges/score.svg" alt="BoundaryXP Glama 公开入口与实时评分"></a>
 </p>
 
@@ -20,7 +20,7 @@
 
 <p align="center"><a href="https://boundaryxp-demo.vercel.app/"><strong>▶ 在线演示</strong></a>　·　<a href="docs/mcp/INSTALL.zh-CN.md"><strong>MCP 接入</strong></a>　·　<a href="https://doi.org/10.5281/zenodo.24072738"><strong>论文</strong></a></p>
 
-<p align="center">中英双语 · MCP 0.4.0-rc.17 / B-360 · npm 预发行 · 论文与协议资料 · Core 原实现源码私有</p>
+<p align="center">中英双语 · MCP 0.4.0-rc.18 / B-361 · npm 预发行 · 论文与协议资料 · Core 原实现源码私有</p>
 
 <p align="center"><a href="#find-bxp"><strong>在哪里找到 BXP？查看全部 7 个公开入口 ↓</strong></a></p>
 
@@ -38,27 +38,28 @@
 
 <a id="find-bxp"></a>
 
-**[rc.17 · B360](docs/mcp/RC17.md)**
+**[rc.18 · B361](docs/mcp/RC18.md)**
 
+- **表头单位**　生成 7+1 任务书、绑定模板参数和换参复核时，支持的列尾单位可以加括号。例如「金额元」与「金额（元）」匹配，原表头和数据保留。元与万元、kg 与 g 仍会被拦截。单位区分大小写，不自动换算。
 - **7+1 任务书**按评审原文逐行核对，保留重复业务键和行序。表后的报告引用单独处理。漏行、错序、重复抄行或引文定位不唯一时，需先修订草案。
 - **跨岗交接**使用原任务节点编号。要求独立复算时，先保存并核对独立证据，再读上游报告、比对并保存正式报告。
 - **复用工作模板**时，各岗位会重新核对新批次的输入与派生字段。换参无需再调用模型，原件保留，不自动派发。
 
 ## 安装 BXP · 在哪里找到 BXP
 
-**当前版本：rc.17 / B360 · 27 个工具 · 17 项资源。** 通过标准 stdio MCP 使用当前宿主 LLM，可选独立模型 API 配置。核心实现源码保持私有。
+**当前版本：rc.18 / B361 · 27 个工具 · 17 项资源。** 通过标准 stdio MCP 使用当前宿主 LLM，可选独立模型 API 配置。核心实现源码保持私有。
 
 **公开查找入口：** 搜索 **BoundaryXP** 或 **boundaryxp-mcp**。条目是否存在与版本是否刷新分别记录；以下七项包括安装来源和第三方收录目录。
 
 | 公开入口 | 用途与状态 |
 |---|---|
-| **[npm：下载安装 BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.17`，latest/next 渠道；Linux `0.4.0-rc.17-linux.1`，linux 渠道。同页中英文介绍与安装说明 |
-| **[官方 MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | rc.17 待同步，请从 npm 安装新版。[发行回执](docs/mcp/RC17-PUBLICATION.json) |
+| **[npm：下载安装 BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.18`，latest/next 渠道；Linux `0.4.0-rc.18-linux.1`，linux 渠道。同页中英文介绍与安装说明 |
+| **[官方 MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | rc.18 待同步，请从 npm 安装新版。[发行回执](docs/mcp/RC18-PUBLICATION.json) |
 | **[GitHub 发行与指南](https://github.com/joinwell52-AI/BoundaryXP/releases)** | 编译包、SHA-256、中英文安装升级指南及版本验收证据 |
-| **[Glama：BoundaryXP 专属页面](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | [rc.15 构建记录](docs/mcp/GLAMA-RC15.md)。旧标签 `0.4.0` 对应 rc.12。获取 rc.17 请用 npm。 |
-| **[MCPServers：BoundaryXP 专属页面](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | 已请求刷新。简介仍为 rc.8，文档仍显示 rc.14。请从 npm 获取 rc.17。 |
-| **[Serverdex：BoundaryXP 专属页面](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | 中英文简介已显示 rc.15 / B355。自动生成的命令仍指向 rc.14，请按 npm 指南安装。 |
-| **[TensorBlock 目录条目](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | [rc.15 已合并](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026)。安装 rc.17 请使用 npm。 |
+| **[Glama：BoundaryXP 专属页面](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | [rc.15 构建记录](docs/mcp/GLAMA-RC15.md)。旧标签 `0.4.0` 对应 rc.12。获取 rc.18 请用 npm。 |
+| **[MCPServers：BoundaryXP 专属页面](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | 已请求刷新。简介仍为 rc.8，文档仍显示 rc.14。请从 npm 获取 rc.18。 |
+| **[Serverdex：BoundaryXP 专属页面](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | 页面和安装命令可能保留旧版本。请按 npm 指南安装 rc.18。 |
+| **[TensorBlock 目录条目](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | [rc.16 已合并](https://github.com/TensorBlock/awesome-mcp-servers/pull/10773)。安装 rc.18 请使用 npm。 |
 
 **安装指南：** [Windows 中文](docs/mcp/INSTALL.zh-CN.md) · [Windows English](docs/mcp/INSTALL.en.md) · [Linux/Docker 中文](docs/mcp/linux/INSTALL.zh-CN.md) · [Linux/Docker English](docs/mcp/linux/INSTALL.en.md) · [升级与回滚](docs/mcp/npm/INSTALL.md#updates)。
 Windows 要求 x64 / Node ≥22.18；Linux 要求 x64 / glibc ≥2.36 / Node ≥22.19。当前仍为预发行版本。固定版本配置不会自动跳版；升级请保留原数据并按复制迁移指南操作。
@@ -67,11 +68,11 @@ B353 对漏交运算类型、引文路径多重反斜杠、预算共同字段漏
 
 ### 待审核与此前收录目录
 
-**2026-12-19**　[rc.17 更新说明](docs/mcp/RC17.md) · [发行核验](docs/mcp/RC17-PUBLICATION.json)。[目录与 PR 核对记录](docs/mcp/DISCOVERY.md)。安装请以 npm 为准。
+**2026-12-21**　[rc.18 更新说明](docs/mcp/RC18.md) · [发行核验](docs/mcp/RC18-PUBLICATION.json)。[目录与 PR 核对记录](docs/mcp/DISCOVERY.md)。安装请以 npm 为准。
 
 | 入口 | 当前情况 |
 |---|---|
-| [TensorBlock rc.15 #10026](https://github.com/TensorBlock/awesome-mcp-servers/pull/10026) | 2026-12-16 已合并。 |
+| [TensorBlock rc.16 #10773](https://github.com/TensorBlock/awesome-mcp-servers/pull/10773) | 2026-12-19 已合并。 |
 | [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | 已更新到 rc.15，提交检查通过，等待维护者审核。 |
 | [OpenAI 社区插件 #57](https://github.com/openai/community-plugins/pull/57) | 候选插件 0.8.0 固定 Windows 和 Linux 的 rc.15 编译包。尚未获官方市场批准。 |
 | [MCPwell 分类页](https://mcpwell.com/categories/productivity/) | 本次未在分类页确认 BoundaryXP 专属入口。 |
@@ -123,7 +124,7 @@ B353 对漏交运算类型、引文路径多重反斜杠、预算共同字段漏
 
 **BoundaryXP MCP** 通过标准 stdio 接入 Cursor、Codex 等兼容宿主，提供 **27 个工具、17 个资源和本地浏览器工作台**。Windows x64 安装包包含原生编译 Core，无需另装 58618 或自建 BoundaryXP 服务器。
 
-1. **从 npm 安装：** 使用 `boundaryxp-mcp@0.4.0-rc.17`；预发行渠道为 `next`。GitHub Release 同步保存安装包和 SHA-256。
+1. **从 npm 安装：** 使用 `boundaryxp-mcp@0.4.0-rc.18`；预发行渠道为 `next`。GitHub Release 同步保存安装包和 SHA-256。
 2. **安装并连接宿主：** 按对应指南配置 stdio MCP 服务。
 3. **使用当前宿主 LLM：** 默认 host 配置通过标准 MCP 工具提供规范、接收宿主分析并运行原生复核，无需额外模型 API Key；也保留可选的独立 API 模式。
 4. **打开工作台：** 导入完整任务，预览并确认任务树，再提交分析、查看证据与报告。
@@ -137,14 +138,14 @@ B353 对漏交运算类型、引文路径多重反斜杠、预算共同字段漏
 | 升级与维护 | [升级、回滚与排障指南](docs/mcp/npm/INSTALL.zh-CN.md#升级) |
 
 
-> **当前 npm 版本：** boundaryxp-mcp 0.4.0-rc.17，B-360 / Windows x64，MIT许可。入口：中文安装指南、7+1产品介绍、MCP目录状态。本产品仓库已经公开；核心实现源码在独立私有源码仓库维护。客户无需另装58618。
+> **当前 npm 版本：** boundaryxp-mcp 0.4.0-rc.18，B-361 / Windows x64，MIT许可。入口：中文安装指南、7+1产品介绍、MCP目录状态。本产品仓库已经公开；核心实现源码在独立私有源码仓库维护。客户无需另装58618。
 
 
 | 用途 | 文档与入口 |
 |---|---|
 | 自定义语义库 | [L2/L3 字典格式与中文示例](docs/mcp/npm/guides/DICTIONARIES.zh-CN.md) |
 | 升级与维护 | [升级、回滚与排障指南](docs/mcp/npm/INSTALL.zh-CN.md#升级) |
-| npm 发行 | [boundaryxp-mcp 0.4.0-rc.17](https://www.npmjs.com/package/boundaryxp-mcp) |
+| npm 发行 | [boundaryxp-mcp 0.4.0-rc.18](https://www.npmjs.com/package/boundaryxp-mcp) |
 | Windows 接入 | [Windows 中文安装指南](docs/mcp/INSTALL.zh-CN.md) |
 | 产品介绍 | [MCP 7+1 中文产品介绍](docs/mcp/npm/README.zh-CN.md) |
 | 目录收录 | [MCP 目录与审核状态](docs/mcp/DISCOVERY.md) |

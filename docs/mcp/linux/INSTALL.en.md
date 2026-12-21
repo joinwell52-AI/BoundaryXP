@@ -1,4 +1,4 @@
-rc.17 / B360 builds the 7+1 taskbook and template from the reviewed source. It preserves repeated keys in their original order and keeps report references outside the table. Correct missing, repeated or reordered rows and ambiguous quotations before saving the pair. Use original task node IDs for handoffs. Where independent checks are required, save and verify independent evidence before reading the upstream report, comparing results and saving the final report. Each new batch is checked across roles for table values and recognized derived fields. Repeated roles keep distinct step IDs. Use `bx_documents_get` for both Markdown files, `package_artifact` and `workflow_artifact`. Read each with `bx_artifact_get`. Pass required `record.batch_parameters` values to `bx_documents_instantiate`. Where an optional `ROWS` field exists, append one record per line with the original columns and delimiters. Enter maintenance windows in whole minutes with start before end. Multiple tabs can download separate batches without another model call. Original files and reviews remain intact. Verify each new batch separately. Nothing is dispatched.
+rc.18 / B361 builds the 7+1 taskbook and template from the reviewed source. It preserves repeated keys in their original order and keeps report references outside the table. Correct missing, repeated or reordered rows and ambiguous quotations before saving the pair. Use original task node IDs for handoffs. Where independent checks are required, save and verify independent evidence before reading the upstream report, comparing results and saving the final report. Each new batch is checked across roles for table values and recognized derived fields. Repeated roles keep distinct step IDs. Use `bx_documents_get` for both Markdown files, `package_artifact` and `workflow_artifact`. Read each with `bx_artifact_get`. Pass required `record.batch_parameters` values to `bx_documents_instantiate`. Where an optional `ROWS` field exists, append one record per line with the original columns and delimiters. Enter maintenance windows in whole minutes with start before end. Multiple tabs can download separate batches without another model call. Original files and reviews remain intact. Verify each new batch separately. Nothing is dispatched.
 
 # BoundaryXP Linux · Installation
 
@@ -8,13 +8,13 @@ rc.13 adds reviewed documents: after the original LLM judgment and same-scope bo
 
 BoundaryXP (BXP) turns task sources and parent/child relationships into an evidence-linked 7+1 boundary representation. Your host LLM analyzes the task independently; the native Core verifies submitted formal inputs. Reports retain judgments, calculation receipts, evidence and unknowns separately. Calculation does not prove semantic extraction correct or grant execution authority.
 
-Linux version: `0.4.0-rc.17-linux.1`, B360 host runtime with unchanged B353 native Core, 27 tools and 17 resources, including custom L2 industry and L3 enterprise dictionaries. MIT licensed. Original Core source is excluded; adapters, UI and resources remain readable distribution files.
+Linux version: `0.4.0-rc.18-linux.1`, B361 host runtime with unchanged B353 native Core, 27 tools and 17 resources, including custom L2 industry and L3 enterprise dictionaries. MIT licensed. Original Core source is excluded; adapters, UI and resources remain readable distribution files.
 
 ## Requirements and MCP setup
 
 rc.10 adds Installed/Import dictionary tabs and five steps: L2/L3 → full folder → validate → name → save. L2 requires 8 JSON files plus README; L3 requires 3 JSON files plus README. The format tool provides complete examples in both languages. Existing rc.9 dictionaries and legacy JSON tool imports remain compatible. Model settings and dictionary settings save independently without starting analysis.
 
-Linux x64, glibc ≥2.36 (for example Debian 12), Node.js ≥22.19.0 and npm. ARM64, Alpine/musl and macOS are not supported. Windows users retain `0.4.0-rc.17`; npm `latest/next` remain Windows channels. Linux uses the `linux` tag or this pinned version.
+Linux x64, glibc ≥2.36 (for example Debian 12), Node.js ≥22.19.0 and npm. ARM64, Alpine/musl and macOS are not supported. Windows users retain `0.4.0-rc.18`; npm `latest/next` remain Windows channels. Linux uses the `linux` tag or this pinned version.
 
 Add a local stdio server to your MCP host, replacing the data path with your own absolute path:
 
@@ -23,7 +23,7 @@ Add a local stdio server to your MCP host, replacing the data path with your own
   "mcpServers": {
     "BoundaryXP": {
       "command": "npx",
-      "args": ["--yes", "--package=boundaryxp-mcp@0.4.0-rc.17-linux.1", "bxp", "serve", "--data-root", "/home/you/.local/share/boundaryxp"]
+      "args": ["--yes", "--package=boundaryxp-mcp@0.4.0-rc.18-linux.1", "bxp", "serve", "--data-root", "/home/you/.local/share/boundaryxp"]
     }
   }
 }
@@ -32,7 +32,7 @@ Add a local stdio server to your MCP host, replacing the data path with your own
 Host configuration formats vary; the common stdio launch command is:
 
 ```sh
-npx --yes --package=boundaryxp-mcp@0.4.0-rc.17-linux.1 bxp serve --data-root /absolute/path/to/bxp-data
+npx --yes --package=boundaryxp-mcp@0.4.0-rc.18-linux.1 bxp serve --data-root /absolute/path/to/bxp-data
 ```
 
 The host keeps stdin open for MCP messages. First installation downloads npm packages. No separate workbench installation or hosted business server is required. The default workflow uses the current host LLM without an additional model API key; MCP itself is not a model.

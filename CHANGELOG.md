@@ -1,5 +1,11 @@
 <p><strong>English</strong> · <a href="CHANGELOG.zh-CN.md">简体中文</a></p>
 
+## MCP 0.4.0-rc.18 · B361
+
+Taskbook generation, template binding and batch checks now accept optional parentheses around supported trailing units. For example, “Mass kg” and “Mass (kg)” keep their original spelling. Different units or scales such as kg and g still block generation. Units are case-sensitive and values are never converted.
+
+[rc.18](docs/mcp/RC18.md)
+
 ## MCP 0.4.0-rc.17 · B360
 
 rc.17 / B360 builds the 7+1 taskbook and template from the reviewed source. It preserves repeated keys in their original order and keeps report references outside the table. Correct missing, repeated or reordered rows and ambiguous quotations before saving the pair. Use original task node IDs for handoffs. Where independent checks are required, save and verify independent evidence before reading the upstream report, comparing results and saving the final report. Each new batch is checked across roles for table values and recognized derived fields.
