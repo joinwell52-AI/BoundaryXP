@@ -47,7 +47,7 @@
 | Public entry | Purpose and status |
 |---|---|
 | **[npm — install BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.18` on latest/next; Linux `0.4.0-rc.18-linux.1` on linux. English/Chinese descriptions and installation on the same page |
-| **[Official MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | The rc.18 listing is pending. Install rc.18 from npm. [Verified release record](docs/mcp/RC18-PUBLICATION.json) |
+| **[Official MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | The registry lists rc.18 and its npm package. [Verified release record](docs/mcp/RC18-PUBLICATION.json) |
 | **[GitHub releases and guides](https://github.com/joinwell52-AI/BoundaryXP/releases)** | Compiled archives, SHA-256, bilingual installation, upgrade and release evidence |
 | **[Glama — BoundaryXP](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | [rc.15 build record](docs/mcp/GLAMA-RC15.md). The old `0.4.0` label identifies rc.12. Install rc.18 from npm. |
 | **[MCPServers — BoundaryXP](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | Refresh requested. Summary still shows rc.8 and documentation shows rc.14. Use npm for rc.18. |

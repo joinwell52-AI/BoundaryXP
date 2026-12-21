@@ -54,7 +54,7 @@
 | 公开入口 | 用途与状态 |
 |---|---|
 | **[npm：下载安装 BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.18`，latest/next 渠道；Linux `0.4.0-rc.18-linux.1`，linux 渠道。同页中英文介绍与安装说明 |
-| **[官方 MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | rc.18 待同步，请从 npm 安装新版。[发行回执](docs/mcp/RC18-PUBLICATION.json) |
+| **[官方 MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | 已核对 rc.18 条目及对应的 npm 安装包。[发行回执](docs/mcp/RC18-PUBLICATION.json) |
 | **[GitHub 发行与指南](https://github.com/joinwell52-AI/BoundaryXP/releases)** | 编译包、SHA-256、中英文安装升级指南及版本验收证据 |
 | **[Glama：BoundaryXP 专属页面](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | [rc.15 构建记录](docs/mcp/GLAMA-RC15.md)。旧标签 `0.4.0` 对应 rc.12。获取 rc.18 请用 npm。 |
 | **[MCPServers：BoundaryXP 专属页面](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | 已请求刷新。简介仍为 rc.8，文档仍显示 rc.14。请从 npm 获取 rc.18。 |

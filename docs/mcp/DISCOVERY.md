@@ -2,6 +2,8 @@
 
 ## 2026-12-21 · rc.18 / B361
 
+官方 MCP Registry 的[搜索结果](https://registry.modelcontextprotocol.io/?q=boundaryxp)、[默认版本](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joinwell52-AI%2Fboundaryxp/versions/latest)和[指定版本](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.joinwell52-AI%2Fboundaryxp/versions/0.4.0-rc.18)均已核对。All three endpoints list `boundaryxp-mcp@0.4.0-rc.18` as active and latest over stdio.
+
 | 目录 / Directory | 当前进展 / Status |
 | --- | --- |
 | [GitHub Windows](https://github.com/joinwell52-AI/BoundaryXP/releases/tag/mcp-v0.4.0-rc.18) · [GitHub Linux](https://github.com/joinwell52-AI/BoundaryXP/releases/tag/mcp-v0.4.0-rc.18-linux.1) | 两个平台已公开，匿名下载与 npm 原包一致。 Both anonymous downloads match npm. |
