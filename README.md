@@ -49,7 +49,7 @@
 | **[npm — install BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.18` on latest/next; Linux `0.4.0-rc.18-linux.1` on linux. English/Chinese descriptions and installation on the same page |
 | **[Official MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | The registry lists rc.18 and its npm package. [Verified release record](docs/mcp/RC18-PUBLICATION.json) |
 | **[GitHub releases and guides](https://github.com/joinwell52-AI/BoundaryXP/releases)** | Compiled archives, SHA-256, bilingual installation, upgrade and release evidence |
-| **[Glama — BoundaryXP](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | [rc.15 build record](docs/mcp/GLAMA-RC15.md). The old `0.4.0` label identifies rc.12. Install rc.18 from npm. |
+| **[Glama — BoundaryXP](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | [rc.18 build record](docs/mcp/GLAMA-RC18.md). The old `0.4.0` label identifies rc.12. Install rc.18 from npm. |
 | **[MCPServers — BoundaryXP](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | Refresh requested. Summary still shows rc.8 and documentation shows rc.14. Use npm for rc.18. |
 | **[Serverdex — BoundaryXP](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | The page and install commands may reference older versions. Follow the npm guide for rc.18. |
 | **[TensorBlock — directory entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | [rc.16 merged](https://github.com/TensorBlock/awesome-mcp-servers/pull/10773). Install rc.18 from npm. |
@@ -74,7 +74,7 @@ B353 conservatively repairs omitted operation kinds, extra path escaping and mis
 |---|---|
 | [TensorBlock #11376](https://github.com/TensorBlock/awesome-mcp-servers/pull/11376) | Windows and Linux installation links updated to rc.18 in the proposed change. Awaiting review. |
 | [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | Updated to rc.18. Awaiting maintainer review. |
-| [OpenAI community plugin #57](https://github.com/openai/community-plugins/pull/57) | Candidate plugin 0.8.0 pins rc.15 for Windows and Linux. Marketplace approval is pending. |
+| [OpenAI community plugin #57](https://github.com/openai/community-plugins/pull/57) | Candidate plugin 0.9.0 pins rc.18 for Windows and Linux. Marketplace approval is pending. |
 | [MCPwell category](https://mcpwell.com/categories/productivity/) | The category page did not confirm a BoundaryXP listing in this check. |
 | [ToolCenter directory](https://www.toolcenter.ai/en/mcp) | The category page did not confirm a BoundaryXP listing in this check. |
 

@@ -56,7 +56,7 @@
 | **[npm：下载安装 BXP](https://www.npmjs.com/package/boundaryxp-mcp)** | Windows `0.4.0-rc.18`，latest/next 渠道；Linux `0.4.0-rc.18-linux.1`，linux 渠道。同页中英文介绍与安装说明 |
 | **[官方 MCP Registry](https://registry.modelcontextprotocol.io/?q=boundaryxp)** | 已核对 rc.18 条目及对应的 npm 安装包。[发行回执](docs/mcp/RC18-PUBLICATION.json) |
 | **[GitHub 发行与指南](https://github.com/joinwell52-AI/BoundaryXP/releases)** | 编译包、SHA-256、中英文安装升级指南及版本验收证据 |
-| **[Glama：BoundaryXP 专属页面](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | [rc.15 构建记录](docs/mcp/GLAMA-RC15.md)。旧标签 `0.4.0` 对应 rc.12。获取 rc.18 请用 npm。 |
+| **[Glama：BoundaryXP 专属页面](https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP)** | [rc.18 构建记录](docs/mcp/GLAMA-RC18.md)。旧标签 `0.4.0` 对应 rc.12。获取 rc.18 请用 npm。 |
 | **[MCPServers：BoundaryXP 专属页面](https://mcpservers.org/servers/www-npmjs-com-package-boundaryxp-mcp)** | 已请求刷新。简介仍为 rc.8，文档仍显示 rc.14。请从 npm 获取 rc.18。 |
 | **[Serverdex：BoundaryXP 专属页面](https://serverdex.io/server/io-github-joinwell52-ai-boundaryxp)** | 页面和安装命令可能保留旧版本。请按 npm 指南安装 rc.18。 |
 | **[TensorBlock 目录条目](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/developer-productivity--utilities.md)** | [rc.16 已合并](https://github.com/TensorBlock/awesome-mcp-servers/pull/10773)。安装 rc.18 请使用 npm。 |
@@ -74,7 +74,7 @@ B353 对漏交运算类型、引文路径多重反斜杠、预算共同字段漏
 |---|---|
 | [TensorBlock #11376](https://github.com/TensorBlock/awesome-mcp-servers/pull/11376) | 已提交 Windows 和 Linux 的 rc.18 安装链接，等待审核。 |
 | [punkpeye #19484](https://github.com/punkpeye/awesome-mcp-servers/pull/19484) | 已更新到 rc.18，等待维护者审核。 |
-| [OpenAI 社区插件 #57](https://github.com/openai/community-plugins/pull/57) | 候选插件 0.8.0 固定 Windows 和 Linux 的 rc.15 编译包。尚未获官方市场批准。 |
+| [OpenAI 社区插件 #57](https://github.com/openai/community-plugins/pull/57) | 候选插件 0.9.0 固定 Windows 和 Linux 的 rc.18 编译包。尚未获官方市场批准。 |
 | [MCPwell 分类页](https://mcpwell.com/categories/productivity/) | 本次未在分类页确认 BoundaryXP 专属入口。 |
 | [ToolCenter 总目录](https://www.toolcenter.ai/en/mcp) | 本次未在分类页确认 BoundaryXP 专属入口。 |
 
