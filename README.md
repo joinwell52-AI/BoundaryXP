@@ -8,6 +8,7 @@
   <a href="https://registry.modelcontextprotocol.io/?q=boundaryxp"><img src="https://img.shields.io/badge/Official%20MCP%20Registry-Listed-15803d?style=for-the-badge" alt="Official MCP Registry · Listed"></a>
   <a href="https://github.com/joinwell52-AI/BoundaryXP/releases/tag/mcp-v0.4.0-rc.18"><img src="https://img.shields.io/badge/Download-rc.18%20package-2563eb?style=for-the-badge" alt="Download compiled rc.18 package"></a>
   <a href="https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP"><img src="https://glama.ai/mcp/servers/joinwell52-AI/BoundaryXP/badges/score.svg" alt="BoundaryXP on Glama · live score"></a>
+  <a href="https://clauderules.net/mcp/io-github-joinwell52-ai-boundaryxp?utm_source=badge&amp;utm_medium=referral&amp;utm_campaign=io-github-joinwell52-ai-boundaryxp"><img src="https://clauderules.net/api/badge/io-github-joinwell52-ai-boundaryxp" alt="Listed on clauderules.net"></a>
 </p>
 
 <p align="center">
